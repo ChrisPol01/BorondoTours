@@ -3,9 +3,9 @@
   "factory": {
     "name": "megafabrica-sdlc",
     "version": "1.0.4",
-    "commit": "812859d23652ca3641a4c96a08f5b4f38aa546a0",
+    "commit": "29a130417019858166a0b2b65149aa95cf0b3df7",
     "ref": null,
-    "contentHash": "sha256:bbd13c51e1e92a0f29d1cf776f453b3a4827ad7827fdb7ca5b137fe3aa584b8f",
+    "contentHash": "sha256:e15f4ce03b9a0dd65e24de94fd768c16108021eccd18de7321c61b2bf15fe1e0",
     "dirty": false,
     "remote": null
   },
@@ -23,7 +23,7 @@
   "profileHash": "sha256:78bb909f8ee66a7b3d7f335b702aa201d0cc455fd263e393868501b83c50909d",
   "migratedFrom": "v0-borondotours-2026-10-12",
   "linkedAt": "2026-10-28T21:43:53.098Z",
-  "updatedAt": "2026-12-01T01:32:51.519Z",
+  "updatedAt": "2026-12-01T05:35:05.261Z",
   "history": [
     {
       "at": "2026-10-28T21:43:53.098Z",
@@ -51,6 +51,13 @@
       "action": "update",
       "fromCommit": "59f5289",
       "toCommit": "812859d",
+      "conflicts": 0
+    },
+    {
+      "at": "2026-12-01T05:35:05.261Z",
+      "action": "update",
+      "fromCommit": "812859d",
+      "toCommit": "29a1304",
       "conflicts": 0
     }
   ]
