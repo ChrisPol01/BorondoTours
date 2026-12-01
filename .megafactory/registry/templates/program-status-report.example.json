@@ -1,0 +1,76 @@
+{
+  "feature": "ejemplo-programa-reservas",
+  "decisionClass": "prioritization",
+  "reserved": false,
+  "summary": "Programa en ámbar: el piloto de reservas en grupo llega dos semanas tarde por la dependencia de medios de pago; se pide decidir entre mover la fecha o reducir el alcance del piloto.",
+  "options": [
+    {
+      "id": "O1",
+      "title": "Mover la fecha del piloto dos semanas",
+      "pros": [
+        "Alcance completo"
+      ],
+      "cons": [
+        "Revisión de beneficios más tarde"
+      ]
+    },
+    {
+      "id": "O2",
+      "title": "Reducir el piloto a un medio de pago",
+      "pros": [
+        "Fecha original"
+      ],
+      "cons": [
+        "Menor cobertura"
+      ]
+    }
+  ],
+  "recommendation": {
+    "option": "O2",
+    "rationale": "Mantiene la fecha de la revisión de beneficios y la métrica sigue siendo medible."
+  },
+  "risks": [
+    {
+      "id": "R1",
+      "description": "La dependencia de pagos se retrasa más",
+      "likelihood": "medium",
+      "impact": "high",
+      "mitigation": "Escalada al líder de plataforma"
+    }
+  ],
+  "status": "amber",
+  "statusCriteria": "Rojo si un hito crítico está late; ámbar si alguno está at-risk o hay una dependencia bloqueada con fecha.",
+  "milestones": [
+    {
+      "milestone": "Piloto de reservas en grupo",
+      "planned": "2027-02-01",
+      "forecast": "2027-02-15",
+      "state": "at-risk"
+    }
+  ],
+  "raid": [
+    {
+      "kind": "dependency",
+      "description": "Integración de medios de pago del área de plataforma",
+      "ownerRole": "integrations"
+    }
+  ],
+  "varianceNote": "Retraso de dos semanas por la dependencia; ritmo del equipo estable.",
+  "decisionsNeeded": [
+    "Mover la fecha o reducir el alcance del piloto (recomendación: reducir)"
+  ],
+  "approvalPath": {
+    "approver": "agent:cpo",
+    "command": "decisión de alcance delegable; la registra el conductor con delegated-approve"
+  },
+  "actions": [
+    {
+      "id": "A1",
+      "title": "Escalar la dependencia de medios de pago",
+      "entryType": "change",
+      "owner": "pmo-lead",
+      "due": "2027-01-20",
+      "changeClassHint": "standard"
+    }
+  ]
+}

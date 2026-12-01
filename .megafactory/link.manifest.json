@@ -1,200 +1,310 @@
 {
   "schemaVersion": 1,
   "files": {
+    ".kiro/agents/sdlc-agent-tooling-integrator.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:20cf21f107ce823a6568bedae3533bcc5587761cc33bea69b93d7f383a40cf7b"
+    },
+    ".kiro/agents/sdlc-agile-coach.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:6642930d0f1784c4f8ed74f5fc3f98087697c97d3757d237c6b54fe0456d59b5"
+    },
     ".kiro/agents/sdlc-api-contract.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:61b947b09e7094d14f9e23162394f26bc1f99ee05840e0bad30a9730f63c8c9d"
-    },
-    ".kiro/agents/sdlc-architecture-lead.json": {
-      "class": "adapter",
-      "versioned": true,
-      "hash": "sha256:1067bdf3bb36d8b3c8d452a540da1cf343c39e3bd13388d9c8e0784cf42ba684"
+      "hash": "sha256:2f4039258af2bdffd960afda05afad6681694c8b3163dd9e1a4db414388494a1"
     },
     ".kiro/agents/sdlc-artifact-reviewer.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:56c298a5fd4dd94ce575b23dfd3f7d139f13dd0ec34143c6edfffd740ba68bca"
+      "hash": "sha256:baa1f69023a43340a20490b83c6b819f7ffef954d77dd462e859ad758420d64f"
     },
     ".kiro/agents/sdlc-backend.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:c8e04cf1e7c4714e588a19697aeb83fba5461df164726fe88777e922911fddf5"
+      "hash": "sha256:36a45cf4e54f25273830ae2aba732cefec2ba5955ca30ee9b0504cae9b711a42"
     },
     ".kiro/agents/sdlc-business-analyst.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:36428d04c8ee7f601173dabf3221847294dd68a80513060321339134d9850ec1"
+      "hash": "sha256:ad107b8187b5daef0fcf19eeb7d767c78625cef7417106be62126e6c95a298f1"
+    },
+    ".kiro/agents/sdlc-cco.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:1c42fec9567833f5e0320db10d0405bd2b52d00a002a62249483ad0704776f50"
+    },
+    ".kiro/agents/sdlc-ceo-col.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:33417399e89a38cc41d21f2e5d644fefff474c3807df6d05e550dd269bafea91"
+    },
+    ".kiro/agents/sdlc-ceo-sponsor.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:5265c3ae5bd46e1f47a2eed819da67ca59eb9b2a2a2133af04fface83b2a939f"
+    },
+    ".kiro/agents/sdlc-ceo.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:a5adcd8a594edbb446b222ed71a0f2359e92b60340853fdc4f605dde83383b21"
+    },
+    ".kiro/agents/sdlc-cfo.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:d5caf26de0936725d6d884bd4e351550cb64e2120e22e45deef072e03764a777"
+    },
+    ".kiro/agents/sdlc-chro.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:698e39cd287cd4b5af6ea4d87f703c78a1ea0623deae56f694fc3729f62386bb"
+    },
+    ".kiro/agents/sdlc-cio.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:1fc67f79745e627a3793fadd4022ac5facb2fd1c6aca13e08d8901824edb831e"
+    },
+    ".kiro/agents/sdlc-ciso.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:978d7a8089541ab3a46aa6e4aff279b5582cb720f3f354648ef6eb9fb3106681"
+    },
+    ".kiro/agents/sdlc-clo.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:8789e4123a6421550bc96e4073c51250ea75d3289e6b47df6dd1aea7ad2a25df"
+    },
+    ".kiro/agents/sdlc-cmo.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:10f6b6a9cd1a20d8ad877bd0bff386433eea367f06e60010d5114f9bc239be05"
     },
     ".kiro/agents/sdlc-compliance-officer.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:74bd8103c25f6118376ab0637574013a17b2a51fc9057f3ddf123c03a1e426f5"
+      "hash": "sha256:e9cd1d9d6d88de7c3a9d1c2b76292f0d787f37428237b9c8d5e4093b47294568"
     },
     ".kiro/agents/sdlc-conductor.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:3232817fdf41d64561481ed898aae2cf22305a07cbe4e93fb6502ddb0cf0dc0b"
+      "hash": "sha256:3b5df172be2cf4d7d4eb274a39d3b2fa8daeb9adb97f50c22aefca38b092481a"
+    },
+    ".kiro/agents/sdlc-contador-col.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:a883aaccbf939379eb177ce8fef10b70fe8da4c3244c8000aa8c5ca3c4066e97"
     },
     ".kiro/agents/sdlc-content-seo.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:7f30206692d01c415a23742ea8fe01f688c5686f04754eeb718142f40199cea0"
+      "hash": "sha256:00c8c2a6e182c770cf3670e765bc8c8dcc45a4b45d6c137f933388ad8c30e8f6"
+    },
+    ".kiro/agents/sdlc-coo.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:0ad668fe25c9fc3f49698221c993b972b5592b5d0a517e53acdb5fa178384dba"
+    },
+    ".kiro/agents/sdlc-cpo.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:9578d3584812d96c30680172ca53586a6be2f18441b26ea9f0b633a5f9409278"
+    },
+    ".kiro/agents/sdlc-cro.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:db164976831b8a1a6056cc169b03b6d28cb523a495f19e1dcfb8c5c49a0584be"
+    },
+    ".kiro/agents/sdlc-cso.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:6726ccbc438aaa864db588627d7dc024c97ad55aa424eb6cb772d9d8bf34d453"
     },
     ".kiro/agents/sdlc-cto.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:100e975682042a5b48592d1a1e0fd20de20f3a8b2403979f88b3f72a415ef1c8"
+      "hash": "sha256:171913eb931c87b41c90cd372ee67b194d993e9da4cd1ca8a0e1d9cbaef5561d"
     },
     ".kiro/agents/sdlc-data-modeler.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:dc8301287ed10b9308dfdf0b97a01d3bb9b91abd906ebbaf5e2b8cbc87979818"
+      "hash": "sha256:b30974d2f793464f3d18152bf7d86ba9b90714cd70b9350f244dfc1a18ad698e"
     },
     ".kiro/agents/sdlc-dba-prod.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:c4cad407da4cf88dee13742d6ddc72fcad04d5d9ba510bfb2006be46ca1f1d80"
+      "hash": "sha256:bb4e1176e4dd0136ff8eabd6440b488b6531690331000d541360fb15908f232e"
     },
     ".kiro/agents/sdlc-devops-sre.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:043b38191bd7c4482de36e92f393462d7b8ee21f14d46dff1cea3db5a06917db"
+      "hash": "sha256:fe843db6c636b6d9cd7ecc6c79326c97873d11b7eda5b0cdd0feaa99d81fffa4"
     },
     ".kiro/agents/sdlc-domain-rules.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:15b1cf5c66022251f577be43ca393d96ce09c7f22f5765b599f041caa250eacf"
+      "hash": "sha256:06cac7c33f21b0b681cc88fd966d609ef621e337d6dc078289f8ca845cfcb860"
     },
     ".kiro/agents/sdlc-dpo.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:4ac8e31a1e135db6bb7e05ea720b61b6c284f92daf795c4143e011f2be57c942"
+      "hash": "sha256:1b17b723d5881c5800d5615647518d9ab15e80966aa85977c793e6eaa85e1e7f"
     },
-    ".kiro/agents/sdlc-engineering-lead.json": {
+    ".kiro/agents/sdlc-endpoint-admin.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:cf318b79650bdbcbc495ab8bbf61a62f8f78d0f5fc1405ab9fc9ca1ba1b04162"
+      "hash": "sha256:82f374db0f2caccbb6b941e172a2011f75b4a124ea868a98685fb77d1ed28590"
     },
     ".kiro/agents/sdlc-engineering-manager.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:9a097fb5419bf21a48336f95d24eccc9e1e56c96cf63ee7035ee7af9078f528f"
+      "hash": "sha256:23ae95c578df6d23d8f142e75f05a73424784d62314a7489b74e8a9388cbe57f"
+    },
+    ".kiro/agents/sdlc-enterprise-architect.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:6e5ace9eabc51682a6e4627d9ca179514b612acfe0bfb060b0dbc033fcfa5dfd"
+    },
+    ".kiro/agents/sdlc-evalops-engineer.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:ce1b82e2114a53eb80625debc190cd03e817aed22b9a1abe1874dbc501dc2ea3"
+    },
+    ".kiro/agents/sdlc-financiero-col.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:b75241ca981fb4248446fc44008824a36aca8c5226a8a83848bc8088460187ad"
     },
     ".kiro/agents/sdlc-finops.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:adb97c217fe0d2143a72a6ace980f10b6cfa45e116d2860dda27cb86bce7d5ff"
+      "hash": "sha256:beb231c0a855aaaced7a594c79ad3f8728386c2d4083d13a0e1073caba1fb47d"
     },
     ".kiro/agents/sdlc-frontend.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:46ea7df1448da8d9f671b0d1e05b86d5d30e0765c1ce58c7b0b70d8ea912c3ae"
+      "hash": "sha256:6d140e4dc08b9d223c72f465215b9292da429c92d9020f6ff9845fda9624d805"
     },
     ".kiro/agents/sdlc-integrations.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:45318a9af6f0599c1254ecd87d588662509ab38b4245eac2fa5b1b8c9fc546a9"
+      "hash": "sha256:3d77aed5a6ad97c162154361c1a2fc82b0cb7ab126bf71aee1460120a4ef7c4d"
+    },
+    ".kiro/agents/sdlc-legal-col.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:347041fd8b6e6fba33d28a028724d84959471a690361251aa78eaa27aa68d0b4"
+    },
+    ".kiro/agents/sdlc-meta-prompt-architect.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:5e5ceb983b0303a0d4dd3a4de291335f61ace8c18841f96c785544e23614a328"
     },
     ".kiro/agents/sdlc-on-call-engineer.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:22272d58503b2b7d97c6464a6d49090721e8631b58dd626543e3fa7b7f018186"
-    },
-    ".kiro/agents/sdlc-operations-lead.json": {
-      "class": "adapter",
-      "versioned": true,
-      "hash": "sha256:38c19b37692eba5ec2505669533e8691bc55b05c3a4e094ba73a62be049996d5"
+      "hash": "sha256:6f2f81219eab95730f136b712b1ee5e18dbe3ef749a2d713ce18aeb4eb54803d"
     },
     ".kiro/agents/sdlc-peer-reviewer.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:d8716e87466e0ab6d81f052e3a7d283da9a6ee07df1b06fd136656dfda0b61c7"
+      "hash": "sha256:435b46b9b6436e5167c399b2008d9843c7882fa257bbcf75bf46b4bfe571865a"
     },
-    ".kiro/agents/sdlc-platform-lead.json": {
+    ".kiro/agents/sdlc-pmo-lead.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:d9be91184646bb48d5c45cd19d142f761cfe0875b89f85f166946eeb8339f35c"
+      "hash": "sha256:e0df72f89a24d4ff68371337a95673c788b5268f349819091808c0f8c370f8e7"
     },
-    ".kiro/agents/sdlc-product-lead.json": {
+    ".kiro/agents/sdlc-portfolio-manager.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:bf2251534cbc8a4315fc1326ab62f362846e1dc61689f98e46a2f894a95b44e1"
+      "hash": "sha256:427d48a6f033c53d68850f673d52344b8e3b534dfe470b004b63bb4488035c7d"
     },
     ".kiro/agents/sdlc-product-manager.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:fbd73cd73ce71faffd1bbb8c1d9494db238d202f67cc6e1a253d159f3b2c685b"
+      "hash": "sha256:d41014e0a43b9b6535f523f704a0aedf362f7d6956890871777518c5f03c4040"
     },
     ".kiro/agents/sdlc-qa-e2e.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:ae22cb59b647871d6ac66682b44ed1f5d317852c1ca344aaa3bd10476757c680"
-    },
-    ".kiro/agents/sdlc-quality-lead.json": {
-      "class": "adapter",
-      "versioned": true,
-      "hash": "sha256:e3ea2d62c8aa6b18660e184575f1ac4d50e580326dd006d93fbcfad1ea0bbaea"
+      "hash": "sha256:eda55811c3de1b6e317a2a03d643a5b9b75cb7dfe8a866276d70e108496fc513"
     },
     ".kiro/agents/sdlc-release-manager.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:bbdcaf9fe4440167397f6f86235251af7c71059d8a40184be8d45ae36077a1b6"
+      "hash": "sha256:f1228a3ed89d322c6c3e6d68a079e8667045bc4e6696bad81f4713bc601d69de"
     },
     ".kiro/agents/sdlc-resilience-engineer.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:dedb71ef3a62136fdf5a1a9225b1ca8a4fb300d0e062268a97058dd949c6e539"
+      "hash": "sha256:25dcd05dfa1575765bb6c4accdab3b672f8d84d0df1101e659f935b802399439"
+    },
+    ".kiro/agents/sdlc-revisorfiscal-col.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:2f352dc37de698c143be4cdf69110c1ab7ea71530ba2a430f76b2c9812f5890c"
     },
     ".kiro/agents/sdlc-security-architect.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:ec4cde896d2877d8e1d9f99e7797ae2b8fddb3b0a1c4b1d58a28f5d89a5d7a2d"
+      "hash": "sha256:e1e64c6094353dc00cb9bf309b4471ce0013256810ef762447dded2d7a1e7aee"
     },
     ".kiro/agents/sdlc-security-auditor.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:679c79f5a29a0175e7960db2cf54e9a2dc37faeb878a41dd76682bd161621eaf"
-    },
-    ".kiro/agents/sdlc-security-lead.json": {
-      "class": "adapter",
-      "versioned": true,
-      "hash": "sha256:36777183c188e47502c44a8bad10f79e58b4cb05001db579aa29ab264e64f450"
+      "hash": "sha256:e2850c341d3c9f84165c2a6d64c1450895140cef112e58b7fed16c8f15fc3564"
     },
     ".kiro/agents/sdlc-service-desk-l1.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:4b50abbfe194e7696832b4cd9a3c4b8f7dd19332f561c3da8def64492f8fd320"
+      "hash": "sha256:8731cb00836323c0a3855206511f96281424c2e2aed085ab423710f13d2acd3b"
     },
     ".kiro/agents/sdlc-service-owner.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:3034beb108896636522aa18503c8535cb84ba92890e8fb9e32eeb6db9d92a1fe"
+      "hash": "sha256:578f3f3de25e49c26edaf29628e6ecca60367156e2fc924e1a2feaea629e6668"
     },
     ".kiro/agents/sdlc-solutions-architect.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:9f039159f6c1c47f27e3314722da4a15a4fa434318f499ab46da8da09853e2be"
+      "hash": "sha256:6ba19945861ba475a5ea746d233dd7ffe6eb8a62cdaa06ffe18ed0497acbf1fb"
     },
     ".kiro/agents/sdlc-sre.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:895bb482a47241f77e7a1987d543c6f99e5a1e685cf629f42592959bfc4b44f2"
+      "hash": "sha256:3e60cfce0335238037c842a4e19db4e58a07da38a8f615948fdb8552dd25671a"
     },
     ".kiro/agents/sdlc-support-l2.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:d33d7816351bcd213b183e2042fcc50c99f9d43e432eb561cb60573a7953cd47"
+      "hash": "sha256:c69aa00036ae52e6e0d819b0c0c7b8d9a7787200c97e35d81c45e181fedf64a5"
     },
     ".kiro/agents/sdlc-tech-writer.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:2c01fa7adcbd06357fb3e2edcd7493e0137ac8b6c104b5b2b420ac0269ea00b8"
+      "hash": "sha256:587a61ab82abf5296027678c3e2d6c5973c1bac12f7c7d7bf7d34eedecbc10d0"
+    },
+    ".kiro/agents/sdlc-token-economics-engineer.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:5d4a78e1d82befe24278a3c6f906fdad42b3c71205953d0977fca0d682a64c00"
     },
     ".kiro/agents/sdlc-uiux-a11y.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:21b01d61c0f4047e467a0101efdb031eba2e42f4678076ed789494873f65f1e3"
+      "hash": "sha256:526595764dac9d7c3e169545fff331aefbf03dd1f3419482b39c388370a24dfb"
+    },
+    ".kiro/agents/sdlc-vp-qa.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:d2fa6ef83eed2bcb305a09ae7d1c40c23d0aa240cf2621023c5a5ca59a9a1d3d"
+    },
+    ".kiro/agents/sdlc-workflow-decomposer.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:86e615b2017ec261953ac7409a0e9bb4b5fc51b8919919adbed50b4de55d5430"
     },
     ".kiro/hooks/factory-bus-guard.json": {
       "class": "adapter",
@@ -209,7 +319,7 @@
     ".kiro/hooks/factory-test-observer.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:355ea5378081ae2e0684ccbb91696bbafe890f2fdf0061fce113e9aed8d4a856"
+      "hash": "sha256:cadb1022f90b79d7055613dbb428063542a00529a12b6b6917ca8c9892bcaf83"
     },
     ".kiro/settings/mcp.json": {
       "class": "seed",
@@ -219,12 +329,12 @@
     ".kiro/steering/factory-agents.md": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:9df0b5975facb1d4f3ea5f061584748c0a9a8b2b514ed6a63a6a8330d2130910"
+      "hash": "sha256:e9f49595c4715e1fcf79d833436d935b9d657c71b59591aafc2a72faf186c12d"
     },
     ".kiro/steering/factory-context.md": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:e38762117fc918f5d911f24cfee93452981c3525942b20c69e094ae380490cbf"
+      "hash": "sha256:95027ae010a302bef393254c395e2d9e8325bc369413f773998b4e1a41c077b8"
     },
     ".kiro/workflows/factory-adopt-brownfield.workflow.json": {
       "class": "adapter",
@@ -261,6 +371,11 @@
       "versioned": true,
       "hash": "sha256:f30db0e68999e7c9643a61edd9c30affa2c89a68d8284b33a5672853e0610ae2"
     },
+    ".kiro/workflows/factory-factory-upgrade.workflow.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:c45331eed6e264a8c227ccdf54d96df0c1a244c4ff7e3a5cd5e9530d0d52fbef"
+    },
     ".kiro/workflows/factory-feature-e2e.workflow.json": {
       "class": "adapter",
       "versioned": true,
@@ -270,6 +385,11 @@
       "class": "adapter",
       "versioned": true,
       "hash": "sha256:f968ce669660ad314772eba491d75d56f97ca8a259429ffc805c30ca3162e411"
+    },
+    ".kiro/workflows/factory-initiative.workflow.json": {
+      "class": "adapter",
+      "versioned": true,
+      "hash": "sha256:26b324c54a4aaf3a39466786406d1003bf950bc260ee53a0592f5093eca42003"
     },
     ".kiro/workflows/factory-migration.workflow.json": {
       "class": "adapter",
@@ -299,7 +419,7 @@
     ".kiro/workflows/factory-resilience-drill.workflow.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:4021c485d1974cfa100a9cb941d238946582611d67004521468b1be353754e17"
+      "hash": "sha256:6b803c4f0ebaf41d8fe0c2801a5cd0e35522067521a1602108eaece3aa4aae61"
     },
     ".kiro/workflows/factory-vulnerability-close.workflow.json": {
       "class": "adapter",
@@ -314,7 +434,7 @@
     ".megafactory/README.md": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:efdefd385ae15960124804145bceb1bad8439771058c0192ccdcfdbe1e6b0520"
+      "hash": "sha256:02d44d020ddc54fbdea25f504c22f123db6fd72219e5af097e3ec92c0231e858"
     },
     ".megafactory/adapters/kiro.mcp.suggested.json": {
       "class": "render",
@@ -333,12 +453,12 @@
     ".megafactory/bin/factory.mjs": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:1ba93208dff8fe54b624e6e34799f31b1a11aecd1652d3ad889bcfc81e0cdd47"
+      "hash": "sha256:caf2a662ce8f50f5e534fad4d3a146b50a4f8c576f5ba0bd8731ed2d9085756c"
     },
     ".megafactory/bin/mf.mjs": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:b966c8b15b750a0d559b579c6ab70bd46a60f37162e179066da50a7e412bb864"
+      "hash": "sha256:1a63c9c1c3a0044b7e4802d70187bcde0b8ca458067b9fc673cf82d3563ee10e"
     },
     ".megafactory/profile.json": {
       "class": "seed",
@@ -348,27 +468,27 @@
     ".megafactory/registry/agents.json": {
       "class": "render",
       "versioned": true,
-      "hash": "sha256:e35f3bb276e53a29abaf24719c0320b34abe3b445fbc0db56315ff423a05893d"
+      "hash": "sha256:1b74fd2ba56a8615e3a18801ac623e94442a6deab6eb0aab672960266a6d3fa6"
     },
     ".megafactory/registry/artifact-types.json": {
       "class": "render",
       "versioned": true,
-      "hash": "sha256:d14ec3233e187d8fc21dcd482d4b986d8015b48fe1f051c0e46482cb71fb82ce"
+      "hash": "sha256:2c9db46065389f641d87b3d26f8ad5d915587bb46e309d86f37af2614fe8b178"
     },
     ".megafactory/registry/graph.json": {
       "class": "render",
       "versioned": true,
-      "hash": "sha256:98a02780c707569abc00dc11d736397733ce01b8514855095eac88517d570136"
+      "hash": "sha256:ccba496ae13a3515aa345d529e9fcd1dc4d914b2f7f6b3663211490a35b75556"
     },
     ".megafactory/registry/kits.json": {
       "class": "render",
       "versioned": true,
-      "hash": "sha256:618c8d17bd3971ec49a2dc67430f3be084c2b851121a4728e0e8f7fcb325ce09"
+      "hash": "sha256:9b8d0fc8b590d4ce232bf471eead1062f170a01152e2b0ffd11116263a4379a7"
     },
     ".megafactory/registry/lanes.json": {
       "class": "render",
       "versioned": true,
-      "hash": "sha256:bc1741524140e996facabd8a450fb3a86fa8cb3a1b2e08b80fcbd7f84c84f220"
+      "hash": "sha256:4bdb6bc47eda437378c54c63b12dbb6a5e1cc9c79d6ce30d1b70bdabb2f880cc"
     },
     ".megafactory/registry/layers.json": {
       "class": "render",
@@ -378,7 +498,7 @@
     ".megafactory/registry/mcp.json": {
       "class": "render",
       "versioned": true,
-      "hash": "sha256:9408e768436554051c552c1d9d61e95ee98f5b9b42fe0297b2c1da4b1723323d"
+      "hash": "sha256:0282de64974774cbe8bb9d970a3384e90b635dcdac89833ccb9a27683c23eff4"
     },
     ".megafactory/registry/methods.json": {
       "class": "render",
@@ -388,7 +508,7 @@
     ".megafactory/registry/packs.json": {
       "class": "render",
       "versioned": true,
-      "hash": "sha256:6a4b5ea50869e15a0e8633669022c9823f5f163e3a747b27aefebb8756e79568"
+      "hash": "sha256:be8510a3993f423572f3ad941b056590b8d1557312d4a92508966bcdec1d2c97"
     },
     ".megafactory/registry/profiles.json": {
       "class": "render",
@@ -398,17 +518,22 @@
     ".megafactory/registry/project.json": {
       "class": "render",
       "versioned": true,
-      "hash": "sha256:2afef3506bb6b389bcbc4d502ee4091d9afd6c25884b268b085b5f3b5d779a07"
+      "hash": "sha256:c1116682e6f67ec1d517f79fa45ca0df38d3d7b82060a353ef9a38d36c4bc236"
     },
     ".megafactory/registry/recipes.json": {
       "class": "render",
       "versioned": true,
-      "hash": "sha256:e44c73734bd4634b55a8d0950d1d722e67bed94a7f94352fbdf9b4057ff1c3a5"
+      "hash": "sha256:3670531e805a500da0b04b730c539676fcc2e988e55ec7193201309818403452"
     },
     ".megafactory/registry/schemas/agentops-report.schema.json": {
       "class": "render",
       "versioned": true,
       "hash": "sha256:15e36afebb6821b7c00572bdbd7bf3ecdc2932b2c821b635ef9943708161fb3a"
+    },
+    ".megafactory/registry/schemas/architecture-roadmap.schema.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:d179e45eca6027a908bc27ddecb7f180c059fb02951a75bdb69571d9c205a88c"
     },
     ".megafactory/registry/schemas/area-report.schema.json": {
       "class": "render",
@@ -424,6 +549,11 @@
       "class": "render",
       "versioned": true,
       "hash": "sha256:5de8b68effef2c068b150485b01d7655e3361b1f50816134ff7796d8c1e94856"
+    },
+    ".megafactory/registry/schemas/budget-decision.schema.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:0714753f675a74a311e74cbb7238b7347028f1ae01a3cf63ed2e42cf50b4531f"
     },
     ".megafactory/registry/schemas/change-record.schema.json": {
       "class": "render",
@@ -453,7 +583,7 @@
     ".megafactory/registry/schemas/cost-estimate.schema.json": {
       "class": "render",
       "versioned": true,
-      "hash": "sha256:b228b1535373108fb60afb7905e99cef47942905b689cb8fff52cd79b0649386"
+      "hash": "sha256:e5b3a2415a7cb7648b7ab58288422504d5f1775442c3f55b89c0915a6a2ace85"
     },
     ".megafactory/registry/schemas/cost-review.schema.json": {
       "class": "render",
@@ -470,6 +600,11 @@
       "versioned": true,
       "hash": "sha256:3434144b09d02d6e811c1e9ec78c8192a89436b5335bf535f01e1bdd0a4d06a5"
     },
+    ".megafactory/registry/schemas/endpoint-compliance-review.schema.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:d8f34f8a387cb99be59a52ceca8de92184978595ad32111f14f8df46e80b68b1"
+    },
     ".megafactory/registry/schemas/execution-package.schema.json": {
       "class": "render",
       "versioned": true,
@@ -480,10 +615,30 @@
       "versioned": true,
       "hash": "sha256:cb88234d7d9ab3bd98705cead33f8145a8ab10075419c10476fd8885384cf4a5"
     },
+    ".megafactory/registry/schemas/flow-health-report.schema.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:5950af38ebf743f4f6af5345cd7ba5b4079fb9354da99f6f6e8fa288a346b5b8"
+    },
+    ".megafactory/registry/schemas/governance-review.schema.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:79a1177ad42587e0a578152d7b423f8712b0e89983a44a5afecf0740b98d680d"
+    },
+    ".megafactory/registry/schemas/improvement-scope.schema.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:20b76e2d7ece11dba831b7d39afb1e9c081bff4fe6365515ca370edafc69e5bf"
+    },
     ".megafactory/registry/schemas/incident-record.schema.json": {
       "class": "render",
       "versioned": true,
       "hash": "sha256:0772b7fee9f13b4684f872d4ac6e623a86e6ebf0cff2198b1dd5af0dc06dbf4a"
+    },
+    ".megafactory/registry/schemas/initiative-brief.schema.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:d02c5194d23e5fbab33f40f143ad992b406e558708dd9db8adf561437688e955"
     },
     ".megafactory/registry/schemas/integrations.schema.json": {
       "class": "render",
@@ -495,15 +650,25 @@
       "versioned": true,
       "hash": "sha256:86baf9b19c4852c5e0f634e6e0845401ad828ce38e06a8da4ef5704de4496da6"
     },
+    ".megafactory/registry/schemas/operating-model-review.schema.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:8ed3e04c4508e34e3ca37492d7f8c553a04dc628360e12380f0750c9065d72c0"
+    },
     ".megafactory/registry/schemas/ops-plan.schema.json": {
       "class": "render",
       "versioned": true,
       "hash": "sha256:c0e4a91b251f612a7ccc63d6c644c4b4885df15eb0a266e134a1751b88c15b0e"
     },
+    ".megafactory/registry/schemas/portfolio-prioritization.schema.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:b42a4f63fa5830b1e354ee111c9a2c3a586d890f074bfc13d4d2d03431009fe2"
+    },
     ".megafactory/registry/schemas/prd.schema.json": {
       "class": "render",
       "versioned": true,
-      "hash": "sha256:27f77c133b0c25ec90b36ce165f2e11d19f64b8648c673b80653c2dee3fa6ff7"
+      "hash": "sha256:330200b5b33de06e536a7b6e23dca8701f33277d2a208a2cd7f82b9f27333489"
     },
     ".megafactory/registry/schemas/privacy-opinion.schema.json": {
       "class": "render",
@@ -514,6 +679,11 @@
       "class": "render",
       "versioned": true,
       "hash": "sha256:3dd9dc9155e87a90b047c75deb762d8ae07250838d6843989833530b4d7b430e"
+    },
+    ".megafactory/registry/schemas/program-status-report.schema.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:98f5cb9815bfa0aec73177e505bfddbfbe57128437f1bc588687b1f694a02ac3"
     },
     ".megafactory/registry/schemas/quality-report.schema.json": {
       "class": "render",
@@ -540,6 +710,11 @@
       "versioned": true,
       "hash": "sha256:92193323ad35211225b23d35b98d3733f963f6356308db539f1a2fee7d1f78c3"
     },
+    ".megafactory/registry/schemas/security-risk-decision.schema.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:1ffd732114bd1703c198be1fa9831b87d39fbd08a14900639f4b25247654d5bf"
+    },
     ".megafactory/registry/schemas/service-review.schema.json": {
       "class": "render",
       "versioned": true,
@@ -549,6 +724,21 @@
       "class": "render",
       "versioned": true,
       "hash": "sha256:85dc1de94c613ab0715e7122c6bde0e3e8a30704bf03eee2f14409af07522bb2"
+    },
+    ".megafactory/registry/schemas/sourcing-decision.schema.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:928b29720defdce5067694d73c893fb60963f4bba59e39c1a41d5bfb924d968c"
+    },
+    ".megafactory/registry/schemas/specialist-review.schema.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:c7d7fa0f6cd06c975d649022ef361f6185b5c16db0eaba7d1d534e562a991cf4"
+    },
+    ".megafactory/registry/schemas/sponsorship-decision.schema.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:9d54d208d63795b442f1e663743f940b9a41e36c23907898e0fa6a798c3cdf9c"
     },
     ".megafactory/registry/schemas/support-diagnosis.schema.json": {
       "class": "render",
@@ -625,10 +815,15 @@
       "versioned": true,
       "hash": "sha256:b6a59589e9446f77d0a1ce1334cb3053fadc2dc2b6fa93ac316b9044809bb824"
     },
+    ".megafactory/registry/templates/architecture-roadmap.example.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:f4adc262b47e6567d18b6cfe616a340178e06d6b0d120e9a0618f29f23cd11f8"
+    },
     ".megafactory/registry/templates/area-report.example.json": {
       "class": "render",
       "versioned": true,
-      "hash": "sha256:3c7e6675b4c92c7bbd55bef77078662369070a2227b6b4eb762a9c6efd19d383"
+      "hash": "sha256:f24c4f05d8540b180e5ee61e5a04150ed84b534f3f5e3a0ba337dc11d94f707a"
     },
     ".megafactory/registry/templates/asyncapi.example.yaml": {
       "class": "render",
@@ -644,6 +839,11 @@
       "class": "render",
       "versioned": true,
       "hash": "sha256:e091f451a45b95bd3531d04a46bd3ce287c00178ba36ba98c4623a5b76e1cf45"
+    },
+    ".megafactory/registry/templates/budget-decision.example.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:0a62685b865e16846bb3b0e2aaa1c53de23cd3340460ace5098d59624ef33dff"
     },
     ".megafactory/registry/templates/change-record.example.json": {
       "class": "render",
@@ -680,6 +880,11 @@
       "versioned": true,
       "hash": "sha256:beff7b28a55eb7b4c0ce3613397c07da10f3a3d2e5f81a21fb7db482605ba5d8"
     },
+    ".megafactory/registry/templates/endpoint-compliance-review.example.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:d3a8a193991045aa68e1022738630fb39413dee6f128f44a73dc9322ad278883"
+    },
     ".megafactory/registry/templates/execution-package.example.json": {
       "class": "render",
       "versioned": true,
@@ -688,17 +893,37 @@
     ".megafactory/registry/templates/executive-report.example.json": {
       "class": "render",
       "versioned": true,
-      "hash": "sha256:d3f726f537e09e045c0b485fb9e90a04d7cd2da316f725936bde6a3cefb95242"
+      "hash": "sha256:392f8e5140c81b95e6b78328df2fc1607dcd437cc0c2b8867f788f57a9c09690"
+    },
+    ".megafactory/registry/templates/flow-health-report.example.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:b25ea4009d4571eeb601092ec08a83d65145ed548e224965ef9b5491f23248af"
+    },
+    ".megafactory/registry/templates/governance-review.example.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:b0d2eb500af0dea5bd3012a7b26351cd0a2dc86cbda6b5038865c90a261fde58"
     },
     ".megafactory/registry/templates/handoff.md": {
       "class": "render",
       "versioned": true,
-      "hash": "sha256:87cb53bab1dac4ca5da45088bcc228d1ba988e11ee9c89dc601ef6dcde76e2b9"
+      "hash": "sha256:f92f0050a6cc626c02893210d44e3820a6bae05f0a8710b2ae31284c365348cb"
+    },
+    ".megafactory/registry/templates/improvement-scope.example.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:1f9366b5e96fdf4a5b9ee84657c0d41cc133d52240db52283d12b117ff363170"
     },
     ".megafactory/registry/templates/incident-record.example.json": {
       "class": "render",
       "versioned": true,
       "hash": "sha256:3c665ed468ea9d872f39511995ac032c31c75690149498c1c4f31ffc85832229"
+    },
+    ".megafactory/registry/templates/initiative-brief.example.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:3c28566c1afabbb190b0a523be1a1395d605168d8d45174541c02a87068f1e82"
     },
     ".megafactory/registry/templates/method-record.example.md": {
       "class": "render",
@@ -715,6 +940,16 @@
       "versioned": true,
       "hash": "sha256:fab62e194598d5d845d4df61d8af256cb2c5492be77f77805baeb478734490b8"
     },
+    ".megafactory/registry/templates/operating-model-review.example.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:d1d24c007dd8dd7c4f53f3bdfb62ae8eb2c6ab172f09ea17c199e02105de0cac"
+    },
+    ".megafactory/registry/templates/portfolio-prioritization.example.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:a38c64bc3ad3b6321463dfc13ea4ae40dc210501f482b40969aa5257f24d84a4"
+    },
     ".megafactory/registry/templates/postmortem.example.md": {
       "class": "render",
       "versioned": true,
@@ -723,12 +958,17 @@
     ".megafactory/registry/templates/privacy-opinion.example.json": {
       "class": "render",
       "versioned": true,
-      "hash": "sha256:d056d111d256ae5b8e586af27328d7c40e203a89753debfb2f28a4c648354d93"
+      "hash": "sha256:460418b011c19f07f57a14eb6c9586151419daf9dc3a503c5af012aa9e114cd6"
     },
     ".megafactory/registry/templates/problem-record.example.json": {
       "class": "render",
       "versioned": true,
       "hash": "sha256:6c2c896c017e4991515927f10382896907e2a77bf6b4021dc8ba7a8f9f8cd5b3"
+    },
+    ".megafactory/registry/templates/program-status-report.example.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:435eacd9ae46538e2e59dfd141e6e140f5bf42ab7acbd82b2d198029662fcacd"
     },
     ".megafactory/registry/templates/review-scope.example.json": {
       "class": "render",
@@ -755,20 +995,40 @@
       "versioned": true,
       "hash": "sha256:a009225b0c70cbca804a3696c19a0c6556579c94baa601cc74d948dfac00026d"
     },
+    ".megafactory/registry/templates/security-risk-decision.example.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:a95c46ed0878bbe494063f3b09799b8fb5157f68501727257cd1c5797097ae96"
+    },
     ".megafactory/registry/templates/service-review.example.json": {
       "class": "render",
       "versioned": true,
-      "hash": "sha256:911c6fbb3f0e43dab5156307518ba54995c8f8e3944990fb25221481205b80ad"
+      "hash": "sha256:617e2e1f40c9b6cbd44bfb80ec239b709728b0742650e4986f04303a1decd203"
     },
     ".megafactory/registry/templates/slo-spec.example.json": {
       "class": "render",
       "versioned": true,
       "hash": "sha256:674923959e97f11bab92a4d9295674da9335118b0aa90616c359089caa87261a"
     },
+    ".megafactory/registry/templates/sourcing-decision.example.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:56dc04cbc112782c4317689f1217c3877947897f7a2faa338a01fa26b81d7266"
+    },
+    ".megafactory/registry/templates/specialist-review.example.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:252e40b32124a2f98e700a1711068d87f7efc5df6b03574d84c7a2e0549cd5d5"
+    },
+    ".megafactory/registry/templates/sponsorship-decision.example.json": {
+      "class": "render",
+      "versioned": true,
+      "hash": "sha256:1dda077a84f850a558e2fcef6a4a92d19e5c9fddbf60f5a8c59e107263ee2a02"
+    },
     ".megafactory/registry/templates/support-diagnosis.example.json": {
       "class": "render",
       "versioned": true,
-      "hash": "sha256:f00b6c8f05b7181b150ce70ff0fc69eedad68d575302b9c9a0770ad878ac3087"
+      "hash": "sha256:9591f64a7af9d9d891131663b9a7ceb44840c2555ffab8028c93b8e0e96d634e"
     },
     ".megafactory/registry/templates/system-context.example.md": {
       "class": "render",
@@ -778,7 +1038,7 @@
     ".megafactory/registry/templates/team-capacity-plan.example.json": {
       "class": "render",
       "versioned": true,
-      "hash": "sha256:204a01759d730cde9bcc7239e91df4f4d03c629a2f617b817fd998add8057323"
+      "hash": "sha256:468aa235c89e0b56862b5d928f01235d1f23b953e04763786fee1c38693e04f5"
     },
     ".megafactory/registry/templates/tech-debt-record.example.json": {
       "class": "render",
@@ -788,18 +1048,42 @@
     ".megafactory/registry/templates/ticket-triage.example.json": {
       "class": "render",
       "versioned": true,
-      "hash": "sha256:80bb1166a40fb27577ce5628ba5fd34345be9bb2aa46f6fee79ee4192bab1dd0"
+      "hash": "sha256:c2b96db06630b0021f8ddb4081334af358cb7ea19a0762fc36ea6a1c587a377b"
     },
     ".megafactory/registry/tools.json": {
       "class": "render",
       "versioned": true,
-      "hash": "sha256:c0dfe7c9113943d03b8a3ad5caf1d2b9063a1a9f7df42b37de8ccc9fbfbfd8e6"
+      "hash": "sha256:c0cb034ec63bcd2c45c07baff32f34c27bb6023f7a7c576a083892759895af44"
     },
-    ".megafactory/views/kits/architecture.md": {
+    ".megafactory/views/kits/corporate-it.md": {
+      "class": "render",
+      "versioned": false
+    },
+    ".megafactory/views/kits/customer.md": {
       "class": "render",
       "versioned": false
     },
     ".megafactory/views/kits/engineering.md": {
+      "class": "render",
+      "versioned": false
+    },
+    ".megafactory/views/kits/executive.md": {
+      "class": "render",
+      "versioned": false
+    },
+    ".megafactory/views/kits/finance.md": {
+      "class": "render",
+      "versioned": false
+    },
+    ".megafactory/views/kits/growth.md": {
+      "class": "render",
+      "versioned": false
+    },
+    ".megafactory/views/kits/legal.md": {
+      "class": "render",
+      "versioned": false
+    },
+    ".megafactory/views/kits/meta-factory.md": {
       "class": "render",
       "versioned": false
     },
@@ -811,7 +1095,7 @@
       "class": "render",
       "versioned": false
     },
-    ".megafactory/views/kits/platform.md": {
+    ".megafactory/views/kits/people.md": {
       "class": "render",
       "versioned": false
     },
@@ -820,6 +1104,14 @@
       "versioned": false
     },
     ".megafactory/views/kits/quality.md": {
+      "class": "render",
+      "versioned": false
+    },
+    ".megafactory/views/kits/revenue.md": {
+      "class": "render",
+      "versioned": false
+    },
+    ".megafactory/views/kits/science-privacy.md": {
       "class": "render",
       "versioned": false
     },
@@ -832,6 +1124,14 @@
       "versioned": false
     },
     ".megafactory/views/raci/core.md": {
+      "class": "render",
+      "versioned": false
+    },
+    ".megafactory/views/raci/enterprise-governance.md": {
+      "class": "render",
+      "versioned": false
+    },
+    ".megafactory/views/raci/jurisdiction-co.md": {
       "class": "render",
       "versioned": false
     },
@@ -856,7 +1156,7 @@
       "hash": "sha256:e5ec0a295775e73c609494b98e0ff3cab6911097ee755a7bcb8e9f465edb6b49"
     },
     "AGENTS.md": {
-      "hash": "sha256:af3351837f7d2d6188d1143993d5f57311f88d3b0af4daff2b8080fb65f52d42"
+      "hash": "sha256:d97bd5e3af450a50fce75c823e058874998cc4d448b7060e7a9f099e3f04f79d"
     }
   },
   "link": {

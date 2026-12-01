@@ -1,0 +1,79 @@
+{
+  "feature": "ejemplo-revision-operativa",
+  "decisionClass": "change",
+  "reserved": false,
+  "summary": "El flujo de funcionalidades tarda 24 días con eficiencia de 0,18; la restricción es la cola de revisión de seguridad. Apuesta: revisión por lotes pequeños dos veces por semana.",
+  "options": [
+    {
+      "id": "O1",
+      "title": "Lotes pequeños de revisión de seguridad",
+      "pros": [
+        "Reduce espera sin agregar capacidad"
+      ],
+      "cons": [
+        "Más interrupciones al auditor"
+      ]
+    },
+    {
+      "id": "O2",
+      "title": "Agregar un auditor de respaldo",
+      "pros": [
+        "Más capacidad"
+      ],
+      "cons": [
+        "No ataca el tamaño del lote"
+      ]
+    }
+  ],
+  "recommendation": {
+    "option": "O1",
+    "rationale": "Explota la restricción antes de elevarla, como pide la teoría de restricciones."
+  },
+  "risks": [
+    {
+      "id": "R1",
+      "description": "La revisión más frecuente baja la profundidad",
+      "likelihood": "medium",
+      "impact": "medium",
+      "mitigation": "Mantener la checklist de seguridad completa"
+    }
+  ],
+  "valueStreams": [
+    {
+      "stream": "Funcionalidad nueva",
+      "leadTime": "24 días",
+      "flowEfficiency": 0.18,
+      "bottleneck": "Cola de revisión de seguridad"
+    }
+  ],
+  "handoffs": [
+    "Construcción a revisión de seguridad",
+    "Revisión de seguridad a release"
+  ],
+  "cadence": [
+    "Revisión operativa trimestral",
+    "Revisión semanal del flujo con líderes de área"
+  ],
+  "constraint": "Cola de revisión de seguridad antes de release",
+  "improvementBets": [
+    {
+      "bet": "Revisión de seguridad por lotes pequeños",
+      "hypothesis": "El tiempo de entrega baja de 24 a 18 días",
+      "measure": "Tiempo de entrega del flujo en el agentops-report"
+    }
+  ],
+  "approvalPath": {
+    "approver": "agent:coo",
+    "command": "cofirma del gerente de ingeniería; cambio de proceso delegable fuera de producción"
+  },
+  "actions": [
+    {
+      "id": "A1",
+      "title": "Pilotear lotes pequeños de revisión de seguridad",
+      "entryType": "change",
+      "owner": "security-auditor",
+      "due": "2027-02-10",
+      "changeClassHint": "normal"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "feature": "ejemplo-api-pagos",
+  "decisionClass": "risk",
+  "reserved": false,
+  "summary": "Mitigar el riesgo de abuso del endpoint de reembolsos con límite de tasa y alerta; veto condicional al lanzamiento hasta verificar el límite en staging.",
+  "options": [
+    {
+      "id": "O1",
+      "title": "Mitigar con límite de tasa y alerta",
+      "pros": [
+        "Baja el residual a medio"
+      ],
+      "cons": [
+        "Dos días de trabajo"
+      ]
+    },
+    {
+      "id": "O2",
+      "title": "Aceptar y revisar en un mes",
+      "pros": [
+        "Sin retraso"
+      ],
+      "cons": [
+        "Residual alto fuera de apetito"
+      ]
+    }
+  ],
+  "recommendation": {
+    "option": "O1",
+    "rationale": "El control es barato y deja el residual dentro del apetito del perfil."
+  },
+  "risks": [
+    {
+      "id": "R1",
+      "description": "El límite de tasa bloquea clientes legítimos",
+      "likelihood": "low",
+      "impact": "medium",
+      "mitigation": "Umbral medido con datos de uso agregados"
+    }
+  ],
+  "riskStatement": "Un atacante automatiza reembolsos falsos sobre el endpoint de reembolsos y causa pérdida directa.",
+  "findingsRefs": [
+    "SF-12",
+    "TM-T4"
+  ],
+  "residualRisk": "medium",
+  "treatment": "mitigate",
+  "controls": [
+    "Autenticación obligatoria verificada en la revisión de seguridad"
+  ],
+  "veto": "conditional",
+  "reviewBy": "2027-02-28",
+  "approvalPath": {
+    "approver": "agent:ciso",
+    "command": "node .megafactory/bin/factory.mjs delegated-approve --feature ejemplo-api-pagos --what risk:SF-12 --by agent:ciso --role ciso --agent sdlc-ciso"
+  },
+  "actions": [
+    {
+      "id": "A1",
+      "title": "Límite de tasa en el endpoint de reembolsos",
+      "entryType": "change",
+      "owner": "backend",
+      "due": "2027-01-20",
+      "changeClassHint": "normal"
+    }
+  ]
+}

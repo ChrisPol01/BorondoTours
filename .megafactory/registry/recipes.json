@@ -905,6 +905,100 @@
       }
     },
     {
+      "recipe": "factory-upgrade",
+      "workflow": "factory-factory-upgrade.workflow.json",
+      "loops": [
+        {
+          "loop": "automejora.review",
+          "approvalThreshold": "high",
+          "allowedOwnerRoles": [
+            "meta-prompt-architect",
+            "evalops-engineer",
+            "token-economics-engineer",
+            "workflow-decomposer",
+            "agent-tooling-integrator"
+          ],
+          "ownerModes": {
+            "agent-tooling-integrator": [
+              "patch-catalog",
+              "propose-replacement",
+              "validate-catalog"
+            ],
+            "artifact-reviewer": [
+              "review"
+            ],
+            "evalops-engineer": [
+              "evaluate"
+            ],
+            "meta-prompt-architect": [
+              "optimize-prompts"
+            ],
+            "token-economics-engineer": [
+              "optimize-cost"
+            ],
+            "workflow-decomposer": [
+              "optimize-dag"
+            ]
+          }
+        }
+      ],
+      "requiresGate": null,
+      "producesGate": "act",
+      "lastNode": "gate-act",
+      "lastMode": "gate",
+      "exclusive": true,
+      "loopStateFiles": [
+        "automejora.review.json"
+      ],
+      "lane": "govern",
+      "entryTypes": [
+        "improvement"
+      ],
+      "coversTypes": [
+        "improvement-scope",
+        "specialist-review:agent-tooling-integrator",
+        "specialist-review:evalops-engineer",
+        "specialist-review:meta-prompt-architect",
+        "specialist-review:token-economics-engineer",
+        "specialist-review:workflow-decomposer"
+      ],
+      "stepRoles": [
+        "agent-tooling-integrator",
+        "artifact-reviewer",
+        "conductor",
+        "evalops-engineer",
+        "meta-prompt-architect",
+        "token-economics-engineer",
+        "workflow-decomposer"
+      ],
+      "stepRolesByPhase": {
+        "scope": [
+          "agent-tooling-integrator",
+          "artifact-reviewer",
+          "conductor",
+          "evalops-engineer",
+          "meta-prompt-architect",
+          "token-economics-engineer",
+          "workflow-decomposer"
+        ],
+        "assess": [
+          "agent-tooling-integrator",
+          "artifact-reviewer",
+          "conductor",
+          "evalops-engineer",
+          "meta-prompt-architect",
+          "token-economics-engineer",
+          "workflow-decomposer"
+        ],
+        "decide": [
+          "conductor"
+        ],
+        "act": [
+          "conductor"
+        ]
+      }
+    },
+    {
       "recipe": "feature-e2e",
       "workflow": "factory-feature-e2e.workflow.json",
       "loops": [
@@ -1496,6 +1590,67 @@
           "conductor",
           "resilience-engineer",
           "sre"
+        ]
+      }
+    },
+    {
+      "recipe": "initiative",
+      "workflow": "factory-initiative.workflow.json",
+      "loops": [
+        {
+          "loop": "initiative.review",
+          "approvalThreshold": "medium",
+          "allowedOwnerRoles": [
+            "product-manager"
+          ],
+          "ownerModes": {
+            "artifact-reviewer": [
+              "review"
+            ],
+            "product-manager": [
+              "initiative-brief"
+            ]
+          }
+        }
+      ],
+      "requiresGate": null,
+      "producesGate": "act",
+      "lastNode": "gate-act",
+      "lastMode": "gate",
+      "exclusive": true,
+      "loopStateFiles": [
+        "initiative.review.json"
+      ],
+      "lane": "govern",
+      "entryTypes": [
+        "initiative"
+      ],
+      "coversTypes": [
+        "initiative-brief"
+      ],
+      "stepRoles": [
+        "artifact-reviewer",
+        "conductor",
+        "finops",
+        "product-manager",
+        "solutions-architect"
+      ],
+      "stepRolesByPhase": {
+        "scope": [
+          "artifact-reviewer",
+          "conductor",
+          "finops",
+          "product-manager",
+          "solutions-architect"
+        ],
+        "assess": [
+          "conductor"
+        ],
+        "decide": [
+          "conductor"
+        ],
+        "act": [
+          "conductor"
         ]
       }
     }

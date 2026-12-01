@@ -1,0 +1,76 @@
+{
+  "feature": "ejemplo-portafolio-t1",
+  "decisionClass": "prioritization",
+  "reserved": false,
+  "summary": "Portafolio del trimestre con WSJF: entran reservas en grupo y la remediación de seguridad con fecha; quedan diferidas la app de socios y el rediseño del panel.",
+  "options": [
+    {
+      "id": "O1",
+      "title": "Corte en la capacidad del plan de equipos",
+      "pros": [
+        "Realista"
+      ],
+      "cons": [
+        "Dos iniciativas diferidas"
+      ]
+    },
+    {
+      "id": "O2",
+      "title": "Comprometer todas las iniciativas",
+      "pros": [
+        "Ninguna diferida"
+      ],
+      "cons": [
+        "Excede la capacidad en un tercio"
+      ]
+    }
+  ],
+  "recommendation": {
+    "option": "O1",
+    "rationale": "El plan de equipos no tiene capacidad para todo y el costo de demora favorece las dos primeras."
+  },
+  "risks": [
+    {
+      "id": "R1",
+      "description": "La remediación tarda más de lo estimado",
+      "likelihood": "medium",
+      "impact": "medium",
+      "mitigation": "Revisión a mitad del trimestre"
+    }
+  ],
+  "method": "wsjf",
+  "ranking": [
+    {
+      "initiative": "Remediación de seguridad con fecha",
+      "score": 13,
+      "rationale": "Requisito con fecha; tratado aparte del puntaje"
+    },
+    {
+      "initiative": "Reservas en grupo",
+      "score": 6.5,
+      "rationale": "Costo de demora 13 (valor 8, urgencia 3, riesgo 2) sobre tamaño 2"
+    }
+  ],
+  "capacity": "Dos equipos completos durante el trimestre según el plan de capacidad vigente",
+  "cutLine": "Después de reservas en grupo",
+  "deferred": [
+    "App de socios: tamaño grande; entra si se libera un equipo"
+  ],
+  "assumptions": [
+    "El costo de demora de reservas en grupo se basa en el abandono medido el trimestre anterior"
+  ],
+  "approvalPath": {
+    "approver": "agent:cpo",
+    "command": "node .megafactory/bin/factory.mjs delegated-approve --feature ejemplo-portafolio-t1 --what prioritization:t1 --by agent:cpo --role cpo --agent sdlc-cpo"
+  },
+  "actions": [
+    {
+      "id": "A1",
+      "title": "Revisión del portafolio a mitad de trimestre",
+      "entryType": "change",
+      "owner": "portfolio-manager",
+      "due": "2027-02-15",
+      "changeClassHint": "standard"
+    }
+  ]
+}

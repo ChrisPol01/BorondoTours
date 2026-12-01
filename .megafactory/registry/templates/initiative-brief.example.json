@@ -1,0 +1,39 @@
+{
+  "feature": "ejemplo-feature",
+  "objective": "Reducir las devoluciones tardías en la red de bibliotecas.",
+  "outcomes": [
+    {
+      "metric": "tasa de devoluciones a tiempo",
+      "baseline": 0.78,
+      "target": 0.85,
+      "by": "2027-06-30"
+    }
+  ],
+  "actions": [
+    {
+      "id": "IN1",
+      "title": "Recordatorios de devolución anticipados",
+      "entryType": "feature",
+      "owner": "product-manager",
+      "due": "2027-01-31"
+    }
+  ],
+  "methods": [
+    {
+      "method": "pre-mortem",
+      "trigger": null,
+      "actors": [
+        "product-manager"
+      ],
+      "data": {
+        "failureStories": [
+          "Historia de falla 1",
+          "Historia de falla 2",
+          "Historia de falla 3"
+        ]
+      },
+      "lessons": [],
+      "actions": []
+    }
+  ]
+}

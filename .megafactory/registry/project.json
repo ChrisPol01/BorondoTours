@@ -180,7 +180,7 @@
       "fmeaActionThreshold": 100
     },
     "learning": {
-      "shareToFactory": false,
+      "shareToFactory": true,
       "redactTerms": []
     }
   },

@@ -5,74 +5,126 @@
     "conductor"
   ],
   "areas": {
-    "architecture": {
-      "lead": "architecture-lead",
+    "corporate-it": {
+      "lead": "cio",
       "members": [
-        "api-contract",
-        "data-modeler",
-        "domain-rules",
-        "integrations",
-        "solutions-architect"
+        "endpoint-admin"
+      ]
+    },
+    "customer": {
+      "lead": "cco",
+      "members": [
+        "service-desk-l1",
+        "support-l2"
       ]
     },
     "engineering": {
-      "lead": "engineering-lead",
+      "lead": "cto",
       "members": [
+        "agile-coach",
+        "api-contract",
         "backend",
-        "content-seo",
+        "data-modeler",
+        "dba-prod",
+        "devops-sre",
+        "domain-rules",
         "engineering-manager",
+        "enterprise-architect",
         "frontend",
-        "uiux-a11y"
+        "integrations",
+        "release-manager",
+        "solutions-architect"
+      ]
+    },
+    "executive": {
+      "lead": "ceo",
+      "members": [
+        "ceo-col",
+        "ceo-sponsor",
+        "pmo-lead",
+        "portfolio-manager"
+      ]
+    },
+    "finance": {
+      "lead": "cfo",
+      "members": [
+        "contador-col",
+        "financiero-col",
+        "finops",
+        "revisorfiscal-col"
+      ]
+    },
+    "growth": {
+      "lead": "cmo",
+      "members": [
+        "content-seo"
+      ]
+    },
+    "legal": {
+      "lead": "clo",
+      "members": [
+        "compliance-officer",
+        "legal-col"
+      ]
+    },
+    "meta-factory": {
+      "lead": "meta-prompt-architect",
+      "members": [
+        "agent-tooling-integrator",
+        "evalops-engineer",
+        "token-economics-engineer",
+        "workflow-decomposer"
       ]
     },
     "operations": {
-      "lead": "operations-lead",
+      "lead": "coo",
       "members": [
         "on-call-engineer",
         "resilience-engineer",
-        "service-desk-l1",
         "service-owner",
-        "sre",
-        "support-l2"
+        "sre"
       ]
     },
     "orchestration": {
       "lead": null,
       "members": [
         "artifact-reviewer",
-        "conductor",
-        "cto"
+        "conductor"
       ]
     },
-    "platform": {
-      "lead": "platform-lead",
-      "members": [
-        "dba-prod",
-        "devops-sre",
-        "finops",
-        "release-manager"
-      ]
+    "people": {
+      "lead": "chro",
+      "members": []
     },
     "product": {
-      "lead": "product-lead",
+      "lead": "cpo",
       "members": [
         "business-analyst",
         "product-manager",
-        "tech-writer"
+        "tech-writer",
+        "uiux-a11y"
       ]
     },
     "quality": {
-      "lead": "quality-lead",
+      "lead": "vp-qa",
       "members": [
         "peer-reviewer",
         "qa-e2e"
       ]
     },
-    "security": {
-      "lead": "security-lead",
+    "revenue": {
+      "lead": "cro",
+      "members": []
+    },
+    "science-privacy": {
+      "lead": "cso",
       "members": [
-        "compliance-officer",
-        "dpo",
+        "dpo"
+      ]
+    },
+    "security": {
+      "lead": "ciso",
+      "members": [
         "security-architect",
         "security-auditor"
       ]
@@ -80,14 +132,19 @@
   },
   "nodes": [
     {
-      "role": "api-contract",
-      "area": "architecture",
+      "role": "agent-tooling-integrator",
+      "area": "meta-factory",
       "level": "member"
     },
     {
-      "role": "architecture-lead",
-      "area": "architecture",
-      "level": "lead"
+      "role": "agile-coach",
+      "area": "engineering",
+      "level": "member"
+    },
+    {
+      "role": "api-contract",
+      "area": "engineering",
+      "level": "member"
     },
     {
       "role": "artifact-reviewer",
@@ -105,8 +162,58 @@
       "level": "member"
     },
     {
-      "role": "compliance-officer",
+      "role": "cco",
+      "area": "customer",
+      "level": "lead"
+    },
+    {
+      "role": "ceo",
+      "area": "executive",
+      "level": "lead"
+    },
+    {
+      "role": "ceo-col",
+      "area": "executive",
+      "level": "member"
+    },
+    {
+      "role": "ceo-sponsor",
+      "area": "executive",
+      "level": "member"
+    },
+    {
+      "role": "cfo",
+      "area": "finance",
+      "level": "lead"
+    },
+    {
+      "role": "chro",
+      "area": "people",
+      "level": "lead"
+    },
+    {
+      "role": "cio",
+      "area": "corporate-it",
+      "level": "lead"
+    },
+    {
+      "role": "ciso",
       "area": "security",
+      "level": "lead"
+    },
+    {
+      "role": "clo",
+      "area": "legal",
+      "level": "lead"
+    },
+    {
+      "role": "cmo",
+      "area": "growth",
+      "level": "lead"
+    },
+    {
+      "role": "compliance-officer",
+      "area": "legal",
       "level": "member"
     },
     {
@@ -115,44 +222,69 @@
       "level": "high"
     },
     {
-      "role": "content-seo",
-      "area": "engineering",
+      "role": "contador-col",
+      "area": "finance",
       "level": "member"
     },
     {
+      "role": "content-seo",
+      "area": "growth",
+      "level": "member"
+    },
+    {
+      "role": "coo",
+      "area": "operations",
+      "level": "lead"
+    },
+    {
+      "role": "cpo",
+      "area": "product",
+      "level": "lead"
+    },
+    {
+      "role": "cro",
+      "area": "revenue",
+      "level": "lead"
+    },
+    {
+      "role": "cso",
+      "area": "science-privacy",
+      "level": "lead"
+    },
+    {
       "role": "cto",
-      "area": "orchestration",
+      "area": "engineering",
       "level": "executive"
     },
     {
       "role": "data-modeler",
-      "area": "architecture",
+      "area": "engineering",
       "level": "member"
     },
     {
       "role": "dba-prod",
-      "area": "platform",
+      "area": "engineering",
       "level": "member"
     },
     {
       "role": "devops-sre",
-      "area": "platform",
+      "area": "engineering",
       "level": "member"
     },
     {
       "role": "domain-rules",
-      "area": "architecture",
+      "area": "engineering",
       "level": "member"
     },
     {
       "role": "dpo",
-      "area": "security",
+      "area": "science-privacy",
       "level": "member"
     },
     {
-      "role": "engineering-lead",
-      "area": "engineering",
-      "level": "lead"
+      "role": "endpoint-admin",
+      "area": "corporate-it",
+      "level": "member"
     },
     {
       "role": "engineering-manager",
@@ -160,8 +292,23 @@
       "level": "member"
     },
     {
+      "role": "enterprise-architect",
+      "area": "engineering",
+      "level": "member"
+    },
+    {
+      "role": "evalops-engineer",
+      "area": "meta-factory",
+      "level": "member"
+    },
+    {
+      "role": "financiero-col",
+      "area": "finance",
+      "level": "member"
+    },
+    {
       "role": "finops",
-      "area": "platform",
+      "area": "finance",
       "level": "member"
     },
     {
@@ -171,8 +318,18 @@
     },
     {
       "role": "integrations",
-      "area": "architecture",
+      "area": "engineering",
       "level": "member"
+    },
+    {
+      "role": "legal-col",
+      "area": "legal",
+      "level": "member"
+    },
+    {
+      "role": "meta-prompt-architect",
+      "area": "meta-factory",
+      "level": "lead"
     },
     {
       "role": "on-call-engineer",
@@ -180,24 +337,19 @@
       "level": "member"
     },
     {
-      "role": "operations-lead",
-      "area": "operations",
-      "level": "lead"
-    },
-    {
       "role": "peer-reviewer",
       "area": "quality",
       "level": "member"
     },
     {
-      "role": "platform-lead",
-      "area": "platform",
-      "level": "lead"
+      "role": "pmo-lead",
+      "area": "executive",
+      "level": "member"
     },
     {
-      "role": "product-lead",
-      "area": "product",
-      "level": "lead"
+      "role": "portfolio-manager",
+      "area": "executive",
+      "level": "member"
     },
     {
       "role": "product-manager",
@@ -210,18 +362,18 @@
       "level": "member"
     },
     {
-      "role": "quality-lead",
-      "area": "quality",
-      "level": "lead"
-    },
-    {
       "role": "release-manager",
-      "area": "platform",
+      "area": "engineering",
       "level": "member"
     },
     {
       "role": "resilience-engineer",
       "area": "operations",
+      "level": "member"
+    },
+    {
+      "role": "revisorfiscal-col",
+      "area": "finance",
       "level": "member"
     },
     {
@@ -235,13 +387,8 @@
       "level": "member"
     },
     {
-      "role": "security-lead",
-      "area": "security",
-      "level": "lead"
-    },
-    {
       "role": "service-desk-l1",
-      "area": "operations",
+      "area": "customer",
       "level": "member"
     },
     {
@@ -251,7 +398,7 @@
     },
     {
       "role": "solutions-architect",
-      "area": "architecture",
+      "area": "engineering",
       "level": "member"
     },
     {
@@ -261,7 +408,7 @@
     },
     {
       "role": "support-l2",
-      "area": "operations",
+      "area": "customer",
       "level": "member"
     },
     {
@@ -270,12 +417,197 @@
       "level": "member"
     },
     {
+      "role": "token-economics-engineer",
+      "area": "meta-factory",
+      "level": "member"
+    },
+    {
       "role": "uiux-a11y",
-      "area": "engineering",
+      "area": "product",
+      "level": "member"
+    },
+    {
+      "role": "vp-qa",
+      "area": "quality",
+      "level": "lead"
+    },
+    {
+      "role": "workflow-decomposer",
+      "area": "meta-factory",
       "level": "member"
     }
   ],
   "edges": [
+    {
+      "from": "agent-tooling-integrator",
+      "to": "evalops-engineer",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:meta-factory"
+    },
+    {
+      "from": "agent-tooling-integrator",
+      "to": "token-economics-engineer",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:meta-factory"
+    },
+    {
+      "from": "agent-tooling-integrator",
+      "to": "workflow-decomposer",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:meta-factory"
+    },
+    {
+      "from": "agile-coach",
+      "to": "api-contract",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "agile-coach",
+      "to": "backend",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "agile-coach",
+      "to": "data-modeler",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "agile-coach",
+      "to": "dba-prod",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "agile-coach",
+      "to": "devops-sre",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "agile-coach",
+      "to": "domain-rules",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "agile-coach",
+      "to": "engineering-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "agile-coach",
+      "to": "enterprise-architect",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "agile-coach",
+      "to": "frontend",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "agile-coach",
+      "to": "integrations",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "agile-coach",
+      "to": "release-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "agile-coach",
+      "to": "solutions-architect",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "api-contract",
+      "to": "agile-coach",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "api-contract",
+      "to": "backend",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
     {
       "from": "api-contract",
       "to": "data-modeler",
@@ -284,7 +616,27 @@
         "consult",
         "cross-review"
       ],
-      "source": "area:architecture"
+      "source": "area:engineering"
+    },
+    {
+      "from": "api-contract",
+      "to": "dba-prod",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "api-contract",
+      "to": "devops-sre",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
     },
     {
       "from": "api-contract",
@@ -294,7 +646,37 @@
         "consult",
         "cross-review"
       ],
-      "source": "area:architecture"
+      "source": "area:engineering"
+    },
+    {
+      "from": "api-contract",
+      "to": "engineering-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "api-contract",
+      "to": "enterprise-architect",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "api-contract",
+      "to": "frontend",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
     },
     {
       "from": "api-contract",
@@ -304,7 +686,17 @@
         "consult",
         "cross-review"
       ],
-      "source": "area:architecture"
+      "source": "area:engineering"
+    },
+    {
+      "from": "api-contract",
+      "to": "release-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
     },
     {
       "from": "api-contract",
@@ -314,7 +706,7 @@
         "consult",
         "cross-review"
       ],
-      "source": "area:architecture"
+      "source": "area:engineering"
     },
     {
       "from": "artifact-reviewer",
@@ -328,7 +720,57 @@
     },
     {
       "from": "backend",
-      "to": "content-seo",
+      "to": "agile-coach",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "backend",
+      "to": "api-contract",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "backend",
+      "to": "data-modeler",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "backend",
+      "to": "dba-prod",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "backend",
+      "to": "devops-sre",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "backend",
+      "to": "domain-rules",
       "kind": "peer",
       "requestKinds": [
         "consult",
@@ -348,6 +790,16 @@
     },
     {
       "from": "backend",
+      "to": "enterprise-architect",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "backend",
       "to": "frontend",
       "kind": "peer",
       "requestKinds": [
@@ -358,7 +810,27 @@
     },
     {
       "from": "backend",
-      "to": "uiux-a11y",
+      "to": "integrations",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "backend",
+      "to": "release-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "backend",
+      "to": "solutions-architect",
       "kind": "peer",
       "requestKinds": [
         "consult",
@@ -387,34 +859,84 @@
       "source": "area:product"
     },
     {
-      "from": "compliance-officer",
-      "to": "dpo",
+      "from": "business-analyst",
+      "to": "uiux-a11y",
       "kind": "peer",
       "requestKinds": [
         "consult",
         "cross-review"
       ],
-      "source": "area:security"
+      "source": "area:product"
+    },
+    {
+      "from": "ceo-col",
+      "to": "ceo-sponsor",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:executive"
+    },
+    {
+      "from": "ceo-col",
+      "to": "pmo-lead",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:executive"
+    },
+    {
+      "from": "ceo-col",
+      "to": "portfolio-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:executive"
+    },
+    {
+      "from": "ceo-sponsor",
+      "to": "ceo-col",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:executive"
+    },
+    {
+      "from": "ceo-sponsor",
+      "to": "pmo-lead",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:executive"
+    },
+    {
+      "from": "ceo-sponsor",
+      "to": "portfolio-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:executive"
     },
     {
       "from": "compliance-officer",
-      "to": "security-architect",
+      "to": "legal-col",
       "kind": "peer",
       "requestKinds": [
         "consult",
         "cross-review"
       ],
-      "source": "area:security"
-    },
-    {
-      "from": "compliance-officer",
-      "to": "security-auditor",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:security"
+      "source": "area:legal"
     },
     {
       "from": "conductor",
@@ -427,7 +949,57 @@
       "source": "area:orchestration"
     },
     {
-      "from": "content-seo",
+      "from": "contador-col",
+      "to": "financiero-col",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:finance"
+    },
+    {
+      "from": "contador-col",
+      "to": "finops",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:finance"
+    },
+    {
+      "from": "contador-col",
+      "to": "revisorfiscal-col",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:finance"
+    },
+    {
+      "from": "data-modeler",
+      "to": "agile-coach",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "data-modeler",
+      "to": "api-contract",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "data-modeler",
       "to": "backend",
       "kind": "peer",
       "requestKinds": [
@@ -437,28 +1009,8 @@
       "source": "area:engineering"
     },
     {
-      "from": "content-seo",
-      "to": "engineering-manager",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:engineering"
-    },
-    {
-      "from": "content-seo",
-      "to": "frontend",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:engineering"
-    },
-    {
-      "from": "content-seo",
-      "to": "uiux-a11y",
+      "from": "data-modeler",
+      "to": "dba-prod",
       "kind": "peer",
       "requestKinds": [
         "consult",
@@ -468,13 +1020,13 @@
     },
     {
       "from": "data-modeler",
-      "to": "api-contract",
+      "to": "devops-sre",
       "kind": "peer",
       "requestKinds": [
         "consult",
         "cross-review"
       ],
-      "source": "area:architecture"
+      "source": "area:engineering"
     },
     {
       "from": "data-modeler",
@@ -484,7 +1036,37 @@
         "consult",
         "cross-review"
       ],
-      "source": "area:architecture"
+      "source": "area:engineering"
+    },
+    {
+      "from": "data-modeler",
+      "to": "engineering-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "data-modeler",
+      "to": "enterprise-architect",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "data-modeler",
+      "to": "frontend",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
     },
     {
       "from": "data-modeler",
@@ -494,7 +1076,17 @@
         "consult",
         "cross-review"
       ],
-      "source": "area:architecture"
+      "source": "area:engineering"
+    },
+    {
+      "from": "data-modeler",
+      "to": "release-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
     },
     {
       "from": "data-modeler",
@@ -504,7 +1096,47 @@
         "consult",
         "cross-review"
       ],
-      "source": "area:architecture"
+      "source": "area:engineering"
+    },
+    {
+      "from": "dba-prod",
+      "to": "agile-coach",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "dba-prod",
+      "to": "api-contract",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "dba-prod",
+      "to": "backend",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "dba-prod",
+      "to": "data-modeler",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
     },
     {
       "from": "dba-prod",
@@ -514,17 +1146,57 @@
         "consult",
         "cross-review"
       ],
-      "source": "area:platform"
+      "source": "area:engineering"
     },
     {
       "from": "dba-prod",
-      "to": "finops",
+      "to": "domain-rules",
       "kind": "peer",
       "requestKinds": [
         "consult",
         "cross-review"
       ],
-      "source": "area:platform"
+      "source": "area:engineering"
+    },
+    {
+      "from": "dba-prod",
+      "to": "engineering-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "dba-prod",
+      "to": "enterprise-architect",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "dba-prod",
+      "to": "frontend",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "dba-prod",
+      "to": "integrations",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
     },
     {
       "from": "dba-prod",
@@ -534,7 +1206,57 @@
         "consult",
         "cross-review"
       ],
-      "source": "area:platform"
+      "source": "area:engineering"
+    },
+    {
+      "from": "dba-prod",
+      "to": "solutions-architect",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "devops-sre",
+      "to": "agile-coach",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "devops-sre",
+      "to": "api-contract",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "devops-sre",
+      "to": "backend",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "devops-sre",
+      "to": "data-modeler",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
     },
     {
       "from": "devops-sre",
@@ -544,17 +1266,57 @@
         "consult",
         "cross-review"
       ],
-      "source": "area:platform"
+      "source": "area:engineering"
     },
     {
       "from": "devops-sre",
-      "to": "finops",
+      "to": "domain-rules",
       "kind": "peer",
       "requestKinds": [
         "consult",
         "cross-review"
       ],
-      "source": "area:platform"
+      "source": "area:engineering"
+    },
+    {
+      "from": "devops-sre",
+      "to": "engineering-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "devops-sre",
+      "to": "enterprise-architect",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "devops-sre",
+      "to": "frontend",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "devops-sre",
+      "to": "integrations",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
     },
     {
       "from": "devops-sre",
@@ -564,7 +1326,27 @@
         "consult",
         "cross-review"
       ],
-      "source": "area:platform"
+      "source": "area:engineering"
+    },
+    {
+      "from": "devops-sre",
+      "to": "solutions-architect",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "domain-rules",
+      "to": "agile-coach",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
     },
     {
       "from": "domain-rules",
@@ -574,7 +1356,17 @@
         "consult",
         "cross-review"
       ],
-      "source": "area:architecture"
+      "source": "area:engineering"
+    },
+    {
+      "from": "domain-rules",
+      "to": "backend",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
     },
     {
       "from": "domain-rules",
@@ -584,7 +1376,57 @@
         "consult",
         "cross-review"
       ],
-      "source": "area:architecture"
+      "source": "area:engineering"
+    },
+    {
+      "from": "domain-rules",
+      "to": "dba-prod",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "domain-rules",
+      "to": "devops-sre",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "domain-rules",
+      "to": "engineering-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "domain-rules",
+      "to": "enterprise-architect",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "domain-rules",
+      "to": "frontend",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
     },
     {
       "from": "domain-rules",
@@ -594,7 +1436,17 @@
         "consult",
         "cross-review"
       ],
-      "source": "area:architecture"
+      "source": "area:engineering"
+    },
+    {
+      "from": "domain-rules",
+      "to": "release-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
     },
     {
       "from": "domain-rules",
@@ -604,201 +1456,591 @@
         "consult",
         "cross-review"
       ],
-      "source": "area:architecture"
+      "source": "area:engineering"
     },
     {
-      "from": "dpo",
+      "from": "engineering-manager",
+      "to": "agile-coach",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "engineering-manager",
+      "to": "api-contract",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "engineering-manager",
+      "to": "backend",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "engineering-manager",
+      "to": "data-modeler",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "engineering-manager",
+      "to": "dba-prod",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "engineering-manager",
+      "to": "devops-sre",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "engineering-manager",
+      "to": "domain-rules",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "engineering-manager",
+      "to": "enterprise-architect",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "engineering-manager",
+      "to": "frontend",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "engineering-manager",
+      "to": "integrations",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "engineering-manager",
+      "to": "release-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "engineering-manager",
+      "to": "solutions-architect",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "enterprise-architect",
+      "to": "agile-coach",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "enterprise-architect",
+      "to": "api-contract",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "enterprise-architect",
+      "to": "backend",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "enterprise-architect",
+      "to": "data-modeler",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "enterprise-architect",
+      "to": "dba-prod",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "enterprise-architect",
+      "to": "devops-sre",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "enterprise-architect",
+      "to": "domain-rules",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "enterprise-architect",
+      "to": "engineering-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "enterprise-architect",
+      "to": "frontend",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "enterprise-architect",
+      "to": "integrations",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "enterprise-architect",
+      "to": "release-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "enterprise-architect",
+      "to": "solutions-architect",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "evalops-engineer",
+      "to": "agent-tooling-integrator",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:meta-factory"
+    },
+    {
+      "from": "evalops-engineer",
+      "to": "token-economics-engineer",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:meta-factory"
+    },
+    {
+      "from": "evalops-engineer",
+      "to": "workflow-decomposer",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:meta-factory"
+    },
+    {
+      "from": "financiero-col",
+      "to": "contador-col",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:finance"
+    },
+    {
+      "from": "financiero-col",
+      "to": "finops",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:finance"
+    },
+    {
+      "from": "financiero-col",
+      "to": "revisorfiscal-col",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:finance"
+    },
+    {
+      "from": "finops",
+      "to": "contador-col",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:finance"
+    },
+    {
+      "from": "finops",
+      "to": "financiero-col",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:finance"
+    },
+    {
+      "from": "finops",
+      "to": "revisorfiscal-col",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:finance"
+    },
+    {
+      "from": "frontend",
+      "to": "agile-coach",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "frontend",
+      "to": "api-contract",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "frontend",
+      "to": "backend",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "frontend",
+      "to": "data-modeler",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "frontend",
+      "to": "dba-prod",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "frontend",
+      "to": "devops-sre",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "frontend",
+      "to": "domain-rules",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "frontend",
+      "to": "engineering-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "frontend",
+      "to": "enterprise-architect",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "frontend",
+      "to": "integrations",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "frontend",
+      "to": "release-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "frontend",
+      "to": "solutions-architect",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "integrations",
+      "to": "agile-coach",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "integrations",
+      "to": "api-contract",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "integrations",
+      "to": "backend",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "integrations",
+      "to": "data-modeler",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "integrations",
+      "to": "dba-prod",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "integrations",
+      "to": "devops-sre",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "integrations",
+      "to": "domain-rules",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "integrations",
+      "to": "engineering-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "integrations",
+      "to": "enterprise-architect",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "integrations",
+      "to": "frontend",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "integrations",
+      "to": "release-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "integrations",
+      "to": "solutions-architect",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "legal-col",
       "to": "compliance-officer",
       "kind": "peer",
       "requestKinds": [
         "consult",
         "cross-review"
       ],
-      "source": "area:security"
-    },
-    {
-      "from": "dpo",
-      "to": "security-architect",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:security"
-    },
-    {
-      "from": "dpo",
-      "to": "security-auditor",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:security"
-    },
-    {
-      "from": "engineering-manager",
-      "to": "backend",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:engineering"
-    },
-    {
-      "from": "engineering-manager",
-      "to": "content-seo",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:engineering"
-    },
-    {
-      "from": "engineering-manager",
-      "to": "frontend",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:engineering"
-    },
-    {
-      "from": "engineering-manager",
-      "to": "uiux-a11y",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:engineering"
-    },
-    {
-      "from": "finops",
-      "to": "dba-prod",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:platform"
-    },
-    {
-      "from": "finops",
-      "to": "devops-sre",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:platform"
-    },
-    {
-      "from": "finops",
-      "to": "release-manager",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:platform"
-    },
-    {
-      "from": "frontend",
-      "to": "backend",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:engineering"
-    },
-    {
-      "from": "frontend",
-      "to": "content-seo",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:engineering"
-    },
-    {
-      "from": "frontend",
-      "to": "engineering-manager",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:engineering"
-    },
-    {
-      "from": "frontend",
-      "to": "uiux-a11y",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:engineering"
-    },
-    {
-      "from": "integrations",
-      "to": "api-contract",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:architecture"
-    },
-    {
-      "from": "integrations",
-      "to": "data-modeler",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:architecture"
-    },
-    {
-      "from": "integrations",
-      "to": "domain-rules",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:architecture"
-    },
-    {
-      "from": "integrations",
-      "to": "solutions-architect",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:architecture"
+      "source": "area:legal"
     },
     {
       "from": "on-call-engineer",
       "to": "resilience-engineer",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:operations"
-    },
-    {
-      "from": "on-call-engineer",
-      "to": "service-desk-l1",
       "kind": "peer",
       "requestKinds": [
         "consult",
@@ -827,16 +2069,6 @@
       "source": "area:operations"
     },
     {
-      "from": "on-call-engineer",
-      "to": "support-l2",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:operations"
-    },
-    {
       "from": "peer-reviewer",
       "to": "qa-e2e",
       "kind": "peer",
@@ -845,6 +2077,66 @@
         "cross-review"
       ],
       "source": "area:quality"
+    },
+    {
+      "from": "pmo-lead",
+      "to": "ceo-col",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:executive"
+    },
+    {
+      "from": "pmo-lead",
+      "to": "ceo-sponsor",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:executive"
+    },
+    {
+      "from": "pmo-lead",
+      "to": "portfolio-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:executive"
+    },
+    {
+      "from": "portfolio-manager",
+      "to": "ceo-col",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:executive"
+    },
+    {
+      "from": "portfolio-manager",
+      "to": "ceo-sponsor",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:executive"
+    },
+    {
+      "from": "portfolio-manager",
+      "to": "pmo-lead",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:executive"
     },
     {
       "from": "product-manager",
@@ -867,6 +2159,16 @@
       "source": "area:product"
     },
     {
+      "from": "product-manager",
+      "to": "uiux-a11y",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:product"
+    },
+    {
       "from": "qa-e2e",
       "to": "peer-reviewer",
       "kind": "peer",
@@ -878,13 +2180,53 @@
     },
     {
       "from": "release-manager",
+      "to": "agile-coach",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "release-manager",
+      "to": "api-contract",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "release-manager",
+      "to": "backend",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "release-manager",
+      "to": "data-modeler",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "release-manager",
       "to": "dba-prod",
       "kind": "peer",
       "requestKinds": [
         "consult",
         "cross-review"
       ],
-      "source": "area:platform"
+      "source": "area:engineering"
     },
     {
       "from": "release-manager",
@@ -894,31 +2236,71 @@
         "consult",
         "cross-review"
       ],
-      "source": "area:platform"
+      "source": "area:engineering"
     },
     {
       "from": "release-manager",
-      "to": "finops",
+      "to": "domain-rules",
       "kind": "peer",
       "requestKinds": [
         "consult",
         "cross-review"
       ],
-      "source": "area:platform"
+      "source": "area:engineering"
+    },
+    {
+      "from": "release-manager",
+      "to": "engineering-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "release-manager",
+      "to": "enterprise-architect",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "release-manager",
+      "to": "frontend",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "release-manager",
+      "to": "integrations",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "release-manager",
+      "to": "solutions-architect",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
     },
     {
       "from": "resilience-engineer",
       "to": "on-call-engineer",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:operations"
-    },
-    {
-      "from": "resilience-engineer",
-      "to": "service-desk-l1",
       "kind": "peer",
       "requestKinds": [
         "consult",
@@ -947,58 +2329,38 @@
       "source": "area:operations"
     },
     {
-      "from": "resilience-engineer",
-      "to": "support-l2",
+      "from": "revisorfiscal-col",
+      "to": "contador-col",
       "kind": "peer",
       "requestKinds": [
         "consult",
         "cross-review"
       ],
-      "source": "area:operations"
+      "source": "area:finance"
     },
     {
-      "from": "security-architect",
-      "to": "compliance-officer",
+      "from": "revisorfiscal-col",
+      "to": "financiero-col",
       "kind": "peer",
       "requestKinds": [
         "consult",
         "cross-review"
       ],
-      "source": "area:security"
+      "source": "area:finance"
     },
     {
-      "from": "security-architect",
-      "to": "dpo",
+      "from": "revisorfiscal-col",
+      "to": "finops",
       "kind": "peer",
       "requestKinds": [
         "consult",
         "cross-review"
       ],
-      "source": "area:security"
+      "source": "area:finance"
     },
     {
       "from": "security-architect",
       "to": "security-auditor",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:security"
-    },
-    {
-      "from": "security-auditor",
-      "to": "compliance-officer",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:security"
-    },
-    {
-      "from": "security-auditor",
-      "to": "dpo",
       "kind": "peer",
       "requestKinds": [
         "consult",
@@ -1018,53 +2380,13 @@
     },
     {
       "from": "service-desk-l1",
-      "to": "on-call-engineer",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:operations"
-    },
-    {
-      "from": "service-desk-l1",
-      "to": "resilience-engineer",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:operations"
-    },
-    {
-      "from": "service-desk-l1",
-      "to": "service-owner",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:operations"
-    },
-    {
-      "from": "service-desk-l1",
-      "to": "sre",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:operations"
-    },
-    {
-      "from": "service-desk-l1",
       "to": "support-l2",
       "kind": "peer",
       "requestKinds": [
         "consult",
         "cross-review"
       ],
-      "source": "area:operations"
+      "source": "area:customer"
     },
     {
       "from": "service-owner",
@@ -1088,16 +2410,6 @@
     },
     {
       "from": "service-owner",
-      "to": "service-desk-l1",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:operations"
-    },
-    {
-      "from": "service-owner",
       "to": "sre",
       "kind": "peer",
       "requestKinds": [
@@ -1107,14 +2419,14 @@
       "source": "area:operations"
     },
     {
-      "from": "service-owner",
-      "to": "support-l2",
+      "from": "solutions-architect",
+      "to": "agile-coach",
       "kind": "peer",
       "requestKinds": [
         "consult",
         "cross-review"
       ],
-      "source": "area:operations"
+      "source": "area:engineering"
     },
     {
       "from": "solutions-architect",
@@ -1124,7 +2436,17 @@
         "consult",
         "cross-review"
       ],
-      "source": "area:architecture"
+      "source": "area:engineering"
+    },
+    {
+      "from": "solutions-architect",
+      "to": "backend",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
     },
     {
       "from": "solutions-architect",
@@ -1134,7 +2456,27 @@
         "consult",
         "cross-review"
       ],
-      "source": "area:architecture"
+      "source": "area:engineering"
+    },
+    {
+      "from": "solutions-architect",
+      "to": "dba-prod",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "solutions-architect",
+      "to": "devops-sre",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
     },
     {
       "from": "solutions-architect",
@@ -1144,7 +2486,37 @@
         "consult",
         "cross-review"
       ],
-      "source": "area:architecture"
+      "source": "area:engineering"
+    },
+    {
+      "from": "solutions-architect",
+      "to": "engineering-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "solutions-architect",
+      "to": "enterprise-architect",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "solutions-architect",
+      "to": "frontend",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
     },
     {
       "from": "solutions-architect",
@@ -1154,7 +2526,17 @@
         "consult",
         "cross-review"
       ],
-      "source": "area:architecture"
+      "source": "area:engineering"
+    },
+    {
+      "from": "solutions-architect",
+      "to": "release-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:engineering"
     },
     {
       "from": "sre",
@@ -1178,47 +2560,7 @@
     },
     {
       "from": "sre",
-      "to": "service-desk-l1",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:operations"
-    },
-    {
-      "from": "sre",
       "to": "service-owner",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:operations"
-    },
-    {
-      "from": "sre",
-      "to": "support-l2",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:operations"
-    },
-    {
-      "from": "support-l2",
-      "to": "on-call-engineer",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:operations"
-    },
-    {
-      "from": "support-l2",
-      "to": "resilience-engineer",
       "kind": "peer",
       "requestKinds": [
         "consult",
@@ -1234,27 +2576,7 @@
         "consult",
         "cross-review"
       ],
-      "source": "area:operations"
-    },
-    {
-      "from": "support-l2",
-      "to": "service-owner",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:operations"
-    },
-    {
-      "from": "support-l2",
-      "to": "sre",
-      "kind": "peer",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "area:operations"
+      "source": "area:customer"
     },
     {
       "from": "tech-writer",
@@ -1277,94 +2599,143 @@
       "source": "area:product"
     },
     {
-      "from": "uiux-a11y",
-      "to": "backend",
+      "from": "tech-writer",
+      "to": "uiux-a11y",
       "kind": "peer",
       "requestKinds": [
         "consult",
         "cross-review"
       ],
-      "source": "area:engineering"
+      "source": "area:product"
     },
     {
-      "from": "uiux-a11y",
-      "to": "content-seo",
+      "from": "token-economics-engineer",
+      "to": "agent-tooling-integrator",
       "kind": "peer",
       "requestKinds": [
         "consult",
         "cross-review"
       ],
-      "source": "area:engineering"
+      "source": "area:meta-factory"
     },
     {
-      "from": "uiux-a11y",
-      "to": "engineering-manager",
+      "from": "token-economics-engineer",
+      "to": "evalops-engineer",
       "kind": "peer",
       "requestKinds": [
         "consult",
         "cross-review"
       ],
-      "source": "area:engineering"
+      "source": "area:meta-factory"
     },
     {
-      "from": "uiux-a11y",
-      "to": "frontend",
+      "from": "token-economics-engineer",
+      "to": "workflow-decomposer",
       "kind": "peer",
       "requestKinds": [
         "consult",
         "cross-review"
       ],
-      "source": "area:engineering"
+      "source": "area:meta-factory"
     },
     {
-      "from": "api-contract",
-      "to": "backend",
+      "from": "uiux-a11y",
+      "to": "business-analyst",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:product"
+    },
+    {
+      "from": "uiux-a11y",
+      "to": "product-manager",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:product"
+    },
+    {
+      "from": "uiux-a11y",
+      "to": "tech-writer",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:product"
+    },
+    {
+      "from": "workflow-decomposer",
+      "to": "agent-tooling-integrator",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:meta-factory"
+    },
+    {
+      "from": "workflow-decomposer",
+      "to": "evalops-engineer",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:meta-factory"
+    },
+    {
+      "from": "workflow-decomposer",
+      "to": "token-economics-engineer",
+      "kind": "peer",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "area:meta-factory"
+    },
+    {
+      "from": "agent-tooling-integrator",
+      "to": "security-architect",
       "kind": "peer-extra",
       "requestKinds": [
         "consult",
         "cross-review"
       ],
-      "source": "kit:backend"
+      "source": "kit:agent-tooling-integrator"
     },
     {
-      "from": "api-contract",
-      "to": "frontend",
+      "from": "agile-coach",
+      "to": "coo",
       "kind": "peer-extra",
       "requestKinds": [
         "consult",
         "cross-review"
       ],
-      "source": "kit:frontend"
+      "source": "kit:agile-coach,kit:coo"
     },
     {
-      "from": "backend",
-      "to": "api-contract",
+      "from": "agile-coach",
+      "to": "pmo-lead",
       "kind": "peer-extra",
       "requestKinds": [
         "consult",
         "cross-review"
       ],
-      "source": "kit:backend"
+      "source": "kit:agile-coach"
     },
     {
-      "from": "backend",
-      "to": "data-modeler",
+      "from": "agile-coach",
+      "to": "workflow-decomposer",
       "kind": "peer-extra",
       "requestKinds": [
-        "consult",
-        "cross-review"
+        "consult"
       ],
-      "source": "kit:backend"
-    },
-    {
-      "from": "backend",
-      "to": "integrations",
-      "kind": "peer-extra",
-      "requestKinds": [
-        "consult",
-        "cross-review"
-      ],
-      "source": "kit:backend"
+      "source": "kit:workflow-decomposer"
     },
     {
       "from": "backend",
@@ -1385,6 +2756,269 @@
         "cross-review"
       ],
       "source": "kit:support-l2"
+    },
+    {
+      "from": "cco",
+      "to": "product-manager",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:cco"
+    },
+    {
+      "from": "cco",
+      "to": "service-owner",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult"
+      ],
+      "source": "kit:cco"
+    },
+    {
+      "from": "ceo",
+      "to": "cpo",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:ceo,kit:cpo"
+    },
+    {
+      "from": "ceo",
+      "to": "cto",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:ceo,kit:cto"
+    },
+    {
+      "from": "ceo-col",
+      "to": "contador-col",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult"
+      ],
+      "source": "kit:ceo-col,kit:contador-col"
+    },
+    {
+      "from": "ceo-col",
+      "to": "financiero-col",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:ceo-col,kit:financiero-col"
+    },
+    {
+      "from": "ceo-col",
+      "to": "legal-col",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:ceo-col,kit:legal-col"
+    },
+    {
+      "from": "ceo-col",
+      "to": "revisorfiscal-col",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult"
+      ],
+      "source": "kit:ceo-col,kit:revisorfiscal-col"
+    },
+    {
+      "from": "ceo-sponsor",
+      "to": "cfo",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:ceo-sponsor,kit:cfo"
+    },
+    {
+      "from": "ceo-sponsor",
+      "to": "chro",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult"
+      ],
+      "source": "kit:chro"
+    },
+    {
+      "from": "ceo-sponsor",
+      "to": "cmo",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:cmo"
+    },
+    {
+      "from": "cfo",
+      "to": "ceo-sponsor",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:ceo-sponsor,kit:cfo"
+    },
+    {
+      "from": "cfo",
+      "to": "chro",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:chro"
+    },
+    {
+      "from": "cfo",
+      "to": "cro",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:cro"
+    },
+    {
+      "from": "cfo",
+      "to": "portfolio-manager",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:cfo,kit:portfolio-manager"
+    },
+    {
+      "from": "chro",
+      "to": "ceo-sponsor",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult"
+      ],
+      "source": "kit:chro"
+    },
+    {
+      "from": "chro",
+      "to": "cfo",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:chro"
+    },
+    {
+      "from": "cio",
+      "to": "ciso",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:cio,kit:ciso"
+    },
+    {
+      "from": "cio",
+      "to": "enterprise-architect",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:cio,kit:enterprise-architect"
+    },
+    {
+      "from": "ciso",
+      "to": "cio",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:cio,kit:ciso"
+    },
+    {
+      "from": "ciso",
+      "to": "clo",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult"
+      ],
+      "source": "kit:clo"
+    },
+    {
+      "from": "ciso",
+      "to": "enterprise-architect",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:enterprise-architect"
+    },
+    {
+      "from": "clo",
+      "to": "ciso",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult"
+      ],
+      "source": "kit:clo"
+    },
+    {
+      "from": "clo",
+      "to": "dpo",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:clo"
+    },
+    {
+      "from": "cmo",
+      "to": "ceo-sponsor",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:cmo"
+    },
+    {
+      "from": "cmo",
+      "to": "product-manager",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:cmo"
+    },
+    {
+      "from": "compliance-officer",
+      "to": "endpoint-admin",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:endpoint-admin"
     },
     {
       "from": "compliance-officer",
@@ -1397,34 +3031,162 @@
       "source": "kit:compliance-officer"
     },
     {
-      "from": "data-modeler",
-      "to": "backend",
+      "from": "contador-col",
+      "to": "ceo-col",
       "kind": "peer-extra",
       "requestKinds": [
-        "consult",
-        "cross-review"
+        "consult"
       ],
-      "source": "kit:backend"
+      "source": "kit:ceo-col,kit:contador-col"
     },
     {
-      "from": "data-modeler",
-      "to": "dba-prod",
+      "from": "contador-col",
+      "to": "legal-col",
       "kind": "peer-extra",
       "requestKinds": [
-        "consult",
-        "cross-review"
+        "consult"
       ],
-      "source": "kit:dba-prod"
+      "source": "kit:contador-col,kit:legal-col"
     },
     {
-      "from": "dba-prod",
-      "to": "data-modeler",
+      "from": "content-seo",
+      "to": "frontend",
       "kind": "peer-extra",
       "requestKinds": [
         "consult",
         "cross-review"
       ],
-      "source": "kit:dba-prod"
+      "source": "kit:content-seo"
+    },
+    {
+      "from": "content-seo",
+      "to": "product-manager",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:content-seo"
+    },
+    {
+      "from": "coo",
+      "to": "agile-coach",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:agile-coach,kit:coo"
+    },
+    {
+      "from": "coo",
+      "to": "pmo-lead",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:coo,kit:pmo-lead"
+    },
+    {
+      "from": "cpo",
+      "to": "ceo",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:ceo,kit:cpo"
+    },
+    {
+      "from": "cpo",
+      "to": "cto",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:cpo,kit:cto"
+    },
+    {
+      "from": "cpo",
+      "to": "vp-qa",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:vp-qa"
+    },
+    {
+      "from": "cro",
+      "to": "cfo",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:cro"
+    },
+    {
+      "from": "cro",
+      "to": "product-manager",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:cro"
+    },
+    {
+      "from": "cso",
+      "to": "cto",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:cso"
+    },
+    {
+      "from": "cto",
+      "to": "ceo",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:ceo,kit:cto"
+    },
+    {
+      "from": "cto",
+      "to": "cpo",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:cpo,kit:cto"
+    },
+    {
+      "from": "cto",
+      "to": "cso",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:cso"
+    },
+    {
+      "from": "cto",
+      "to": "vp-qa",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:cto,kit:vp-qa"
     },
     {
       "from": "dba-prod",
@@ -1435,6 +3197,25 @@
         "cross-review"
       ],
       "source": "kit:dba-prod"
+    },
+    {
+      "from": "devops-sre",
+      "to": "endpoint-admin",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult"
+      ],
+      "source": "kit:endpoint-admin"
+    },
+    {
+      "from": "devops-sre",
+      "to": "finops",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:finops"
     },
     {
       "from": "devops-sre",
@@ -1467,6 +3248,74 @@
       "source": "kit:devops-sre"
     },
     {
+      "from": "dpo",
+      "to": "clo",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:clo"
+    },
+    {
+      "from": "endpoint-admin",
+      "to": "compliance-officer",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:endpoint-admin"
+    },
+    {
+      "from": "endpoint-admin",
+      "to": "devops-sre",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult"
+      ],
+      "source": "kit:endpoint-admin"
+    },
+    {
+      "from": "endpoint-admin",
+      "to": "finops",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult"
+      ],
+      "source": "kit:endpoint-admin"
+    },
+    {
+      "from": "endpoint-admin",
+      "to": "security-auditor",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:endpoint-admin"
+    },
+    {
+      "from": "engineering-manager",
+      "to": "pmo-lead",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:pmo-lead"
+    },
+    {
+      "from": "engineering-manager",
+      "to": "portfolio-manager",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:engineering-manager,kit:portfolio-manager"
+    },
+    {
       "from": "engineering-manager",
       "to": "sre",
       "kind": "peer-extra",
@@ -1475,6 +3324,64 @@
         "cross-review"
       ],
       "source": "kit:engineering-manager"
+    },
+    {
+      "from": "enterprise-architect",
+      "to": "cio",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:cio,kit:enterprise-architect"
+    },
+    {
+      "from": "enterprise-architect",
+      "to": "ciso",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:enterprise-architect"
+    },
+    {
+      "from": "financiero-col",
+      "to": "ceo-col",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:ceo-col,kit:financiero-col"
+    },
+    {
+      "from": "financiero-col",
+      "to": "legal-col",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult"
+      ],
+      "source": "kit:financiero-col,kit:legal-col"
+    },
+    {
+      "from": "finops",
+      "to": "devops-sre",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:finops"
+    },
+    {
+      "from": "finops",
+      "to": "endpoint-admin",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult"
+      ],
+      "source": "kit:endpoint-admin"
     },
     {
       "from": "finops",
@@ -1497,14 +3404,23 @@
       "source": "kit:finops"
     },
     {
+      "from": "finops",
+      "to": "token-economics-engineer",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult"
+      ],
+      "source": "kit:token-economics-engineer"
+    },
+    {
       "from": "frontend",
-      "to": "api-contract",
+      "to": "content-seo",
       "kind": "peer-extra",
       "requestKinds": [
         "consult",
         "cross-review"
       ],
-      "source": "kit:frontend"
+      "source": "kit:content-seo"
     },
     {
       "from": "frontend",
@@ -1527,14 +3443,51 @@
       "source": "kit:support-l2"
     },
     {
-      "from": "integrations",
-      "to": "backend",
+      "from": "legal-col",
+      "to": "ceo-col",
       "kind": "peer-extra",
       "requestKinds": [
         "consult",
         "cross-review"
       ],
-      "source": "kit:backend"
+      "source": "kit:ceo-col,kit:legal-col"
+    },
+    {
+      "from": "legal-col",
+      "to": "contador-col",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult"
+      ],
+      "source": "kit:contador-col,kit:legal-col"
+    },
+    {
+      "from": "legal-col",
+      "to": "financiero-col",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult"
+      ],
+      "source": "kit:financiero-col,kit:legal-col"
+    },
+    {
+      "from": "legal-col",
+      "to": "revisorfiscal-col",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult"
+      ],
+      "source": "kit:legal-col,kit:revisorfiscal-col"
+    },
+    {
+      "from": "legal-col",
+      "to": "tech-writer",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:legal-col"
     },
     {
       "from": "on-call-engineer",
@@ -1567,6 +3520,76 @@
       "source": "kit:peer-reviewer"
     },
     {
+      "from": "pmo-lead",
+      "to": "agile-coach",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:agile-coach"
+    },
+    {
+      "from": "pmo-lead",
+      "to": "coo",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:coo,kit:pmo-lead"
+    },
+    {
+      "from": "pmo-lead",
+      "to": "engineering-manager",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:pmo-lead"
+    },
+    {
+      "from": "portfolio-manager",
+      "to": "cfo",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:cfo,kit:portfolio-manager"
+    },
+    {
+      "from": "portfolio-manager",
+      "to": "engineering-manager",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:engineering-manager,kit:portfolio-manager"
+    },
+    {
+      "from": "product-manager",
+      "to": "cco",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:cco"
+    },
+    {
+      "from": "product-manager",
+      "to": "cmo",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:cmo"
+    },
+    {
       "from": "product-manager",
       "to": "compliance-officer",
       "kind": "peer-extra",
@@ -1575,6 +3598,26 @@
         "cross-review"
       ],
       "source": "kit:compliance-officer"
+    },
+    {
+      "from": "product-manager",
+      "to": "content-seo",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:content-seo"
+    },
+    {
+      "from": "product-manager",
+      "to": "cro",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:cro"
     },
     {
       "from": "product-manager",
@@ -1637,6 +3680,44 @@
       "source": "kit:devops-sre"
     },
     {
+      "from": "revisorfiscal-col",
+      "to": "ceo-col",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult"
+      ],
+      "source": "kit:ceo-col,kit:revisorfiscal-col"
+    },
+    {
+      "from": "revisorfiscal-col",
+      "to": "legal-col",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult"
+      ],
+      "source": "kit:legal-col,kit:revisorfiscal-col"
+    },
+    {
+      "from": "security-architect",
+      "to": "agent-tooling-integrator",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:agent-tooling-integrator"
+    },
+    {
+      "from": "security-auditor",
+      "to": "endpoint-admin",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:endpoint-admin"
+    },
+    {
       "from": "security-auditor",
       "to": "peer-reviewer",
       "kind": "peer-extra",
@@ -1655,6 +3736,15 @@
         "cross-review"
       ],
       "source": "kit:service-desk-l1"
+    },
+    {
+      "from": "service-owner",
+      "to": "cco",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult"
+      ],
+      "source": "kit:cco"
     },
     {
       "from": "service-owner",
@@ -1758,6 +3848,16 @@
     },
     {
       "from": "tech-writer",
+      "to": "legal-col",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:legal-col"
+    },
+    {
+      "from": "tech-writer",
       "to": "service-desk-l1",
       "kind": "peer-extra",
       "requestKinds": [
@@ -1775,6 +3875,44 @@
         "cross-review"
       ],
       "source": "kit:tech-writer"
+    },
+    {
+      "from": "token-economics-engineer",
+      "to": "finops",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult"
+      ],
+      "source": "kit:token-economics-engineer"
+    },
+    {
+      "from": "vp-qa",
+      "to": "cpo",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:vp-qa"
+    },
+    {
+      "from": "vp-qa",
+      "to": "cto",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult",
+        "cross-review"
+      ],
+      "source": "kit:cto,kit:vp-qa"
+    },
+    {
+      "from": "workflow-decomposer",
+      "to": "agile-coach",
+      "kind": "peer-extra",
+      "requestKinds": [
+        "consult"
+      ],
+      "source": "kit:workflow-decomposer"
     },
     {
       "from": "api-contract",
@@ -1829,6 +3967,51 @@
         "cross-review"
       ],
       "source": "type:edge-cases"
+    },
+    {
+      "from": "ceo-sponsor",
+      "to": "cfo",
+      "kind": "cosign",
+      "requestKinds": [
+        "cross-review"
+      ],
+      "source": "type:sponsorship-decision"
+    },
+    {
+      "from": "cfo",
+      "to": "ceo-sponsor",
+      "kind": "cosign",
+      "requestKinds": [
+        "cross-review"
+      ],
+      "source": "type:budget-decision"
+    },
+    {
+      "from": "cio",
+      "to": "cfo",
+      "kind": "cosign",
+      "requestKinds": [
+        "cross-review"
+      ],
+      "source": "type:sourcing-decision"
+    },
+    {
+      "from": "cio",
+      "to": "enterprise-architect",
+      "kind": "cosign",
+      "requestKinds": [
+        "cross-review"
+      ],
+      "source": "type:sourcing-decision"
+    },
+    {
+      "from": "ciso",
+      "to": "cio",
+      "kind": "cosign",
+      "requestKinds": [
+        "cross-review"
+      ],
+      "source": "type:security-risk-decision"
     },
     {
       "from": "compliance-officer",
@@ -1865,6 +4048,15 @@
         "cross-review"
       ],
       "source": "type:compliance-requirements"
+    },
+    {
+      "from": "coo",
+      "to": "engineering-manager",
+      "kind": "cosign",
+      "requestKinds": [
+        "cross-review"
+      ],
+      "source": "type:operating-model-review"
     },
     {
       "from": "data-modeler",
@@ -1931,12 +4123,21 @@
     },
     {
       "from": "engineering-manager",
-      "to": "artifact-reviewer",
+      "to": "pmo-lead",
       "kind": "cosign",
       "requestKinds": [
         "cross-review"
       ],
       "source": "type:team-capacity-plan"
+    },
+    {
+      "from": "enterprise-architect",
+      "to": "cio",
+      "kind": "cosign",
+      "requestKinds": [
+        "cross-review"
+      ],
+      "source": "type:architecture-roadmap"
     },
     {
       "from": "finops",
@@ -1966,6 +4167,15 @@
       "source": "type:integrations"
     },
     {
+      "from": "portfolio-manager",
+      "to": "ceo-sponsor",
+      "kind": "cosign",
+      "requestKinds": [
+        "cross-review"
+      ],
+      "source": "type:portfolio-prioritization"
+    },
+    {
       "from": "product-manager",
       "to": "business-analyst",
       "kind": "cosign",
@@ -1985,12 +4195,21 @@
     },
     {
       "from": "product-manager",
+      "to": "finops",
+      "kind": "cosign",
+      "requestKinds": [
+        "cross-review"
+      ],
+      "source": "type:initiative-brief"
+    },
+    {
+      "from": "product-manager",
       "to": "solutions-architect",
       "kind": "cosign",
       "requestKinds": [
         "cross-review"
       ],
-      "source": "type:prd"
+      "source": "type:initiative-brief,type:prd"
     },
     {
       "from": "release-manager",
@@ -2137,15 +4356,22 @@
       "source": "type:a11y-rules,type:design-tokens"
     },
     {
-      "from": "api-contract",
-      "to": "backend",
+      "from": "agent-tooling-integrator",
+      "to": "integrations",
       "kind": "backup",
       "requestKinds": [],
       "source": "agents:backupAgent"
     },
     {
-      "from": "architecture-lead",
-      "to": "conductor",
+      "from": "agile-coach",
+      "to": "engineering-manager",
+      "kind": "backup",
+      "requestKinds": [],
+      "source": "agents:backupAgent"
+    },
+    {
+      "from": "api-contract",
+      "to": "backend",
       "kind": "backup",
       "requestKinds": [],
       "source": "agents:backupAgent"
@@ -2172,6 +4398,62 @@
       "source": "agents:backupAgent"
     },
     {
+      "from": "cco",
+      "to": "conductor",
+      "kind": "backup",
+      "requestKinds": [],
+      "source": "agents:backupAgent"
+    },
+    {
+      "from": "ceo",
+      "to": "conductor",
+      "kind": "backup",
+      "requestKinds": [],
+      "source": "agents:backupAgent"
+    },
+    {
+      "from": "ceo-sponsor",
+      "to": "product-manager",
+      "kind": "backup",
+      "requestKinds": [],
+      "source": "agents:backupAgent"
+    },
+    {
+      "from": "cfo",
+      "to": "finops",
+      "kind": "backup",
+      "requestKinds": [],
+      "source": "agents:backupAgent"
+    },
+    {
+      "from": "chro",
+      "to": "conductor",
+      "kind": "backup",
+      "requestKinds": [],
+      "source": "agents:backupAgent"
+    },
+    {
+      "from": "cio",
+      "to": "solutions-architect",
+      "kind": "backup",
+      "requestKinds": [],
+      "source": "agents:backupAgent"
+    },
+    {
+      "from": "ciso",
+      "to": "security-architect",
+      "kind": "backup",
+      "requestKinds": [],
+      "source": "agents:backupAgent"
+    },
+    {
+      "from": "clo",
+      "to": "conductor",
+      "kind": "backup",
+      "requestKinds": [],
+      "source": "agents:backupAgent"
+    },
+    {
       "from": "compliance-officer",
       "to": "security-architect",
       "kind": "backup",
@@ -2188,6 +4470,20 @@
     {
       "from": "content-seo",
       "to": "frontend",
+      "kind": "backup",
+      "requestKinds": [],
+      "source": "agents:backupAgent"
+    },
+    {
+      "from": "cpo",
+      "to": "conductor",
+      "kind": "backup",
+      "requestKinds": [],
+      "source": "agents:backupAgent"
+    },
+    {
+      "from": "cso",
+      "to": "conductor",
       "kind": "backup",
       "requestKinds": [],
       "source": "agents:backupAgent"
@@ -2235,8 +4531,22 @@
       "source": "agents:backupAgent"
     },
     {
-      "from": "engineering-lead",
-      "to": "conductor",
+      "from": "endpoint-admin",
+      "to": "security-auditor",
+      "kind": "backup",
+      "requestKinds": [],
+      "source": "agents:backupAgent"
+    },
+    {
+      "from": "engineering-manager",
+      "to": "agile-coach",
+      "kind": "backup",
+      "requestKinds": [],
+      "source": "agents:backupAgent"
+    },
+    {
+      "from": "enterprise-architect",
+      "to": "solutions-architect",
       "kind": "backup",
       "requestKinds": [],
       "source": "agents:backupAgent"
@@ -2263,15 +4573,15 @@
       "source": "agents:backupAgent"
     },
     {
-      "from": "on-call-engineer",
-      "to": "devops-sre",
+      "from": "legal-col",
+      "to": "compliance-officer",
       "kind": "backup",
       "requestKinds": [],
       "source": "agents:backupAgent"
     },
     {
-      "from": "operations-lead",
-      "to": "conductor",
+      "from": "on-call-engineer",
+      "to": "devops-sre",
       "kind": "backup",
       "requestKinds": [],
       "source": "agents:backupAgent"
@@ -2284,15 +4594,15 @@
       "source": "agents:backupAgent"
     },
     {
-      "from": "platform-lead",
-      "to": "conductor",
+      "from": "pmo-lead",
+      "to": "product-manager",
       "kind": "backup",
       "requestKinds": [],
       "source": "agents:backupAgent"
     },
     {
-      "from": "product-lead",
-      "to": "conductor",
+      "from": "portfolio-manager",
+      "to": "product-manager",
       "kind": "backup",
       "requestKinds": [],
       "source": "agents:backupAgent"
@@ -2307,13 +4617,6 @@
     {
       "from": "qa-e2e",
       "to": "frontend",
-      "kind": "backup",
-      "requestKinds": [],
-      "source": "agents:backupAgent"
-    },
-    {
-      "from": "quality-lead",
-      "to": "conductor",
       "kind": "backup",
       "requestKinds": [],
       "source": "agents:backupAgent"
@@ -2347,13 +4650,6 @@
       "source": "agents:backupAgent"
     },
     {
-      "from": "security-lead",
-      "to": "conductor",
-      "kind": "backup",
-      "requestKinds": [],
-      "source": "agents:backupAgent"
-    },
-    {
       "from": "service-desk-l1",
       "to": "support-l2",
       "kind": "backup",
@@ -2382,6 +4678,13 @@
       "source": "agents:backupAgent"
     },
     {
+      "from": "token-economics-engineer",
+      "to": "finops",
+      "kind": "backup",
+      "requestKinds": [],
+      "source": "agents:backupAgent"
+    },
+    {
       "from": "uiux-a11y",
       "to": "frontend",
       "kind": "backup",
@@ -2389,15 +4692,36 @@
       "source": "agents:backupAgent"
     },
     {
+      "from": "vp-qa",
+      "to": "conductor",
+      "kind": "backup",
+      "requestKinds": [],
+      "source": "agents:backupAgent"
+    },
+    {
+      "from": "workflow-decomposer",
+      "to": "agile-coach",
+      "kind": "backup",
+      "requestKinds": [],
+      "source": "agents:backupAgent"
+    },
+    {
       "from": "conductor",
-      "to": "api-contract",
+      "to": "agent-tooling-integrator",
       "kind": "subagent",
       "requestKinds": [],
       "source": "agents:availableAgents"
     },
     {
       "from": "conductor",
-      "to": "architecture-lead",
+      "to": "agile-coach",
+      "kind": "subagent",
+      "requestKinds": [],
+      "source": "agents:availableAgents"
+    },
+    {
+      "from": "conductor",
+      "to": "api-contract",
       "kind": "subagent",
       "requestKinds": [],
       "source": "agents:availableAgents"
@@ -2425,6 +4749,76 @@
     },
     {
       "from": "conductor",
+      "to": "cco",
+      "kind": "subagent",
+      "requestKinds": [],
+      "source": "agents:availableAgents"
+    },
+    {
+      "from": "conductor",
+      "to": "ceo",
+      "kind": "subagent",
+      "requestKinds": [],
+      "source": "agents:availableAgents"
+    },
+    {
+      "from": "conductor",
+      "to": "ceo-col",
+      "kind": "subagent",
+      "requestKinds": [],
+      "source": "agents:availableAgents"
+    },
+    {
+      "from": "conductor",
+      "to": "ceo-sponsor",
+      "kind": "subagent",
+      "requestKinds": [],
+      "source": "agents:availableAgents"
+    },
+    {
+      "from": "conductor",
+      "to": "cfo",
+      "kind": "subagent",
+      "requestKinds": [],
+      "source": "agents:availableAgents"
+    },
+    {
+      "from": "conductor",
+      "to": "chro",
+      "kind": "subagent",
+      "requestKinds": [],
+      "source": "agents:availableAgents"
+    },
+    {
+      "from": "conductor",
+      "to": "cio",
+      "kind": "subagent",
+      "requestKinds": [],
+      "source": "agents:availableAgents"
+    },
+    {
+      "from": "conductor",
+      "to": "ciso",
+      "kind": "subagent",
+      "requestKinds": [],
+      "source": "agents:availableAgents"
+    },
+    {
+      "from": "conductor",
+      "to": "clo",
+      "kind": "subagent",
+      "requestKinds": [],
+      "source": "agents:availableAgents"
+    },
+    {
+      "from": "conductor",
+      "to": "cmo",
+      "kind": "subagent",
+      "requestKinds": [],
+      "source": "agents:availableAgents"
+    },
+    {
+      "from": "conductor",
       "to": "compliance-officer",
       "kind": "subagent",
       "requestKinds": [],
@@ -2432,7 +4826,42 @@
     },
     {
       "from": "conductor",
+      "to": "contador-col",
+      "kind": "subagent",
+      "requestKinds": [],
+      "source": "agents:availableAgents"
+    },
+    {
+      "from": "conductor",
       "to": "content-seo",
+      "kind": "subagent",
+      "requestKinds": [],
+      "source": "agents:availableAgents"
+    },
+    {
+      "from": "conductor",
+      "to": "coo",
+      "kind": "subagent",
+      "requestKinds": [],
+      "source": "agents:availableAgents"
+    },
+    {
+      "from": "conductor",
+      "to": "cpo",
+      "kind": "subagent",
+      "requestKinds": [],
+      "source": "agents:availableAgents"
+    },
+    {
+      "from": "conductor",
+      "to": "cro",
+      "kind": "subagent",
+      "requestKinds": [],
+      "source": "agents:availableAgents"
+    },
+    {
+      "from": "conductor",
+      "to": "cso",
       "kind": "subagent",
       "requestKinds": [],
       "source": "agents:availableAgents"
@@ -2474,7 +4903,7 @@
     },
     {
       "from": "conductor",
-      "to": "engineering-lead",
+      "to": "endpoint-admin",
       "kind": "subagent",
       "requestKinds": [],
       "source": "agents:availableAgents"
@@ -2482,6 +4911,27 @@
     {
       "from": "conductor",
       "to": "engineering-manager",
+      "kind": "subagent",
+      "requestKinds": [],
+      "source": "agents:availableAgents"
+    },
+    {
+      "from": "conductor",
+      "to": "enterprise-architect",
+      "kind": "subagent",
+      "requestKinds": [],
+      "source": "agents:availableAgents"
+    },
+    {
+      "from": "conductor",
+      "to": "evalops-engineer",
+      "kind": "subagent",
+      "requestKinds": [],
+      "source": "agents:availableAgents"
+    },
+    {
+      "from": "conductor",
+      "to": "financiero-col",
       "kind": "subagent",
       "requestKinds": [],
       "source": "agents:availableAgents"
@@ -2509,7 +4959,14 @@
     },
     {
       "from": "conductor",
-      "to": "operations-lead",
+      "to": "legal-col",
+      "kind": "subagent",
+      "requestKinds": [],
+      "source": "agents:availableAgents"
+    },
+    {
+      "from": "conductor",
+      "to": "meta-prompt-architect",
       "kind": "subagent",
       "requestKinds": [],
       "source": "agents:availableAgents"
@@ -2523,14 +4980,14 @@
     },
     {
       "from": "conductor",
-      "to": "platform-lead",
+      "to": "pmo-lead",
       "kind": "subagent",
       "requestKinds": [],
       "source": "agents:availableAgents"
     },
     {
       "from": "conductor",
-      "to": "product-lead",
+      "to": "portfolio-manager",
       "kind": "subagent",
       "requestKinds": [],
       "source": "agents:availableAgents"
@@ -2551,7 +5008,7 @@
     },
     {
       "from": "conductor",
-      "to": "quality-lead",
+      "to": "revisorfiscal-col",
       "kind": "subagent",
       "requestKinds": [],
       "source": "agents:availableAgents"
@@ -2566,13 +5023,6 @@
     {
       "from": "conductor",
       "to": "security-auditor",
-      "kind": "subagent",
-      "requestKinds": [],
-      "source": "agents:availableAgents"
-    },
-    {
-      "from": "conductor",
-      "to": "security-lead",
       "kind": "subagent",
       "requestKinds": [],
       "source": "agents:availableAgents"
@@ -2614,7 +5064,28 @@
     },
     {
       "from": "conductor",
+      "to": "token-economics-engineer",
+      "kind": "subagent",
+      "requestKinds": [],
+      "source": "agents:availableAgents"
+    },
+    {
+      "from": "conductor",
       "to": "uiux-a11y",
+      "kind": "subagent",
+      "requestKinds": [],
+      "source": "agents:availableAgents"
+    },
+    {
+      "from": "conductor",
+      "to": "vp-qa",
+      "kind": "subagent",
+      "requestKinds": [],
+      "source": "agents:availableAgents"
+    },
+    {
+      "from": "conductor",
+      "to": "workflow-decomposer",
       "kind": "subagent",
       "requestKinds": [],
       "source": "agents:availableAgents"
@@ -2634,49 +5105,166 @@
       "source": "agents:availableAgents"
     },
     {
-      "from": "architecture-lead",
-      "to": "api-contract",
+      "from": "cco",
+      "to": "service-desk-l1",
       "kind": "delegation",
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:architecture"
+      "source": "area:customer"
     },
     {
-      "from": "architecture-lead",
-      "to": "data-modeler",
+      "from": "cco",
+      "to": "support-l2",
       "kind": "delegation",
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:architecture"
+      "source": "area:customer"
     },
     {
-      "from": "architecture-lead",
-      "to": "domain-rules",
+      "from": "ceo",
+      "to": "ceo-col",
       "kind": "delegation",
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:architecture"
+      "source": "area:executive"
     },
     {
-      "from": "architecture-lead",
-      "to": "integrations",
+      "from": "ceo",
+      "to": "ceo-sponsor",
       "kind": "delegation",
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:architecture"
+      "source": "area:executive"
     },
     {
-      "from": "architecture-lead",
-      "to": "solutions-architect",
+      "from": "ceo",
+      "to": "pmo-lead",
       "kind": "delegation",
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:architecture"
+      "source": "area:executive"
+    },
+    {
+      "from": "ceo",
+      "to": "portfolio-manager",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:executive"
+    },
+    {
+      "from": "cfo",
+      "to": "contador-col",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:finance"
+    },
+    {
+      "from": "cfo",
+      "to": "financiero-col",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:finance"
+    },
+    {
+      "from": "cfo",
+      "to": "finops",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:finance"
+    },
+    {
+      "from": "cfo",
+      "to": "revisorfiscal-col",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:finance"
+    },
+    {
+      "from": "cio",
+      "to": "endpoint-admin",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:corporate-it"
+    },
+    {
+      "from": "ciso",
+      "to": "security-architect",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:security"
+    },
+    {
+      "from": "ciso",
+      "to": "security-auditor",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:security"
+    },
+    {
+      "from": "clo",
+      "to": "compliance-officer",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:legal"
+    },
+    {
+      "from": "clo",
+      "to": "legal-col",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:legal"
+    },
+    {
+      "from": "cmo",
+      "to": "content-seo",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:growth"
+    },
+    {
+      "from": "conductor",
+      "to": "agent-tooling-integrator",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:meta-factory"
+    },
+    {
+      "from": "conductor",
+      "to": "agile-coach",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:engineering"
     },
     {
       "from": "conductor",
@@ -2685,16 +5273,7 @@
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:architecture"
-    },
-    {
-      "from": "conductor",
-      "to": "architecture-lead",
-      "kind": "delegation",
-      "requestKinds": [
-        "delegate"
-      ],
-      "source": "area:architecture"
+      "source": "area:engineering"
     },
     {
       "from": "conductor",
@@ -2716,7 +5295,70 @@
     },
     {
       "from": "conductor",
-      "to": "compliance-officer",
+      "to": "cco",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:customer"
+    },
+    {
+      "from": "conductor",
+      "to": "ceo",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:executive"
+    },
+    {
+      "from": "conductor",
+      "to": "ceo-col",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:executive"
+    },
+    {
+      "from": "conductor",
+      "to": "ceo-sponsor",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:executive"
+    },
+    {
+      "from": "conductor",
+      "to": "cfo",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:finance"
+    },
+    {
+      "from": "conductor",
+      "to": "chro",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:people"
+    },
+    {
+      "from": "conductor",
+      "to": "cio",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:corporate-it"
+    },
+    {
+      "from": "conductor",
+      "to": "ciso",
       "kind": "delegation",
       "requestKinds": [
         "delegate"
@@ -2725,7 +5367,88 @@
     },
     {
       "from": "conductor",
+      "to": "clo",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:legal"
+    },
+    {
+      "from": "conductor",
+      "to": "cmo",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:growth"
+    },
+    {
+      "from": "conductor",
+      "to": "compliance-officer",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:legal"
+    },
+    {
+      "from": "conductor",
+      "to": "contador-col",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:finance"
+    },
+    {
+      "from": "conductor",
       "to": "content-seo",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:growth"
+    },
+    {
+      "from": "conductor",
+      "to": "coo",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:operations"
+    },
+    {
+      "from": "conductor",
+      "to": "cpo",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:product"
+    },
+    {
+      "from": "conductor",
+      "to": "cro",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:revenue"
+    },
+    {
+      "from": "conductor",
+      "to": "cso",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:science-privacy"
+    },
+    {
+      "from": "conductor",
+      "to": "cto",
       "kind": "delegation",
       "requestKinds": [
         "delegate"
@@ -2739,7 +5462,7 @@
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:architecture"
+      "source": "area:engineering"
     },
     {
       "from": "conductor",
@@ -2748,7 +5471,7 @@
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:platform"
+      "source": "area:engineering"
     },
     {
       "from": "conductor",
@@ -2757,7 +5480,7 @@
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:platform"
+      "source": "area:engineering"
     },
     {
       "from": "conductor",
@@ -2766,7 +5489,7 @@
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:architecture"
+      "source": "area:engineering"
     },
     {
       "from": "conductor",
@@ -2775,16 +5498,16 @@
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:security"
+      "source": "area:science-privacy"
     },
     {
       "from": "conductor",
-      "to": "engineering-lead",
+      "to": "endpoint-admin",
       "kind": "delegation",
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:engineering"
+      "source": "area:corporate-it"
     },
     {
       "from": "conductor",
@@ -2797,12 +5520,39 @@
     },
     {
       "from": "conductor",
+      "to": "enterprise-architect",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "conductor",
+      "to": "evalops-engineer",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:meta-factory"
+    },
+    {
+      "from": "conductor",
+      "to": "financiero-col",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:finance"
+    },
+    {
+      "from": "conductor",
       "to": "finops",
       "kind": "delegation",
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:platform"
+      "source": "area:finance"
     },
     {
       "from": "conductor",
@@ -2820,20 +5570,29 @@
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:architecture"
+      "source": "area:engineering"
     },
     {
       "from": "conductor",
-      "to": "on-call-engineer",
+      "to": "legal-col",
       "kind": "delegation",
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:operations"
+      "source": "area:legal"
     },
     {
       "from": "conductor",
-      "to": "operations-lead",
+      "to": "meta-prompt-architect",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:meta-factory"
+    },
+    {
+      "from": "conductor",
+      "to": "on-call-engineer",
       "kind": "delegation",
       "requestKinds": [
         "delegate"
@@ -2851,21 +5610,21 @@
     },
     {
       "from": "conductor",
-      "to": "platform-lead",
+      "to": "pmo-lead",
       "kind": "delegation",
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:platform"
+      "source": "area:executive"
     },
     {
       "from": "conductor",
-      "to": "product-lead",
+      "to": "portfolio-manager",
       "kind": "delegation",
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:product"
+      "source": "area:executive"
     },
     {
       "from": "conductor",
@@ -2887,21 +5646,12 @@
     },
     {
       "from": "conductor",
-      "to": "quality-lead",
-      "kind": "delegation",
-      "requestKinds": [
-        "delegate"
-      ],
-      "source": "area:quality"
-    },
-    {
-      "from": "conductor",
       "to": "release-manager",
       "kind": "delegation",
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:platform"
+      "source": "area:engineering"
     },
     {
       "from": "conductor",
@@ -2911,6 +5661,15 @@
         "delegate"
       ],
       "source": "area:operations"
+    },
+    {
+      "from": "conductor",
+      "to": "revisorfiscal-col",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:finance"
     },
     {
       "from": "conductor",
@@ -2932,21 +5691,12 @@
     },
     {
       "from": "conductor",
-      "to": "security-lead",
-      "kind": "delegation",
-      "requestKinds": [
-        "delegate"
-      ],
-      "source": "area:security"
-    },
-    {
-      "from": "conductor",
       "to": "service-desk-l1",
       "kind": "delegation",
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:operations"
+      "source": "area:customer"
     },
     {
       "from": "conductor",
@@ -2964,7 +5714,7 @@
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:architecture"
+      "source": "area:engineering"
     },
     {
       "from": "conductor",
@@ -2982,7 +5732,7 @@
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:operations"
+      "source": "area:customer"
     },
     {
       "from": "conductor",
@@ -2995,7 +5745,142 @@
     },
     {
       "from": "conductor",
+      "to": "token-economics-engineer",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:meta-factory"
+    },
+    {
+      "from": "conductor",
       "to": "uiux-a11y",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:product"
+    },
+    {
+      "from": "conductor",
+      "to": "vp-qa",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:quality"
+    },
+    {
+      "from": "conductor",
+      "to": "workflow-decomposer",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:meta-factory"
+    },
+    {
+      "from": "coo",
+      "to": "on-call-engineer",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:operations"
+    },
+    {
+      "from": "coo",
+      "to": "resilience-engineer",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:operations"
+    },
+    {
+      "from": "coo",
+      "to": "service-owner",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:operations"
+    },
+    {
+      "from": "coo",
+      "to": "sre",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:operations"
+    },
+    {
+      "from": "cpo",
+      "to": "business-analyst",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:product"
+    },
+    {
+      "from": "cpo",
+      "to": "product-manager",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:product"
+    },
+    {
+      "from": "cpo",
+      "to": "tech-writer",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:product"
+    },
+    {
+      "from": "cpo",
+      "to": "uiux-a11y",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:product"
+    },
+    {
+      "from": "cso",
+      "to": "dpo",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:science-privacy"
+    },
+    {
+      "from": "cto",
+      "to": "agile-coach",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "cto",
+      "to": "api-contract",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "cto",
+      "to": "backend",
       "kind": "delegation",
       "requestKinds": [
         "delegate"
@@ -3012,8 +5897,8 @@
       "source": "executive"
     },
     {
-      "from": "engineering-lead",
-      "to": "backend",
+      "from": "cto",
+      "to": "data-modeler",
       "kind": "delegation",
       "requestKinds": [
         "delegate"
@@ -3021,8 +5906,8 @@
       "source": "area:engineering"
     },
     {
-      "from": "engineering-lead",
-      "to": "content-seo",
+      "from": "cto",
+      "to": "dba-prod",
       "kind": "delegation",
       "requestKinds": [
         "delegate"
@@ -3030,7 +5915,25 @@
       "source": "area:engineering"
     },
     {
-      "from": "engineering-lead",
+      "from": "cto",
+      "to": "devops-sre",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "cto",
+      "to": "domain-rules",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "cto",
       "to": "engineering-manager",
       "kind": "delegation",
       "requestKinds": [
@@ -3039,7 +5942,16 @@
       "source": "area:engineering"
     },
     {
-      "from": "engineering-lead",
+      "from": "cto",
+      "to": "enterprise-architect",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "cto",
       "to": "frontend",
       "kind": "delegation",
       "requestKinds": [
@@ -3048,8 +5960,8 @@
       "source": "area:engineering"
     },
     {
-      "from": "engineering-lead",
-      "to": "uiux-a11y",
+      "from": "cto",
+      "to": "integrations",
       "kind": "delegation",
       "requestKinds": [
         "delegate"
@@ -3057,124 +5969,61 @@
       "source": "area:engineering"
     },
     {
-      "from": "operations-lead",
-      "to": "on-call-engineer",
-      "kind": "delegation",
-      "requestKinds": [
-        "delegate"
-      ],
-      "source": "area:operations"
-    },
-    {
-      "from": "operations-lead",
-      "to": "resilience-engineer",
-      "kind": "delegation",
-      "requestKinds": [
-        "delegate"
-      ],
-      "source": "area:operations"
-    },
-    {
-      "from": "operations-lead",
-      "to": "service-desk-l1",
-      "kind": "delegation",
-      "requestKinds": [
-        "delegate"
-      ],
-      "source": "area:operations"
-    },
-    {
-      "from": "operations-lead",
-      "to": "service-owner",
-      "kind": "delegation",
-      "requestKinds": [
-        "delegate"
-      ],
-      "source": "area:operations"
-    },
-    {
-      "from": "operations-lead",
-      "to": "sre",
-      "kind": "delegation",
-      "requestKinds": [
-        "delegate"
-      ],
-      "source": "area:operations"
-    },
-    {
-      "from": "operations-lead",
-      "to": "support-l2",
-      "kind": "delegation",
-      "requestKinds": [
-        "delegate"
-      ],
-      "source": "area:operations"
-    },
-    {
-      "from": "platform-lead",
-      "to": "dba-prod",
-      "kind": "delegation",
-      "requestKinds": [
-        "delegate"
-      ],
-      "source": "area:platform"
-    },
-    {
-      "from": "platform-lead",
-      "to": "devops-sre",
-      "kind": "delegation",
-      "requestKinds": [
-        "delegate"
-      ],
-      "source": "area:platform"
-    },
-    {
-      "from": "platform-lead",
-      "to": "finops",
-      "kind": "delegation",
-      "requestKinds": [
-        "delegate"
-      ],
-      "source": "area:platform"
-    },
-    {
-      "from": "platform-lead",
+      "from": "cto",
       "to": "release-manager",
       "kind": "delegation",
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:platform"
+      "source": "area:engineering"
     },
     {
-      "from": "product-lead",
-      "to": "business-analyst",
+      "from": "cto",
+      "to": "solutions-architect",
       "kind": "delegation",
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:product"
+      "source": "area:engineering"
     },
     {
-      "from": "product-lead",
-      "to": "product-manager",
+      "from": "meta-prompt-architect",
+      "to": "agent-tooling-integrator",
       "kind": "delegation",
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:product"
+      "source": "area:meta-factory"
     },
     {
-      "from": "product-lead",
-      "to": "tech-writer",
+      "from": "meta-prompt-architect",
+      "to": "evalops-engineer",
       "kind": "delegation",
       "requestKinds": [
         "delegate"
       ],
-      "source": "area:product"
+      "source": "area:meta-factory"
     },
     {
-      "from": "quality-lead",
+      "from": "meta-prompt-architect",
+      "to": "token-economics-engineer",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:meta-factory"
+    },
+    {
+      "from": "meta-prompt-architect",
+      "to": "workflow-decomposer",
+      "kind": "delegation",
+      "requestKinds": [
+        "delegate"
+      ],
+      "source": "area:meta-factory"
+    },
+    {
+      "from": "vp-qa",
       "to": "peer-reviewer",
       "kind": "delegation",
       "requestKinds": [
@@ -3183,7 +6032,7 @@
       "source": "area:quality"
     },
     {
-      "from": "quality-lead",
+      "from": "vp-qa",
       "to": "qa-e2e",
       "kind": "delegation",
       "requestKinds": [
@@ -3192,49 +6041,40 @@
       "source": "area:quality"
     },
     {
-      "from": "security-lead",
-      "to": "compliance-officer",
-      "kind": "delegation",
-      "requestKinds": [
-        "delegate"
-      ],
-      "source": "area:security"
-    },
-    {
-      "from": "security-lead",
-      "to": "dpo",
-      "kind": "delegation",
-      "requestKinds": [
-        "delegate"
-      ],
-      "source": "area:security"
-    },
-    {
-      "from": "security-lead",
-      "to": "security-architect",
-      "kind": "delegation",
-      "requestKinds": [
-        "delegate"
-      ],
-      "source": "area:security"
-    },
-    {
-      "from": "security-lead",
-      "to": "security-auditor",
-      "kind": "delegation",
-      "requestKinds": [
-        "delegate"
-      ],
-      "source": "area:security"
-    },
-    {
-      "from": "api-contract",
-      "to": "architecture-lead",
+      "from": "agent-tooling-integrator",
+      "to": "artifact-reviewer",
       "kind": "escalation",
       "requestKinds": [
         "escalate"
       ],
-      "source": "area:architecture"
+      "source": "high-level"
+    },
+    {
+      "from": "agent-tooling-integrator",
+      "to": "meta-prompt-architect",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:meta-factory"
+    },
+    {
+      "from": "agile-coach",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "agile-coach",
+      "to": "cto",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:engineering"
     },
     {
       "from": "api-contract",
@@ -3246,22 +6086,13 @@
       "source": "high-level"
     },
     {
-      "from": "architecture-lead",
-      "to": "artifact-reviewer",
+      "from": "api-contract",
+      "to": "cto",
       "kind": "escalation",
       "requestKinds": [
         "escalate"
       ],
-      "source": "high-level"
-    },
-    {
-      "from": "architecture-lead",
-      "to": "conductor",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "lead:architecture"
+      "source": "area:engineering"
     },
     {
       "from": "artifact-reviewer",
@@ -3283,7 +6114,7 @@
     },
     {
       "from": "backend",
-      "to": "engineering-lead",
+      "to": "cto",
       "kind": "escalation",
       "requestKinds": [
         "escalate"
@@ -3301,12 +6132,192 @@
     },
     {
       "from": "business-analyst",
-      "to": "product-lead",
+      "to": "cpo",
       "kind": "escalation",
       "requestKinds": [
         "escalate"
       ],
       "source": "area:product"
+    },
+    {
+      "from": "cco",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "cco",
+      "to": "conductor",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "lead:customer"
+    },
+    {
+      "from": "ceo",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "ceo",
+      "to": "conductor",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "lead:executive"
+    },
+    {
+      "from": "ceo-col",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "ceo-col",
+      "to": "ceo",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:executive"
+    },
+    {
+      "from": "ceo-sponsor",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "ceo-sponsor",
+      "to": "ceo",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:executive"
+    },
+    {
+      "from": "cfo",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "cfo",
+      "to": "conductor",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "lead:finance"
+    },
+    {
+      "from": "chro",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "chro",
+      "to": "conductor",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "lead:people"
+    },
+    {
+      "from": "cio",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "cio",
+      "to": "conductor",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "lead:corporate-it"
+    },
+    {
+      "from": "ciso",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "ciso",
+      "to": "conductor",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "lead:security"
+    },
+    {
+      "from": "clo",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "clo",
+      "to": "conductor",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "lead:legal"
+    },
+    {
+      "from": "cmo",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "cmo",
+      "to": "conductor",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "lead:growth"
     },
     {
       "from": "compliance-officer",
@@ -3319,12 +6330,12 @@
     },
     {
       "from": "compliance-officer",
-      "to": "security-lead",
+      "to": "clo",
       "kind": "escalation",
       "requestKinds": [
         "escalate"
       ],
-      "source": "area:security"
+      "source": "area:legal"
     },
     {
       "from": "conductor",
@@ -3345,6 +6356,24 @@
       "source": "executive"
     },
     {
+      "from": "contador-col",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "contador-col",
+      "to": "cfo",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:finance"
+    },
+    {
       "from": "content-seo",
       "to": "artifact-reviewer",
       "kind": "escalation",
@@ -3355,24 +6384,15 @@
     },
     {
       "from": "content-seo",
-      "to": "engineering-lead",
+      "to": "cmo",
       "kind": "escalation",
       "requestKinds": [
         "escalate"
       ],
-      "source": "area:engineering"
+      "source": "area:growth"
     },
     {
-      "from": "data-modeler",
-      "to": "architecture-lead",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "area:architecture"
-    },
-    {
-      "from": "data-modeler",
+      "from": "coo",
       "to": "artifact-reviewer",
       "kind": "escalation",
       "requestKinds": [
@@ -3381,196 +6401,7 @@
       "source": "high-level"
     },
     {
-      "from": "dba-prod",
-      "to": "artifact-reviewer",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "high-level"
-    },
-    {
-      "from": "dba-prod",
-      "to": "platform-lead",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "area:platform"
-    },
-    {
-      "from": "devops-sre",
-      "to": "artifact-reviewer",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "high-level"
-    },
-    {
-      "from": "devops-sre",
-      "to": "platform-lead",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "area:platform"
-    },
-    {
-      "from": "domain-rules",
-      "to": "architecture-lead",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "area:architecture"
-    },
-    {
-      "from": "domain-rules",
-      "to": "artifact-reviewer",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "high-level"
-    },
-    {
-      "from": "dpo",
-      "to": "artifact-reviewer",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "high-level"
-    },
-    {
-      "from": "dpo",
-      "to": "security-lead",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "area:security"
-    },
-    {
-      "from": "engineering-lead",
-      "to": "artifact-reviewer",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "high-level"
-    },
-    {
-      "from": "engineering-lead",
-      "to": "conductor",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "lead:engineering"
-    },
-    {
-      "from": "engineering-manager",
-      "to": "artifact-reviewer",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "high-level"
-    },
-    {
-      "from": "engineering-manager",
-      "to": "engineering-lead",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "area:engineering"
-    },
-    {
-      "from": "finops",
-      "to": "artifact-reviewer",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "high-level"
-    },
-    {
-      "from": "finops",
-      "to": "platform-lead",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "area:platform"
-    },
-    {
-      "from": "frontend",
-      "to": "artifact-reviewer",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "high-level"
-    },
-    {
-      "from": "frontend",
-      "to": "engineering-lead",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "area:engineering"
-    },
-    {
-      "from": "integrations",
-      "to": "architecture-lead",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "area:architecture"
-    },
-    {
-      "from": "integrations",
-      "to": "artifact-reviewer",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "high-level"
-    },
-    {
-      "from": "on-call-engineer",
-      "to": "artifact-reviewer",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "high-level"
-    },
-    {
-      "from": "on-call-engineer",
-      "to": "operations-lead",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "area:operations"
-    },
-    {
-      "from": "operations-lead",
-      "to": "artifact-reviewer",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "high-level"
-    },
-    {
-      "from": "operations-lead",
+      "from": "coo",
       "to": "conductor",
       "kind": "escalation",
       "requestKinds": [
@@ -3579,7 +6410,7 @@
       "source": "lead:operations"
     },
     {
-      "from": "peer-reviewer",
+      "from": "cpo",
       "to": "artifact-reviewer",
       "kind": "escalation",
       "requestKinds": [
@@ -3588,43 +6419,7 @@
       "source": "high-level"
     },
     {
-      "from": "peer-reviewer",
-      "to": "quality-lead",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "area:quality"
-    },
-    {
-      "from": "platform-lead",
-      "to": "artifact-reviewer",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "high-level"
-    },
-    {
-      "from": "platform-lead",
-      "to": "conductor",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "lead:platform"
-    },
-    {
-      "from": "product-lead",
-      "to": "artifact-reviewer",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "high-level"
-    },
-    {
-      "from": "product-lead",
+      "from": "cpo",
       "to": "conductor",
       "kind": "escalation",
       "requestKinds": [
@@ -3633,6 +6428,384 @@
       "source": "lead:product"
     },
     {
+      "from": "cro",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "cro",
+      "to": "conductor",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "lead:revenue"
+    },
+    {
+      "from": "cso",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "cso",
+      "to": "conductor",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "lead:science-privacy"
+    },
+    {
+      "from": "data-modeler",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "data-modeler",
+      "to": "cto",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "dba-prod",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "dba-prod",
+      "to": "cto",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "devops-sre",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "devops-sre",
+      "to": "cto",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "domain-rules",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "domain-rules",
+      "to": "cto",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "dpo",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "dpo",
+      "to": "cso",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:science-privacy"
+    },
+    {
+      "from": "endpoint-admin",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "endpoint-admin",
+      "to": "cio",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:corporate-it"
+    },
+    {
+      "from": "engineering-manager",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "engineering-manager",
+      "to": "cto",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "enterprise-architect",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "enterprise-architect",
+      "to": "cto",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "evalops-engineer",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "evalops-engineer",
+      "to": "meta-prompt-architect",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:meta-factory"
+    },
+    {
+      "from": "financiero-col",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "financiero-col",
+      "to": "cfo",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:finance"
+    },
+    {
+      "from": "finops",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "finops",
+      "to": "cfo",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:finance"
+    },
+    {
+      "from": "frontend",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "frontend",
+      "to": "cto",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "integrations",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "integrations",
+      "to": "cto",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "legal-col",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "legal-col",
+      "to": "clo",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:legal"
+    },
+    {
+      "from": "meta-prompt-architect",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "meta-prompt-architect",
+      "to": "conductor",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "lead:meta-factory"
+    },
+    {
+      "from": "on-call-engineer",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "on-call-engineer",
+      "to": "coo",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:operations"
+    },
+    {
+      "from": "peer-reviewer",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "peer-reviewer",
+      "to": "vp-qa",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:quality"
+    },
+    {
+      "from": "pmo-lead",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "pmo-lead",
+      "to": "ceo",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:executive"
+    },
+    {
+      "from": "portfolio-manager",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "portfolio-manager",
+      "to": "ceo",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:executive"
+    },
+    {
       "from": "product-manager",
       "to": "artifact-reviewer",
       "kind": "escalation",
@@ -3643,7 +6816,7 @@
     },
     {
       "from": "product-manager",
-      "to": "product-lead",
+      "to": "cpo",
       "kind": "escalation",
       "requestKinds": [
         "escalate"
@@ -3661,7 +6834,7 @@
     },
     {
       "from": "qa-e2e",
-      "to": "quality-lead",
+      "to": "vp-qa",
       "kind": "escalation",
       "requestKinds": [
         "escalate"
@@ -3669,7 +6842,7 @@
       "source": "area:quality"
     },
     {
-      "from": "quality-lead",
+      "from": "release-manager",
       "to": "artifact-reviewer",
       "kind": "escalation",
       "requestKinds": [
@@ -3678,7 +6851,241 @@
       "source": "high-level"
     },
     {
-      "from": "quality-lead",
+      "from": "release-manager",
+      "to": "cto",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "resilience-engineer",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "resilience-engineer",
+      "to": "coo",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:operations"
+    },
+    {
+      "from": "revisorfiscal-col",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "revisorfiscal-col",
+      "to": "cfo",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:finance"
+    },
+    {
+      "from": "security-architect",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "security-architect",
+      "to": "ciso",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:security"
+    },
+    {
+      "from": "security-auditor",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "security-auditor",
+      "to": "ciso",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:security"
+    },
+    {
+      "from": "service-desk-l1",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "service-desk-l1",
+      "to": "cco",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:customer"
+    },
+    {
+      "from": "service-owner",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "service-owner",
+      "to": "coo",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:operations"
+    },
+    {
+      "from": "solutions-architect",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "solutions-architect",
+      "to": "cto",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:engineering"
+    },
+    {
+      "from": "sre",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "sre",
+      "to": "coo",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:operations"
+    },
+    {
+      "from": "support-l2",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "support-l2",
+      "to": "cco",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:customer"
+    },
+    {
+      "from": "tech-writer",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "tech-writer",
+      "to": "cpo",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:product"
+    },
+    {
+      "from": "token-economics-engineer",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "token-economics-engineer",
+      "to": "meta-prompt-architect",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:meta-factory"
+    },
+    {
+      "from": "uiux-a11y",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "uiux-a11y",
+      "to": "cpo",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "area:product"
+    },
+    {
+      "from": "vp-qa",
+      "to": "artifact-reviewer",
+      "kind": "escalation",
+      "requestKinds": [
+        "escalate"
+      ],
+      "source": "high-level"
+    },
+    {
+      "from": "vp-qa",
       "to": "conductor",
       "kind": "escalation",
       "requestKinds": [
@@ -3687,7 +7094,7 @@
       "source": "lead:quality"
     },
     {
-      "from": "release-manager",
+      "from": "workflow-decomposer",
       "to": "artifact-reviewer",
       "kind": "escalation",
       "requestKinds": [
@@ -3696,211 +7103,13 @@
       "source": "high-level"
     },
     {
-      "from": "release-manager",
-      "to": "platform-lead",
+      "from": "workflow-decomposer",
+      "to": "meta-prompt-architect",
       "kind": "escalation",
       "requestKinds": [
         "escalate"
       ],
-      "source": "area:platform"
-    },
-    {
-      "from": "resilience-engineer",
-      "to": "artifact-reviewer",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "high-level"
-    },
-    {
-      "from": "resilience-engineer",
-      "to": "operations-lead",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "area:operations"
-    },
-    {
-      "from": "security-architect",
-      "to": "artifact-reviewer",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "high-level"
-    },
-    {
-      "from": "security-architect",
-      "to": "security-lead",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "area:security"
-    },
-    {
-      "from": "security-auditor",
-      "to": "artifact-reviewer",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "high-level"
-    },
-    {
-      "from": "security-auditor",
-      "to": "security-lead",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "area:security"
-    },
-    {
-      "from": "security-lead",
-      "to": "artifact-reviewer",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "high-level"
-    },
-    {
-      "from": "security-lead",
-      "to": "conductor",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "lead:security"
-    },
-    {
-      "from": "service-desk-l1",
-      "to": "artifact-reviewer",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "high-level"
-    },
-    {
-      "from": "service-desk-l1",
-      "to": "operations-lead",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "area:operations"
-    },
-    {
-      "from": "service-owner",
-      "to": "artifact-reviewer",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "high-level"
-    },
-    {
-      "from": "service-owner",
-      "to": "operations-lead",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "area:operations"
-    },
-    {
-      "from": "solutions-architect",
-      "to": "architecture-lead",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "area:architecture"
-    },
-    {
-      "from": "solutions-architect",
-      "to": "artifact-reviewer",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "high-level"
-    },
-    {
-      "from": "sre",
-      "to": "artifact-reviewer",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "high-level"
-    },
-    {
-      "from": "sre",
-      "to": "operations-lead",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "area:operations"
-    },
-    {
-      "from": "support-l2",
-      "to": "artifact-reviewer",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "high-level"
-    },
-    {
-      "from": "support-l2",
-      "to": "operations-lead",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "area:operations"
-    },
-    {
-      "from": "tech-writer",
-      "to": "artifact-reviewer",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "high-level"
-    },
-    {
-      "from": "tech-writer",
-      "to": "product-lead",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "area:product"
-    },
-    {
-      "from": "uiux-a11y",
-      "to": "artifact-reviewer",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "high-level"
-    },
-    {
-      "from": "uiux-a11y",
-      "to": "engineering-lead",
-      "kind": "escalation",
-      "requestKinds": [
-        "escalate"
-      ],
-      "source": "area:engineering"
+      "source": "area:meta-factory"
     },
     {
       "from": "cto",

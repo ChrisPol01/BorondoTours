@@ -1,0 +1,74 @@
+{
+  "feature": "ejemplo-equipos",
+  "decisionClass": "change",
+  "reserved": false,
+  "summary": "El 92 % de los equipos cumple cifrado contra una meta de 99 %; se prioriza esa brecha y se propone el plan de parches mensual en cuatro anillos.",
+  "options": [
+    {
+      "id": "O1",
+      "title": "Priorizar cifrado y plan mensual",
+      "pros": [
+        "Cierra la brecha de mayor riesgo"
+      ],
+      "cons": [
+        "Requiere soporte para equipos antiguos"
+      ]
+    },
+    {
+      "id": "O2",
+      "title": "Solo plan mensual",
+      "pros": [
+        "Menos esfuerzo"
+      ],
+      "cons": [
+        "La brecha de cifrado sigue"
+      ]
+    }
+  ],
+  "recommendation": {
+    "option": "O1",
+    "rationale": "El cifrado protege los datos ante pérdida y es el control con mayor brecha."
+  },
+  "risks": [
+    {
+      "id": "R1",
+      "description": "Equipos antiguos sin chip de seguridad no cifran",
+      "likelihood": "medium",
+      "impact": "medium",
+      "mitigation": "Plan de renovación de esos modelos"
+    }
+  ],
+  "baseline": [
+    {
+      "control": "cifrado de disco",
+      "compliantPct": 92,
+      "target": 99,
+      "gap": "Modelos antiguos y equipos sin reportar"
+    }
+  ],
+  "patchRings": [
+    {
+      "ring": "piloto",
+      "scope": "equipos de TI",
+      "deferralDays": 0,
+      "exitCriteria": "Sin aumento de fallas de arranque en 3 días"
+    }
+  ],
+  "emergencyPatch": "No aplica en este periodo",
+  "lifecycle": [
+    "Bajas del mes con revocación y borrado pendientes de aprobación"
+  ],
+  "approvalPath": {
+    "approver": "agent:cio",
+    "command": "node .megafactory/bin/factory.mjs delegated-approve --feature ejemplo-equipos --what change:patch-plan --by agent:cio --role cio --agent sdlc-cio"
+  },
+  "actions": [
+    {
+      "id": "A1",
+      "title": "Renovar modelos sin cifrado",
+      "entryType": "debt",
+      "owner": "endpoint-admin",
+      "due": "2027-03-31"
+    }
+  ]
+}

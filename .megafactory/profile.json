@@ -16,7 +16,9 @@
   "packs": [
     "core",
     "web-app",
-    "ops-day2"
+    "ops-day2",
+    "enterprise-governance",
+    "jurisdiction-co"
   ],
   "naming": {
     "recipePrefix": "bt-factory",

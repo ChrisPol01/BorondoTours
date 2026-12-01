@@ -2,26 +2,28 @@
   "schemaVersion": 2,
   "factory": {
     "name": "megafabrica-sdlc",
-    "version": "1.0.0",
-    "commit": "59f5289678bc2abd140027ea127df57e759f3068",
+    "version": "1.0.4",
+    "commit": "812859d23652ca3641a4c96a08f5b4f38aa546a0",
     "ref": null,
-    "contentHash": "sha256:5c072d76f147dd475346e1fd8d83e00790b3944307b00214d3ead406c46d3720",
+    "contentHash": "sha256:bbd13c51e1e92a0f29d1cf776f453b3a4827ad7827fdb7ca5b137fe3aa584b8f",
     "dirty": false,
     "remote": null
   },
   "packs": [
     "core",
     "web-app",
-    "ops-day2"
+    "ops-day2",
+    "enterprise-governance",
+    "jurisdiction-co"
   ],
   "tools": [
     "agents-md",
     "kiro"
   ],
-  "profileHash": "sha256:bef79b50a0cfaa6270b67db94ac8b83b21a331400204f4d957680587f0da1fa3",
+  "profileHash": "sha256:78bb909f8ee66a7b3d7f335b702aa201d0cc455fd263e393868501b83c50909d",
   "migratedFrom": "v0-borondotours-2026-10-12",
   "linkedAt": "2026-10-28T21:43:53.098Z",
-  "updatedAt": "2026-11-01T10:24:39.494Z",
+  "updatedAt": "2026-12-01T01:32:51.519Z",
   "history": [
     {
       "at": "2026-10-28T21:43:53.098Z",
@@ -42,6 +44,13 @@
       "action": "update",
       "fromCommit": "dd052c1",
       "toCommit": "59f5289",
+      "conflicts": 0
+    },
+    {
+      "at": "2026-12-01T01:32:51.519Z",
+      "action": "update",
+      "fromCommit": "59f5289",
+      "toCommit": "812859d",
       "conflicts": 0
     }
   ]

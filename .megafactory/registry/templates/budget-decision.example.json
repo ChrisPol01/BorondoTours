@@ -1,0 +1,78 @@
+{
+  "feature": "ejemplo-presupuesto-trimestre",
+  "decisionClass": "spend",
+  "reserved": true,
+  "summary": "Presupuesto del trimestre con la línea de nube en rango medio y una compra de compromisos recomendada por uso estable; el resto sin cambios.",
+  "options": [
+    {
+      "id": "O1",
+      "title": "Mantener el sobre y comprar compromisos",
+      "pros": [
+        "Ahorro estimado en rango medio"
+      ],
+      "cons": [
+        "Menos flexibilidad"
+      ]
+    },
+    {
+      "id": "O2",
+      "title": "Mantener el sobre sin compromisos",
+      "pros": [
+        "Flexibilidad"
+      ],
+      "cons": [
+        "Costo mayor por uso estable"
+      ]
+    }
+  ],
+  "recommendation": {
+    "option": "O1",
+    "rationale": "El uso de cómputo es estable hace seis meses y no hay cambio de arquitectura previsto."
+  },
+  "risks": [
+    {
+      "id": "R1",
+      "description": "Cambio de arquitectura deja compromisos sin uso",
+      "likelihood": "low",
+      "impact": "medium",
+      "mitigation": "Comprar solo la cobertura del uso base"
+    }
+  ],
+  "period": "2027-T1",
+  "envelope": [
+    {
+      "line": "Nube de producción",
+      "amountRange": "medio",
+      "basis": "Uso real del trimestre anterior más 10 % de crecimiento"
+    }
+  ],
+  "variance": [
+    {
+      "line": "Nube de staging",
+      "plannedRange": "bajo",
+      "actualRange": "bajo-medio",
+      "cause": "Entornos efímeros sin apagado automático"
+    }
+  ],
+  "commitments": [
+    "Compra de compromisos de cómputo para el uso base"
+  ],
+  "unitEconomics": [
+    "Costo de nube por reserva: estable en el rango bajo"
+  ],
+  "forecast": "Dentro del sobre si se apagan los entornos efímeros; supuesto de crecimiento del 10 %.",
+  "approvalPath": {
+    "approver": "user",
+    "command": "node .megafactory/bin/factory.mjs approve --feature ejemplo-presupuesto-trimestre --what spend:commitments --by human:<nombre>"
+  },
+  "actions": [
+    {
+      "id": "A1",
+      "title": "Apagado automático de entornos efímeros",
+      "entryType": "change",
+      "owner": "devops-sre",
+      "due": "2027-01-31",
+      "changeClassHint": "standard"
+    }
+  ]
+}

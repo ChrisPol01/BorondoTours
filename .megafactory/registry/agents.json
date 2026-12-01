@@ -194,6 +194,12 @@
         "sign": {
           "artifacts": [],
           "doneWhen": "no-missing-signatures-of-role"
+        },
+        "initiative-brief": {
+          "artifacts": [
+            "initiative-brief"
+          ],
+          "doneWhen": "signed-or-no-pending-signatures"
         }
       },
       "produces": [
@@ -684,7 +690,7 @@
       "protocolNumber": 38,
       "phase": "scope",
       "primaryAgent": "sdlc-engineering-manager",
-      "backupAgent": null,
+      "backupAgent": "sdlc-agile-coach",
       "profile": "analyst",
       "profileExtras": {},
       "roleCard": ".megafactory/core/library/roles/engineering-manager/card.md",
@@ -710,11 +716,16 @@
         "team-capacity-plan"
       ],
       "consumes": [
+        "portfolio-prioritization",
         "slo-spec",
         "agentops-report",
+        "flow-health-report",
+        "operating-model-review",
         "incident-record"
       ],
-      "cosigns": [],
+      "cosigns": [
+        "operating-model-review"
+      ],
       "active": true
     },
     {
@@ -765,7 +776,7 @@
     },
     {
       "role": "cto",
-      "title": "CTO de la fábrica",
+      "title": "CTO de la fábrica y líder de ingeniería",
       "protocolNumber": 0,
       "phase": "all",
       "primaryAgent": "sdlc-cto",
@@ -803,34 +814,67 @@
           "artifacts": [],
           "doneWhen": "always-run",
           "idempotency": "cli"
+        },
+        "distribute": {
+          "artifacts": [
+            "area-report:engineering"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "area-review": {
+          "artifacts": [
+            "area-report:engineering"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "unblock": {
+          "artifacts": [],
+          "doneWhen": "always-run",
+          "idempotency": "cli"
         }
       },
       "produces": [
-        "executive-report"
+        "executive-report",
+        "area-report:engineering"
       ],
       "consumes": [
         "agentops-report",
+        "initiative-brief",
         "quality-verdict",
         "release-report",
         "cost-review",
         "cost-estimate",
         "security-posture-review",
         "postmortem",
-        "area-report"
+        "area-report",
+        "flow-health-report",
+        "openapi",
+        "data-model",
+        "domain-rules",
+        "integrations",
+        "c4-model",
+        "architecture-roadmap",
+        "build-report:backend",
+        "build-report:frontend",
+        "team-capacity-plan",
+        "release-plan",
+        "release-report:dev",
+        "release-report:prod",
+        "db-change-review"
       ],
       "cosigns": [],
       "active": true
     },
     {
-      "role": "product-lead",
-      "title": "Supervisor del área Producto",
+      "role": "cpo",
+      "title": "CPO de producto y diseño",
       "protocolNumber": 0,
       "phase": "all",
-      "primaryAgent": "sdlc-product-lead",
+      "primaryAgent": "sdlc-cpo",
       "backupAgent": "sdlc-conductor",
       "profile": "analyst",
       "profileExtras": {},
-      "roleCard": ".megafactory/core/library/roles/product-lead/card.md",
+      "roleCard": ".megafactory/core/library/roles/cpo/card.md",
       "modes": {
         "distribute": {
           "artifacts": [
@@ -856,110 +900,24 @@
       "consumes": [
         "edge-cases",
         "prd",
-        "build-report:tech-writer"
+        "build-report:tech-writer",
+        "design-tokens",
+        "a11y-rules",
+        "build-report:uiux-a11y"
       ],
       "cosigns": [],
       "active": true
     },
     {
-      "role": "security-lead",
-      "title": "Supervisor del área Seguridad",
+      "role": "vp-qa",
+      "title": "VP de aseguramiento de calidad",
       "protocolNumber": 0,
       "phase": "all",
-      "primaryAgent": "sdlc-security-lead",
+      "primaryAgent": "sdlc-vp-qa",
       "backupAgent": "sdlc-conductor",
       "profile": "analyst",
       "profileExtras": {},
-      "roleCard": ".megafactory/core/library/roles/security-lead/card.md",
-      "modes": {
-        "distribute": {
-          "artifacts": [
-            "area-report:security"
-          ],
-          "doneWhen": "artifacts-current"
-        },
-        "area-review": {
-          "artifacts": [
-            "area-report:security"
-          ],
-          "doneWhen": "artifacts-current"
-        },
-        "unblock": {
-          "artifacts": [],
-          "doneWhen": "always-run",
-          "idempotency": "cli"
-        }
-      },
-      "produces": [
-        "area-report:security"
-      ],
-      "consumes": [
-        "compliance-requirements",
-        "privacy-opinion",
-        "threat-model",
-        "quality-report:security"
-      ],
-      "cosigns": [],
-      "active": true
-    },
-    {
-      "role": "architecture-lead",
-      "title": "Supervisor del área Arquitectura",
-      "protocolNumber": 0,
-      "phase": "all",
-      "primaryAgent": "sdlc-architecture-lead",
-      "backupAgent": "sdlc-conductor",
-      "profile": "analyst",
-      "profileExtras": {},
-      "roleCard": ".megafactory/core/library/roles/architecture-lead/card.md",
-      "modes": {
-        "distribute": {
-          "artifacts": [
-            "area-report:architecture"
-          ],
-          "doneWhen": "artifacts-current"
-        },
-        "area-review": {
-          "artifacts": [
-            "area-report:architecture"
-          ],
-          "doneWhen": "artifacts-current"
-        },
-        "unblock": {
-          "artifacts": [],
-          "doneWhen": "always-run",
-          "idempotency": "cli"
-        }
-      },
-      "produces": [
-        "area-report:architecture"
-      ],
-      "consumes": [
-        "openapi",
-        "build-report:api-contract",
-        "data-model",
-        "dbml-view",
-        "build-report:data-modeler",
-        "domain-rules",
-        "build-report:domain-rules",
-        "integrations",
-        "build-report:integrations",
-        "c4-model",
-        "adr-draft"
-      ],
-      "cosigns": [],
-      "active": true
-    },
-    {
-      "role": "quality-lead",
-      "title": "Supervisor del área Calidad",
-      "protocolNumber": 0,
-      "phase": "all",
-      "primaryAgent": "sdlc-quality-lead",
-      "backupAgent": "sdlc-conductor",
-      "profile": "analyst",
-      "profileExtras": {},
-      "roleCard": ".megafactory/core/library/roles/quality-lead/card.md",
+      "roleCard": ".megafactory/core/library/roles/vp-qa/card.md",
       "modes": {
         "distribute": {
           "artifacts": [
@@ -984,31 +942,38 @@
       ],
       "consumes": [
         "quality-report:peer",
-        "quality-report:qa"
+        "quality-report:qa",
+        "quality-verdict"
       ],
       "cosigns": [],
       "active": true
     },
     {
-      "role": "platform-lead",
-      "title": "Supervisor del área Plataforma",
+      "role": "clo",
+      "title": "Chief Legal Officer",
       "protocolNumber": 0,
       "phase": "all",
-      "primaryAgent": "sdlc-platform-lead",
+      "primaryAgent": "sdlc-clo",
       "backupAgent": "sdlc-conductor",
       "profile": "analyst",
       "profileExtras": {},
-      "roleCard": ".megafactory/core/library/roles/platform-lead/card.md",
+      "roleCard": ".megafactory/core/library/roles/clo/card.md",
       "modes": {
+        "legal-plan": {
+          "artifacts": [
+            "governance-review:clo"
+          ],
+          "doneWhen": "artifacts-current"
+        },
         "distribute": {
           "artifacts": [
-            "area-report:platform"
+            "area-report:legal"
           ],
           "doneWhen": "artifacts-current"
         },
         "area-review": {
           "artifacts": [
-            "area-report:platform"
+            "area-report:legal"
           ],
           "doneWhen": "artifacts-current"
         },
@@ -1019,39 +984,54 @@
         }
       },
       "produces": [
-        "area-report:platform"
+        "governance-review:clo",
+        "area-report:legal"
       ],
       "consumes": [
-        "db-change-review",
-        "ops-plan",
-        "release-report:dev",
-        "cost-estimate",
-        "release-plan",
-        "release-report:prod"
+        "compliance-requirements",
+        "control-matrix",
+        "audit-evidence-map",
+        "privacy-opinion"
       ],
       "cosigns": [],
       "active": true
     },
     {
-      "role": "engineering-lead",
-      "title": "Supervisor del área Ingeniería",
-      "protocolNumber": 0,
-      "phase": "all",
-      "primaryAgent": "sdlc-engineering-lead",
-      "backupAgent": "sdlc-conductor",
+      "role": "ciso",
+      "title": "Chief Information Security Officer",
+      "protocolNumber": 31,
+      "phase": "decide",
+      "primaryAgent": "sdlc-ciso",
+      "backupAgent": "sdlc-security-architect",
       "profile": "analyst",
       "profileExtras": {},
-      "roleCard": ".megafactory/core/library/roles/engineering-lead/card.md",
+      "roleCard": ".megafactory/core/library/roles/ciso/card.md",
       "modes": {
+        "risk-decision": {
+          "artifacts": [
+            "security-risk-decision"
+          ],
+          "doneWhen": "signed-or-no-pending-signatures"
+        },
+        "posture-review": {
+          "artifacts": [
+            "security-risk-decision"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "sign": {
+          "artifacts": [],
+          "doneWhen": "no-missing-signatures-of-role"
+        },
         "distribute": {
           "artifacts": [
-            "area-report:engineering"
+            "area-report:security"
           ],
           "doneWhen": "artifacts-current"
         },
         "area-review": {
           "artifacts": [
-            "area-report:engineering"
+            "area-report:security"
           ],
           "doneWhen": "artifacts-current"
         },
@@ -1062,16 +1042,267 @@
         }
       },
       "produces": [
-        "area-report:engineering"
+        "security-risk-decision",
+        "area-report:security"
       ],
       "consumes": [
-        "build-report:backend",
-        "build-report:content-seo",
-        "team-capacity-plan",
-        "build-report:frontend",
-        "design-tokens",
-        "a11y-rules",
-        "build-report:uiux-a11y"
+        "security-finding",
+        "threat-model",
+        "security-posture-review",
+        "audit-finding",
+        "control-matrix",
+        "specialist-review",
+        "governance-review",
+        "quality-report",
+        "compliance-requirements",
+        "privacy-opinion"
+      ],
+      "cosigns": [],
+      "active": true
+    },
+    {
+      "role": "cso",
+      "title": "Chief Science Officer",
+      "protocolNumber": 0,
+      "phase": "all",
+      "primaryAgent": "sdlc-cso",
+      "backupAgent": "sdlc-conductor",
+      "profile": "analyst",
+      "profileExtras": {},
+      "roleCard": ".megafactory/core/library/roles/cso/card.md",
+      "modes": {
+        "distribute": {
+          "artifacts": [
+            "area-report:science-privacy"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "area-review": {
+          "artifacts": [
+            "area-report:science-privacy"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "unblock": {
+          "artifacts": [],
+          "doneWhen": "always-run",
+          "idempotency": "cli"
+        }
+      },
+      "produces": [
+        "area-report:science-privacy"
+      ],
+      "consumes": [
+        "specialist-review",
+        "governance-review",
+        "privacy-opinion"
+      ],
+      "cosigns": [],
+      "active": true
+    },
+    {
+      "role": "meta-prompt-architect",
+      "title": "Meta-Prompt & Cognitive Architect",
+      "protocolNumber": 99,
+      "phase": "quality",
+      "primaryAgent": "sdlc-meta-prompt-architect",
+      "backupAgent": null,
+      "profile": "analyst",
+      "profileExtras": {},
+      "roleCard": ".megafactory/core/library/roles/meta-prompt-architect/card.md",
+      "modes": {
+        "plan": {
+          "artifacts": [
+            "improvement-scope",
+            "specialist-review:meta-prompt-architect"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "optimize-prompts": {
+          "artifacts": [
+            "specialist-review:meta-prompt-architect"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "sign": {
+          "artifacts": [],
+          "doneWhen": "no-missing-signatures-of-role"
+        }
+      },
+      "produces": [
+        "improvement-scope",
+        "specialist-review:meta-prompt-architect"
+      ],
+      "consumes": [
+        "agentops-report",
+        "flow-health-report",
+        "quality-verdict",
+        "specialist-review"
+      ],
+      "cosigns": [],
+      "active": true
+    },
+    {
+      "role": "evalops-engineer",
+      "title": "Agent Evaluation & Alignment Engineer",
+      "protocolNumber": 99,
+      "phase": "quality",
+      "primaryAgent": "sdlc-evalops-engineer",
+      "backupAgent": null,
+      "profile": "analyst",
+      "profileExtras": {},
+      "roleCard": ".megafactory/core/library/roles/evalops-engineer/card.md",
+      "modes": {
+        "build-dataset": {
+          "artifacts": [
+            "specialist-review:evalops-engineer"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "evaluate": {
+          "artifacts": [
+            "specialist-review:evalops-engineer"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "sign": {
+          "artifacts": [],
+          "doneWhen": "no-missing-signatures-of-role"
+        }
+      },
+      "produces": [
+        "specialist-review:evalops-engineer"
+      ],
+      "consumes": [
+        "agentops-report",
+        "quality-verdict",
+        "specialist-review"
+      ],
+      "cosigns": [],
+      "active": true
+    },
+    {
+      "role": "token-economics-engineer",
+      "title": "Token Economics & LLM Efficiency Engineer",
+      "protocolNumber": 99,
+      "phase": "quality",
+      "primaryAgent": "sdlc-token-economics-engineer",
+      "backupAgent": "sdlc-finops",
+      "profile": "analyst",
+      "profileExtras": {},
+      "roleCard": ".megafactory/core/library/roles/token-economics-engineer/card.md",
+      "modes": {
+        "audit-budget": {
+          "artifacts": [
+            "specialist-review:token-economics-engineer"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "optimize-cost": {
+          "artifacts": [
+            "specialist-review:token-economics-engineer"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "sign": {
+          "artifacts": [],
+          "doneWhen": "no-missing-signatures-of-role"
+        }
+      },
+      "produces": [
+        "specialist-review:token-economics-engineer"
+      ],
+      "consumes": [
+        "agentops-report",
+        "cost-review",
+        "flow-health-report",
+        "specialist-review"
+      ],
+      "cosigns": [],
+      "active": true
+    },
+    {
+      "role": "workflow-decomposer",
+      "title": "Autonomous Workflow & Task Decomposer",
+      "protocolNumber": 99,
+      "phase": "quality",
+      "primaryAgent": "sdlc-workflow-decomposer",
+      "backupAgent": "sdlc-agile-coach",
+      "profile": "analyst",
+      "profileExtras": {},
+      "roleCard": ".megafactory/core/library/roles/workflow-decomposer/card.md",
+      "modes": {
+        "decompose": {
+          "artifacts": [
+            "specialist-review:workflow-decomposer"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "optimize-dag": {
+          "artifacts": [
+            "specialist-review:workflow-decomposer"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "sign": {
+          "artifacts": [],
+          "doneWhen": "no-missing-signatures-of-role"
+        }
+      },
+      "produces": [
+        "specialist-review:workflow-decomposer"
+      ],
+      "consumes": [
+        "flow-health-report",
+        "agentops-report",
+        "quality-verdict",
+        "specialist-review"
+      ],
+      "cosigns": [],
+      "active": true
+    },
+    {
+      "role": "agent-tooling-integrator",
+      "title": "Agent Tooling & Dynamic Skill Integrator",
+      "protocolNumber": 99,
+      "phase": "quality",
+      "primaryAgent": "sdlc-agent-tooling-integrator",
+      "backupAgent": "sdlc-integrations",
+      "profile": "developer",
+      "profileExtras": {},
+      "roleCard": ".megafactory/core/library/roles/agent-tooling-integrator/card.md",
+      "modes": {
+        "validate-catalog": {
+          "artifacts": [
+            "specialist-review:agent-tooling-integrator"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "propose-replacement": {
+          "artifacts": [
+            "specialist-review:agent-tooling-integrator"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "patch-catalog": {
+          "artifacts": [
+            "specialist-review:agent-tooling-integrator"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "sign": {
+          "artifacts": [],
+          "doneWhen": "no-missing-signatures-of-role"
+        }
+      },
+      "produces": [
+        "specialist-review:agent-tooling-integrator"
+      ],
+      "consumes": [
+        "agentops-report",
+        "security-posture-review",
+        "quality-verdict",
+        "specialist-review"
       ],
       "cosigns": [],
       "active": true
@@ -1441,10 +1672,29 @@
             "build-report:content-seo"
           ],
           "doneWhen": "build-report-complete"
+        },
+        "seo-clusters": {
+          "artifacts": [
+            "governance-review:content-seo"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "conversion-copy": {
+          "artifacts": [
+            "governance-review:content-seo"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "cwv-audit": {
+          "artifacts": [
+            "governance-review:content-seo"
+          ],
+          "doneWhen": "artifacts-current"
         }
       },
       "produces": [
-        "build-report:content-seo"
+        "build-report:content-seo",
+        "governance-review:content-seo"
       ],
       "consumes": [
         "prd",
@@ -1818,6 +2068,18 @@
             "ticket-triage"
           ],
           "doneWhen": "artifacts-current"
+        },
+        "deescalation": {
+          "artifacts": [
+            "ticket-triage"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "sla-watch": {
+          "artifacts": [
+            "ticket-triage"
+          ],
+          "doneWhen": "artifacts-current"
         }
       },
       "produces": [
@@ -1856,6 +2118,18 @@
           "doneWhen": "artifacts-current"
         },
         "defect-handoff": {
+          "artifacts": [
+            "support-diagnosis"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "har-triage": {
+          "artifacts": [
+            "support-diagnosis"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "bug-repro": {
           "artifacts": [
             "support-diagnosis"
           ],
@@ -1919,16 +2193,28 @@
       "active": true
     },
     {
-      "role": "operations-lead",
-      "title": "Supervisor del área Operaciones",
-      "protocolNumber": 0,
-      "phase": "all",
-      "primaryAgent": "sdlc-operations-lead",
-      "backupAgent": "sdlc-conductor",
+      "role": "coo",
+      "title": "Chief Operating Officer",
+      "protocolNumber": 34,
+      "phase": "assess",
+      "primaryAgent": "sdlc-coo",
+      "backupAgent": null,
       "profile": "analyst",
       "profileExtras": {},
-      "roleCard": ".megafactory/core/library/roles/operations-lead/card.md",
+      "roleCard": ".megafactory/core/library/roles/coo/card.md",
       "modes": {
+        "operating-review": {
+          "artifacts": [
+            "operating-model-review"
+          ],
+          "doneWhen": "signed-or-no-pending-signatures"
+        },
+        "flow-intervention": {
+          "artifacts": [
+            "operating-model-review"
+          ],
+          "doneWhen": "artifacts-current"
+        },
         "distribute": {
           "artifacts": [
             "area-report:operations"
@@ -1942,24 +2228,734 @@
           "doneWhen": "artifacts-current"
         },
         "unblock": {
+          "artifacts": [
+            "area-report:operations"
+          ],
+          "doneWhen": "always-run",
+          "idempotency": "cli"
+        }
+      },
+      "produces": [
+        "operating-model-review",
+        "area-report:operations"
+      ],
+      "consumes": [
+        "agentops-report",
+        "incident-record",
+        "problem-record",
+        "slo-spec",
+        "flow-health-report",
+        "program-status-report",
+        "team-capacity-plan",
+        "execution-package",
+        "continuity-plan",
+        "chaos-experiment",
+        "service-review",
+        "postmortem"
+      ],
+      "cosigns": [],
+      "active": true
+    },
+    {
+      "role": "cco",
+      "title": "Chief Customer Officer",
+      "protocolNumber": 0,
+      "phase": "all",
+      "primaryAgent": "sdlc-cco",
+      "backupAgent": "sdlc-conductor",
+      "profile": "analyst",
+      "profileExtras": {},
+      "roleCard": ".megafactory/core/library/roles/cco/card.md",
+      "modes": {
+        "customer-plan": {
+          "artifacts": [
+            "governance-review:cco"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "distribute": {
+          "artifacts": [
+            "area-report:customer"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "area-review": {
+          "artifacts": [
+            "area-report:customer"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "unblock": {
           "artifacts": [],
           "doneWhen": "always-run",
           "idempotency": "cli"
         }
       },
       "produces": [
-        "area-report:operations"
+        "governance-review:cco",
+        "area-report:customer"
       ],
       "consumes": [
-        "execution-package",
-        "continuity-plan",
-        "chaos-experiment",
         "ticket-triage",
-        "service-review",
+        "support-diagnosis",
+        "service-review"
+      ],
+      "cosigns": [],
+      "active": true
+    },
+    {
+      "role": "ceo-sponsor",
+      "title": "Patrocinador ejecutivo",
+      "protocolNumber": 28,
+      "phase": "decide",
+      "primaryAgent": "sdlc-ceo-sponsor",
+      "backupAgent": "sdlc-product-manager",
+      "profile": "analyst",
+      "profileExtras": {},
+      "roleCard": ".megafactory/core/library/roles/ceo-sponsor/card.md",
+      "modes": {
+        "sponsorship": {
+          "artifacts": [
+            "sponsorship-decision"
+          ],
+          "doneWhen": "signed-or-no-pending-signatures"
+        },
+        "benefits-review": {
+          "artifacts": [
+            "sponsorship-decision"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "sign": {
+          "artifacts": [],
+          "doneWhen": "no-missing-signatures-of-role"
+        }
+      },
+      "produces": [
+        "sponsorship-decision"
+      ],
+      "consumes": [
+        "initiative-brief",
+        "cost-estimate",
+        "agentops-report",
+        "budget-decision",
+        "portfolio-prioritization"
+      ],
+      "cosigns": [
+        "budget-decision",
+        "portfolio-prioritization"
+      ],
+      "active": true
+    },
+    {
+      "role": "cio",
+      "title": "Chief Information Officer",
+      "protocolNumber": 30,
+      "phase": "decide",
+      "primaryAgent": "sdlc-cio",
+      "backupAgent": "sdlc-solutions-architect",
+      "profile": "analyst",
+      "profileExtras": {},
+      "roleCard": ".megafactory/core/library/roles/cio/card.md",
+      "modes": {
+        "sourcing": {
+          "artifacts": [
+            "sourcing-decision"
+          ],
+          "doneWhen": "signed-or-no-pending-signatures"
+        },
+        "service-review": {
+          "artifacts": [
+            "sourcing-decision"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "sign": {
+          "artifacts": [],
+          "doneWhen": "no-missing-signatures-of-role"
+        },
+        "distribute": {
+          "artifacts": [
+            "area-report:corporate-it"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "area-review": {
+          "artifacts": [
+            "area-report:corporate-it"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "unblock": {
+          "artifacts": [],
+          "doneWhen": "always-run",
+          "idempotency": "cli"
+        }
+      },
+      "produces": [
+        "sourcing-decision",
+        "area-report:corporate-it"
+      ],
+      "consumes": [
+        "system-context",
+        "migration-plan",
+        "cost-estimate",
+        "cost-review",
         "incident-record",
-        "postmortem",
-        "problem-record",
-        "support-diagnosis"
+        "security-risk-decision",
+        "architecture-roadmap",
+        "specialist-review",
+        "governance-review",
+        "endpoint-compliance-review"
+      ],
+      "cosigns": [
+        "security-risk-decision",
+        "architecture-roadmap"
+      ],
+      "active": true
+    },
+    {
+      "role": "cfo",
+      "title": "Chief Financial Officer",
+      "protocolNumber": 33,
+      "phase": "decide",
+      "primaryAgent": "sdlc-cfo",
+      "backupAgent": "sdlc-finops",
+      "profile": "analyst",
+      "profileExtras": {},
+      "roleCard": ".megafactory/core/library/roles/cfo/card.md",
+      "modes": {
+        "budget": {
+          "artifacts": [
+            "budget-decision"
+          ],
+          "doneWhen": "signed-or-no-pending-signatures"
+        },
+        "variance-review": {
+          "artifacts": [
+            "budget-decision"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "sign": {
+          "artifacts": [],
+          "doneWhen": "no-missing-signatures-of-role"
+        },
+        "distribute": {
+          "artifacts": [
+            "area-report:finance"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "area-review": {
+          "artifacts": [
+            "area-report:finance"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "unblock": {
+          "artifacts": [
+            "area-report:finance"
+          ],
+          "doneWhen": "always-run",
+          "idempotency": "cli"
+        }
+      },
+      "produces": [
+        "budget-decision",
+        "area-report:finance"
+      ],
+      "consumes": [
+        "cost-estimate",
+        "cost-review",
+        "sponsorship-decision",
+        "sourcing-decision",
+        "portfolio-prioritization"
+      ],
+      "cosigns": [
+        "sponsorship-decision",
+        "sourcing-decision"
+      ],
+      "active": true
+    },
+    {
+      "role": "portfolio-manager",
+      "title": "Gestor de portafolio",
+      "protocolNumber": 35,
+      "phase": "decide",
+      "primaryAgent": "sdlc-portfolio-manager",
+      "backupAgent": "sdlc-product-manager",
+      "profile": "analyst",
+      "profileExtras": {},
+      "roleCard": ".megafactory/core/library/roles/portfolio-manager/card.md",
+      "modes": {
+        "prioritize": {
+          "artifacts": [
+            "portfolio-prioritization"
+          ],
+          "doneWhen": "signed-or-no-pending-signatures"
+        },
+        "rebalance": {
+          "artifacts": [
+            "portfolio-prioritization"
+          ],
+          "doneWhen": "artifacts-current"
+        }
+      },
+      "produces": [
+        "portfolio-prioritization"
+      ],
+      "consumes": [
+        "initiative-brief",
+        "sponsorship-decision",
+        "budget-decision",
+        "team-capacity-plan",
+        "tech-debt-record"
+      ],
+      "cosigns": [],
+      "active": true
+    },
+    {
+      "role": "pmo-lead",
+      "title": "Líder de PMO",
+      "protocolNumber": 36,
+      "phase": "assess",
+      "primaryAgent": "sdlc-pmo-lead",
+      "backupAgent": "sdlc-product-manager",
+      "profile": "analyst",
+      "profileExtras": {},
+      "roleCard": ".megafactory/core/library/roles/pmo-lead/card.md",
+      "modes": {
+        "status-report": {
+          "artifacts": [
+            "program-status-report"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "raid-review": {
+          "artifacts": [
+            "program-status-report"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "sign": {
+          "artifacts": [],
+          "doneWhen": "no-missing-signatures-of-role"
+        }
+      },
+      "produces": [
+        "program-status-report"
+      ],
+      "consumes": [
+        "portfolio-prioritization",
+        "team-capacity-plan",
+        "sponsorship-decision",
+        "budget-decision",
+        "release-report",
+        "flow-health-report"
+      ],
+      "cosigns": [
+        "team-capacity-plan"
+      ],
+      "active": true
+    },
+    {
+      "role": "agile-coach",
+      "title": "Coach ágil",
+      "protocolNumber": 37,
+      "phase": "assess",
+      "primaryAgent": "sdlc-agile-coach",
+      "backupAgent": "sdlc-engineering-manager",
+      "profile": "analyst",
+      "profileExtras": {},
+      "roleCard": ".megafactory/core/library/roles/agile-coach/card.md",
+      "modes": {
+        "flow-health": {
+          "artifacts": [
+            "flow-health-report"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "retro-facilitation": {
+          "artifacts": [
+            "flow-health-report"
+          ],
+          "doneWhen": "artifacts-current"
+        }
+      },
+      "produces": [
+        "flow-health-report"
+      ],
+      "consumes": [
+        "agentops-report",
+        "program-status-report",
+        "team-capacity-plan",
+        "quality-verdict"
+      ],
+      "cosigns": [],
+      "active": true
+    },
+    {
+      "role": "enterprise-architect",
+      "title": "Arquitecto empresarial",
+      "protocolNumber": 39,
+      "phase": "decide",
+      "primaryAgent": "sdlc-enterprise-architect",
+      "backupAgent": "sdlc-solutions-architect",
+      "profile": "analyst",
+      "profileExtras": {},
+      "roleCard": ".megafactory/core/library/roles/enterprise-architect/card.md",
+      "modes": {
+        "roadmap": {
+          "artifacts": [
+            "architecture-roadmap"
+          ],
+          "doneWhen": "signed-or-no-pending-signatures"
+        },
+        "radar-review": {
+          "artifacts": [
+            "architecture-roadmap"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "sign": {
+          "artifacts": [],
+          "doneWhen": "no-missing-signatures-of-role"
+        }
+      },
+      "produces": [
+        "architecture-roadmap"
+      ],
+      "consumes": [
+        "system-context",
+        "c4-model",
+        "adr-draft",
+        "tech-debt-record",
+        "migration-plan",
+        "incident-record",
+        "sourcing-decision"
+      ],
+      "cosigns": [
+        "sourcing-decision"
+      ],
+      "active": true
+    },
+    {
+      "role": "endpoint-admin",
+      "title": "Administrador de equipos de usuario",
+      "protocolNumber": 58,
+      "phase": "assess",
+      "primaryAgent": "sdlc-endpoint-admin",
+      "backupAgent": "sdlc-security-auditor",
+      "profile": "analyst",
+      "profileExtras": {},
+      "roleCard": ".megafactory/core/library/roles/endpoint-admin/card.md",
+      "modes": {
+        "baseline-review": {
+          "artifacts": [
+            "endpoint-compliance-review"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "patch-plan": {
+          "artifacts": [
+            "endpoint-compliance-review"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "lifecycle": {
+          "artifacts": [
+            "endpoint-compliance-review"
+          ],
+          "doneWhen": "artifacts-current"
+        }
+      },
+      "produces": [
+        "endpoint-compliance-review"
+      ],
+      "consumes": [
+        "control-matrix",
+        "security-finding",
+        "compliance-requirements",
+        "audit-evidence-map"
+      ],
+      "cosigns": [],
+      "active": true
+    },
+    {
+      "role": "ceo",
+      "title": "CEO de la oficina ejecutiva",
+      "protocolNumber": 0,
+      "phase": "all",
+      "primaryAgent": "sdlc-ceo",
+      "backupAgent": "sdlc-conductor",
+      "profile": "analyst",
+      "profileExtras": {},
+      "roleCard": ".megafactory/core/library/roles/ceo/card.md",
+      "modes": {
+        "distribute": {
+          "artifacts": [
+            "area-report:executive"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "area-review": {
+          "artifacts": [
+            "area-report:executive"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "unblock": {
+          "artifacts": [],
+          "doneWhen": "always-run",
+          "idempotency": "cli"
+        }
+      },
+      "produces": [
+        "area-report:executive"
+      ],
+      "consumes": [
+        "program-status-report",
+        "portfolio-prioritization",
+        "sponsorship-decision",
+        "budget-decision",
+        "initiative-brief",
+        "executive-report"
+      ],
+      "cosigns": [],
+      "active": true
+    },
+    {
+      "role": "cro",
+      "title": "Chief Revenue Officer",
+      "protocolNumber": 0,
+      "phase": "assess",
+      "primaryAgent": "sdlc-cro",
+      "backupAgent": null,
+      "profile": "analyst",
+      "profileExtras": {},
+      "roleCard": ".megafactory/core/library/roles/cro/card.md",
+      "modes": {
+        "revenue-review": {
+          "artifacts": [
+            "governance-review:cro"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "distribute": {
+          "artifacts": [
+            "area-report:revenue"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "area-review": {
+          "artifacts": [
+            "area-report:revenue"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "unblock": {
+          "artifacts": [
+            "area-report:revenue"
+          ],
+          "doneWhen": "always-run",
+          "idempotency": "cli"
+        }
+      },
+      "produces": [
+        "governance-review:cro",
+        "area-report:revenue"
+      ],
+      "consumes": [
+        "budget-decision",
+        "prd"
+      ],
+      "cosigns": [],
+      "active": true
+    },
+    {
+      "role": "cmo",
+      "title": "Chief Marketing Officer",
+      "protocolNumber": 0,
+      "phase": "assess",
+      "primaryAgent": "sdlc-cmo",
+      "backupAgent": null,
+      "profile": "analyst",
+      "profileExtras": {},
+      "roleCard": ".megafactory/core/library/roles/cmo/card.md",
+      "modes": {
+        "growth-review": {
+          "artifacts": [
+            "governance-review:cmo"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "distribute": {
+          "artifacts": [
+            "area-report:growth"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "area-review": {
+          "artifacts": [
+            "area-report:growth"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "unblock": {
+          "artifacts": [
+            "area-report:growth"
+          ],
+          "doneWhen": "always-run",
+          "idempotency": "cli"
+        }
+      },
+      "produces": [
+        "governance-review:cmo",
+        "area-report:growth"
+      ],
+      "consumes": [
+        "budget-decision",
+        "prd"
+      ],
+      "cosigns": [],
+      "active": true
+    },
+    {
+      "role": "chro",
+      "title": "Chief Human Resources Officer",
+      "protocolNumber": 0,
+      "phase": "all",
+      "primaryAgent": "sdlc-chro",
+      "backupAgent": "sdlc-conductor",
+      "profile": "analyst",
+      "profileExtras": {},
+      "roleCard": ".megafactory/core/library/roles/chro/card.md",
+      "modes": {
+        "people-plan": {
+          "artifacts": [
+            "governance-review:chro"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "distribute": {
+          "artifacts": [
+            "area-report:people"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "area-review": {
+          "artifacts": [
+            "area-report:people"
+          ],
+          "doneWhen": "artifacts-current"
+        },
+        "unblock": {
+          "artifacts": [],
+          "doneWhen": "always-run",
+          "idempotency": "cli"
+        }
+      },
+      "produces": [
+        "governance-review:chro",
+        "area-report:people"
+      ],
+      "consumes": [
+        "budget-decision",
+        "team-capacity-plan"
+      ],
+      "cosigns": [],
+      "active": true
+    },
+    {
+      "role": "contador-col",
+      "title": "Contador público (Colombia)",
+      "protocolNumber": 0,
+      "phase": "assess",
+      "primaryAgent": "sdlc-contador-col",
+      "backupAgent": null,
+      "profile": "analyst",
+      "profileExtras": {},
+      "roleCard": ".megafactory/core/library/roles/contador-col/card.md",
+      "modes": {},
+      "produces": [],
+      "consumes": [
+        "budget-decision"
+      ],
+      "cosigns": [],
+      "active": true
+    },
+    {
+      "role": "revisorfiscal-col",
+      "title": "Revisor fiscal (Colombia)",
+      "protocolNumber": 89,
+      "phase": "assess",
+      "primaryAgent": "sdlc-revisorfiscal-col",
+      "backupAgent": null,
+      "profile": "auditor",
+      "profileExtras": {},
+      "roleCard": ".megafactory/core/library/roles/revisorfiscal-col/card.md",
+      "modes": {},
+      "produces": [],
+      "consumes": [],
+      "cosigns": [],
+      "active": true
+    },
+    {
+      "role": "ceo-col",
+      "title": "Gerente general (Colombia)",
+      "protocolNumber": 0,
+      "phase": "decide",
+      "primaryAgent": "sdlc-ceo-col",
+      "backupAgent": null,
+      "profile": "analyst",
+      "profileExtras": {},
+      "roleCard": ".megafactory/core/library/roles/ceo-col/card.md",
+      "modes": {},
+      "produces": [],
+      "consumes": [
+        "budget-decision",
+        "portfolio-prioritization",
+        "sponsorship-decision"
+      ],
+      "cosigns": [],
+      "active": true
+    },
+    {
+      "role": "financiero-col",
+      "title": "Financiero para agencia de viajes en Colombia",
+      "protocolNumber": 0,
+      "phase": "assess",
+      "primaryAgent": "sdlc-financiero-col",
+      "backupAgent": null,
+      "profile": "analyst",
+      "profileExtras": {},
+      "roleCard": ".megafactory/core/library/roles/financiero-col/card.md",
+      "modes": {},
+      "produces": [],
+      "consumes": [
+        "budget-decision",
+        "cost-estimate"
+      ],
+      "cosigns": [],
+      "active": true
+    },
+    {
+      "role": "legal-col",
+      "title": "Abogado corporativo Colombia (agencia de viajes)",
+      "protocolNumber": 91,
+      "phase": "assess",
+      "primaryAgent": "sdlc-legal-col",
+      "backupAgent": "sdlc-compliance-officer",
+      "profile": "analyst",
+      "profileExtras": {},
+      "roleCard": ".megafactory/core/library/roles/legal-col/card.md",
+      "modes": {},
+      "produces": [],
+      "consumes": [
+        "compliance-requirements",
+        "integrations",
+        "prd"
       ],
       "cosigns": [],
       "active": true
@@ -1991,9 +2987,9 @@
       "activateWhen": "activar el pack ai-llm en el perfil"
     },
     {
-      "role": "data-ai-lead",
+      "role": "caio",
       "pack": "ai-llm",
-      "title": "Supervisor del área Datos e IA",
+      "title": "Chief AI Officer",
       "reason": "pack ai-llm no activo",
       "activateWhen": "activar el pack ai-llm en el perfil"
     },
@@ -2001,6 +2997,13 @@
       "role": "ai-governance-officer",
       "pack": "ai-llm",
       "title": "Oficial de gobierno de IA",
+      "reason": "pack ai-llm no activo",
+      "activateWhen": "activar el pack ai-llm en el perfil"
+    },
+    {
+      "role": "mlops-llmops-engineer",
+      "pack": "ai-llm",
+      "title": "MLOps / LLMOps Engineer",
       "reason": "pack ai-llm no activo",
       "activateWhen": "activar el pack ai-llm en el perfil"
     },
@@ -2061,165 +3064,368 @@
       "activateWhen": "activar el pack data-ml en el perfil"
     },
     {
-      "role": "ceo-sponsor",
-      "pack": "enterprise-governance",
-      "title": "Patrocinador ejecutivo",
-      "reason": "pack enterprise-governance no activo",
-      "activateWhen": "activar el pack enterprise-governance en el perfil"
-    },
-    {
-      "role": "cio",
-      "pack": "enterprise-governance",
-      "title": "Chief Information Officer",
-      "reason": "pack enterprise-governance no activo",
-      "activateWhen": "activar el pack enterprise-governance en el perfil"
-    },
-    {
-      "role": "ciso",
-      "pack": "enterprise-governance",
-      "title": "Chief Information Security Officer",
-      "reason": "pack enterprise-governance no activo",
-      "activateWhen": "activar el pack enterprise-governance en el perfil"
-    },
-    {
-      "role": "cfo",
-      "pack": "enterprise-governance",
-      "title": "Chief Financial Officer",
-      "reason": "pack enterprise-governance no activo",
-      "activateWhen": "activar el pack enterprise-governance en el perfil"
-    },
-    {
-      "role": "coo",
-      "pack": "enterprise-governance",
-      "title": "Chief Operating Officer",
-      "reason": "pack enterprise-governance no activo",
-      "activateWhen": "activar el pack enterprise-governance en el perfil"
-    },
-    {
-      "role": "portfolio-manager",
-      "pack": "enterprise-governance",
-      "title": "Gestor de portafolio",
-      "reason": "pack enterprise-governance no activo",
-      "activateWhen": "activar el pack enterprise-governance en el perfil"
-    },
-    {
-      "role": "pmo-lead",
-      "pack": "enterprise-governance",
-      "title": "Líder de PMO",
-      "reason": "pack enterprise-governance no activo",
-      "activateWhen": "activar el pack enterprise-governance en el perfil"
-    },
-    {
-      "role": "agile-coach",
-      "pack": "enterprise-governance",
-      "title": "Coach ágil",
-      "reason": "pack enterprise-governance no activo",
-      "activateWhen": "activar el pack enterprise-governance en el perfil"
-    },
-    {
-      "role": "enterprise-architect",
-      "pack": "enterprise-governance",
-      "title": "Arquitecto empresarial",
-      "reason": "pack enterprise-governance no activo",
-      "activateWhen": "activar el pack enterprise-governance en el perfil"
-    },
-    {
-      "role": "endpoint-admin",
-      "pack": "enterprise-governance",
-      "title": "Administrador de equipos de usuario",
-      "reason": "pack enterprise-governance no activo",
-      "activateWhen": "activar el pack enterprise-governance en el perfil"
+      "role": "analytics-bi-architect",
+      "pack": "data-ml",
+      "title": "Arquitecto de analítica y BI",
+      "reason": "pack data-ml no activo",
+      "activateWhen": "activar el pack data-ml en el perfil"
     },
     {
       "role": "principal-engineer",
       "pack": "enterprise-governance",
       "title": "Principal Engineer",
-      "reason": "pack enterprise-governance no activo",
-      "activateWhen": "activar el pack enterprise-governance en el perfil"
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
     },
     {
       "role": "pentester",
       "pack": "enterprise-governance",
       "title": "Penetration Tester",
-      "reason": "pack enterprise-governance no activo",
-      "activateWhen": "activar el pack enterprise-governance en el perfil"
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
     },
     {
       "role": "soc-analyst",
       "pack": "enterprise-governance",
       "title": "SOC Analyst",
-      "reason": "pack enterprise-governance no activo",
-      "activateWhen": "activar el pack enterprise-governance en el perfil"
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
     },
     {
       "role": "internal-auditor",
       "pack": "enterprise-governance",
       "title": "Internal Auditor",
-      "reason": "pack enterprise-governance no activo",
-      "activateWhen": "activar el pack enterprise-governance en el perfil"
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
     },
     {
       "role": "external-auditor",
       "pack": "enterprise-governance",
       "title": "External Audit Liaison",
-      "reason": "pack enterprise-governance no activo",
-      "activateWhen": "activar el pack enterprise-governance en el perfil"
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
     },
     {
       "role": "legal-counsel",
       "pack": "enterprise-governance",
       "title": "Legal Counsel (licencias y contratos)",
-      "reason": "pack enterprise-governance no activo",
-      "activateWhen": "activar el pack enterprise-governance en el perfil"
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
     },
     {
       "role": "it-asset-manager",
       "pack": "enterprise-governance",
       "title": "IT Asset Manager",
-      "reason": "pack enterprise-governance no activo",
-      "activateWhen": "activar el pack enterprise-governance en el perfil"
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
     },
     {
       "role": "vendor-manager",
       "pack": "enterprise-governance",
       "title": "Vendor Manager",
-      "reason": "pack enterprise-governance no activo",
-      "activateWhen": "activar el pack enterprise-governance en el perfil"
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
     },
     {
       "role": "finops-practitioner",
       "pack": "enterprise-governance",
       "title": "FinOps Practitioner (compromisos y presupuestos)",
-      "reason": "pack enterprise-governance no activo",
-      "activateWhen": "activar el pack enterprise-governance en el perfil"
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
     },
     {
       "role": "sustainability-officer",
       "pack": "enterprise-governance",
       "title": "Sustainability Officer (GreenOps)",
-      "reason": "pack enterprise-governance no activo",
-      "activateWhen": "activar el pack enterprise-governance en el perfil"
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
     },
     {
       "role": "developer-advocate",
       "pack": "enterprise-governance",
       "title": "Developer Advocate",
-      "reason": "pack enterprise-governance no activo",
-      "activateWhen": "activar el pack enterprise-governance en el perfil"
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
     },
     {
       "role": "knowledge-manager",
       "pack": "enterprise-governance",
       "title": "Knowledge Manager",
-      "reason": "pack enterprise-governance no activo",
-      "activateWhen": "activar el pack enterprise-governance en el perfil"
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
     },
     {
       "role": "ocm-lead",
       "pack": "enterprise-governance",
       "title": "Organizational Change Management Lead",
-      "reason": "pack enterprise-governance no activo",
-      "activateWhen": "activar el pack enterprise-governance en el perfil"
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "executive-assistant",
+      "pack": "enterprise-governance",
+      "title": "Asistente ejecutivo",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "strategy-bizops-analyst",
+      "pack": "enterprise-governance",
+      "title": "Analista de estrategia y BizOps",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "investor-relations",
+      "pack": "enterprise-governance",
+      "title": "Asociado de relación con inversionistas",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "corporate-development",
+      "pack": "enterprise-governance",
+      "title": "Asociado de desarrollo corporativo",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "process-improvement-analyst",
+      "pack": "enterprise-governance",
+      "title": "Process Improvement Analyst",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "backoffice-ops-agent",
+      "pack": "enterprise-governance",
+      "title": "Backoffice Operations Agent",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "facility-manager",
+      "pack": "enterprise-governance",
+      "title": "Facility Manager",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "logistics-coordinator",
+      "pack": "enterprise-governance",
+      "title": "Logistics Coordinator",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "procurement-specialist",
+      "pack": "enterprise-governance",
+      "title": "Procurement Specialist",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "sdr-bdr",
+      "pack": "enterprise-governance",
+      "title": "Sales Development Representative (SDR/BDR)",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "account-executive",
+      "pack": "enterprise-governance",
+      "title": "Account Executive",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "solutions-engineer",
+      "pack": "enterprise-governance",
+      "title": "Solutions Engineer",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "revops-analyst",
+      "pack": "enterprise-governance",
+      "title": "Revenue Operations Analyst",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "customer-success-manager",
+      "pack": "enterprise-governance",
+      "title": "Customer Success Manager",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "growth-performance-marketer",
+      "pack": "enterprise-governance",
+      "title": "Growth & Performance Marketer",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "marketing-automation-crm",
+      "pack": "enterprise-governance",
+      "title": "Marketing Automation & CRM Specialist",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "community-social-manager",
+      "pack": "enterprise-governance",
+      "title": "Community & Social Media Manager",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "brand-pr-multimedia",
+      "pack": "enterprise-governance",
+      "title": "Brand, PR & Multimedia Lead",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "fpa-financial-analyst",
+      "pack": "enterprise-governance",
+      "title": "FP&A and FinOps Analyst",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "inhouse-accountant",
+      "pack": "enterprise-governance",
+      "title": "In-house Accountant",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "accounts-receivable-ar",
+      "pack": "enterprise-governance",
+      "title": "Accounts Receivable Analyst",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "accounts-payable-ap",
+      "pack": "enterprise-governance",
+      "title": "Accounts Payable Analyst",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "payroll-specialist",
+      "pack": "enterprise-governance",
+      "title": "Payroll Specialist",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "it-recruiter-sourcer",
+      "pack": "enterprise-governance",
+      "title": "Reclutador IT y sourcer técnico",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "hr-ops-analyst",
+      "pack": "enterprise-governance",
+      "title": "Analista de operaciones de personas",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "comp-benefits-specialist",
+      "pack": "enterprise-governance",
+      "title": "Especialista en compensación y beneficios",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "culture-internal-comms",
+      "pack": "enterprise-governance",
+      "title": "Analista de cultura y comunicación interna",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "oss-license-ip-specialist",
+      "pack": "enterprise-governance",
+      "title": "Especialista en licencias de código abierto y propiedad intelectual",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "appsec-devsecops",
+      "pack": "enterprise-governance",
+      "title": "AppSec / DevSecOps Engineer",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "cloud-security-engineer",
+      "pack": "enterprise-governance",
+      "title": "Cloud Security Engineer",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "grc-compliance-specialist",
+      "pack": "enterprise-governance",
+      "title": "GRC & Security Compliance Specialist",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "workplace-automation-lead",
+      "pack": "enterprise-governance",
+      "title": "Workplace Systems & Internal Automation Lead",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "applied-research-scientist",
+      "pack": "enterprise-governance",
+      "title": "Applied Research Scientist",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "rapid-poc-engineer",
+      "pack": "enterprise-governance",
+      "title": "Rapid Prototyping & PoC Engineer",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "tech-scout-patent-specialist",
+      "pack": "enterprise-governance",
+      "title": "Technology Scout & Patent Intelligence Specialist",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "hpc-simulation-engineer",
+      "pack": "enterprise-governance",
+      "title": "HPC & Simulation Engineer",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "tech-transfer-lead",
+      "pack": "enterprise-governance",
+      "title": "Technology Transfer & Commercialization Lead",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "cpo-privacy",
+      "pack": "enterprise-governance",
+      "title": "Chief Privacy Officer",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
     },
     {
       "role": "platform-engineer",
@@ -2306,6 +3512,27 @@
       "activateWhen": "agregarlo a roles.enable del perfil"
     },
     {
+      "role": "knowledge-supportops",
+      "pack": "ops-day2",
+      "title": "Gestor de conocimiento y operaciones de soporte",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "cx-voc-analyst",
+      "pack": "ops-day2",
+      "title": "Analista de experiencia del cliente y voz del cliente",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "onboarding-specialist",
+      "pack": "ops-day2",
+      "title": "Especialista de onboarding e implementación",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
       "role": "api-product-manager",
       "pack": "web-app",
       "title": "API Product Manager",
@@ -2323,6 +3550,20 @@
       "role": "translator",
       "pack": "web-app",
       "title": "Translator & Linguistic Reviewer",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "security-qa-analyst",
+      "pack": "web-app",
+      "title": "Analista de seguridad de calidad",
+      "reason": "rol opcional sin activar",
+      "activateWhen": "agregarlo a roles.enable del perfil"
+    },
+    {
+      "role": "qa-release-manager",
+      "pack": "web-app",
+      "title": "Gerente de liberación de calidad",
       "reason": "rol opcional sin activar",
       "activateWhen": "agregarlo a roles.enable del perfil"
     }

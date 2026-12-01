@@ -1,0 +1,90 @@
+{
+  "feature": "ejemplo-ciclo-12",
+  "decisionClass": "none",
+  "reserved": false,
+  "summary": "Tiempo de ciclo empeoró de 4 a 6 días por espera en revisión; se baja el límite de trabajo en curso a 3 y se acuerdan lotes pequeños de revisión.",
+  "options": [
+    {
+      "id": "O1",
+      "title": "Bajar el límite de trabajo en curso a 3",
+      "pros": [
+        "Menos espera"
+      ],
+      "cons": [
+        "Menos ítems empezados a la vez"
+      ]
+    },
+    {
+      "id": "O2",
+      "title": "Agregar un revisor",
+      "pros": [
+        "Más capacidad de revisión"
+      ],
+      "cons": [
+        "No ataca el tamaño del lote"
+      ]
+    }
+  ],
+  "recommendation": {
+    "option": "O1",
+    "rationale": "Con rendimiento estable, menos trabajo en curso baja el tiempo de ciclo."
+  },
+  "risks": [
+    {
+      "id": "R1",
+      "description": "El equipo queda ocioso esperando revisión",
+      "likelihood": "low",
+      "impact": "low",
+      "mitigation": "Revisión en pareja mientras se ajusta"
+    }
+  ],
+  "workingAgreements": [
+    "Toda revisión pedida se atiende en menos de un día"
+  ],
+  "definitionOfReady": [
+    "Criterios de aceptación y casos borde firmados"
+  ],
+  "definitionOfDone": [
+    "Puerta de calidad sin razones",
+    "Pruebas en verde",
+    "Documentación actualizada"
+  ],
+  "flowMetrics": [
+    {
+      "metric": "Tiempo de ciclo",
+      "value": "6 días",
+      "trend": "worse"
+    },
+    {
+      "metric": "Trabajo en curso",
+      "value": "7 ítems",
+      "trend": "worse"
+    }
+  ],
+  "wipLimits": [
+    "Máximo 3 ítems en construcción por equipo"
+  ],
+  "impediments": [
+    {
+      "impediment": "Entorno de pruebas compartido se cae dos veces por semana",
+      "ownerRole": "devops-sre",
+      "since": "2027-01-05"
+    }
+  ],
+  "retroActions": [
+    "Lotes de revisión de menos de 300 líneas; medida: espera en revisión; revisar el 2027-02-01"
+  ],
+  "approvalPath": {
+    "approver": "agent:cto",
+    "command": "ajuste del equipo; sin aprobación reservada"
+  },
+  "actions": [
+    {
+      "id": "A1",
+      "title": "Estabilizar el entorno de pruebas compartido",
+      "entryType": "defect",
+      "owner": "devops-sre",
+      "due": "2027-01-25"
+    }
+  ]
+}

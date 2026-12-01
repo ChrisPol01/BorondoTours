@@ -28,6 +28,37 @@
       "actionsFrom": "json bt-method#/actions"
     },
     {
+      "type": "specialist-review",
+      "file": "specialist/SpecialistReview.<slug>.json",
+      "multiple": true,
+      "format": "json",
+      "phase": null,
+      "anyPhase": true,
+      "signable": false,
+      "producerRole": null,
+      "producerBySlug": {
+        "meta-prompt-architect": "meta-prompt-architect",
+        "evalops-engineer": "evalops-engineer",
+        "token-economics-engineer": "token-economics-engineer",
+        "workflow-decomposer": "workflow-decomposer",
+        "agent-tooling-integrator": "agent-tooling-integrator"
+      },
+      "cosigners": [],
+      "subscribers": [
+        "conductor",
+        "artifact-reviewer"
+      ],
+      "applicableWhen": {
+        "optional": true
+      },
+      "dependsOnTypes": [],
+      "feedbackFrom": [],
+      "schema": "specialist-review.schema.json",
+      "rules": [],
+      "lane": "delivery",
+      "actionsFrom": "/actions"
+    },
+    {
       "type": "area-report",
       "file": "areas/AreaReport.<slug>.json",
       "multiple": true,
@@ -36,13 +67,20 @@
       "anyPhase": true,
       "signable": false,
       "producerBySlug": {
-        "architecture": "architecture-lead",
-        "engineering": "engineering-lead",
-        "operations": "operations-lead",
-        "platform": "platform-lead",
-        "product": "product-lead",
-        "quality": "quality-lead",
-        "security": "security-lead"
+        "engineering": "cto",
+        "operations": "coo",
+        "product": "cpo",
+        "quality": "vp-qa",
+        "security": "ciso",
+        "executive": "ceo",
+        "revenue": "cro",
+        "growth": "cmo",
+        "finance": "cfo",
+        "people": "chro",
+        "customer": "cco",
+        "legal": "clo",
+        "corporate-it": "cio",
+        "science-privacy": "cso"
       },
       "cosigners": [],
       "subscribers": [
@@ -76,6 +114,38 @@
       "dependsOnTypes": [],
       "feedbackFrom": [],
       "schema": "executive-report.schema.json",
+      "rules": [],
+      "lane": "govern",
+      "actionsFrom": "/actions"
+    },
+    {
+      "type": "governance-review",
+      "file": "governance/GovernanceReview.<slug>.json",
+      "multiple": true,
+      "format": "json",
+      "phase": null,
+      "anyPhase": true,
+      "signable": false,
+      "producerRole": null,
+      "producerBySlug": {
+        "cro": "cro",
+        "cmo": "cmo",
+        "content-seo": "content-seo",
+        "chro": "chro",
+        "cco": "cco",
+        "clo": "clo"
+      },
+      "cosigners": [],
+      "subscribers": [
+        "conductor",
+        "artifact-reviewer"
+      ],
+      "applicableWhen": {
+        "optional": true
+      },
+      "dependsOnTypes": [],
+      "feedbackFrom": [],
+      "schema": "governance-review.schema.json",
       "rules": [],
       "lane": "govern",
       "actionsFrom": "/actions"
@@ -1498,12 +1568,14 @@
       "signable": true,
       "producerRole": "engineering-manager",
       "cosigners": [
-        "artifact-reviewer"
+        "pmo-lead"
       ],
       "fallbackCosigners": [
         "artifact-reviewer"
       ],
       "subscribers": [
+        "portfolio-manager",
+        "agile-coach",
         "sre"
       ],
       "applicableWhen": {
@@ -1519,6 +1591,32 @@
       "rules": [],
       "lane": "govern",
       "actionsFrom": "/actions"
+    },
+    {
+      "type": "improvement-scope",
+      "file": "01-scope/ImprovementScope.json",
+      "multiple": false,
+      "format": "json",
+      "phase": "scope",
+      "signable": false,
+      "producerRole": "meta-prompt-architect",
+      "cosigners": [],
+      "subscribers": [
+        "evalops-engineer",
+        "token-economics-engineer",
+        "workflow-decomposer",
+        "agent-tooling-integrator"
+      ],
+      "applicableWhen": {
+        "entryTypesAny": [
+          "improvement"
+        ]
+      },
+      "dependsOnTypes": [],
+      "feedbackFrom": [],
+      "schema": "improvement-scope.schema.json",
+      "rules": [],
+      "lane": "govern"
     },
     {
       "type": "review-scope",
@@ -1577,6 +1675,36 @@
         "rto-rpo-present"
       ],
       "lane": "govern"
+    },
+    {
+      "type": "initiative-brief",
+      "file": "01-scope/InitiativeBrief.json",
+      "multiple": false,
+      "format": "json",
+      "phase": "scope",
+      "signable": true,
+      "producerRole": "product-manager",
+      "cosigners": [
+        "solutions-architect",
+        "finops"
+      ],
+      "subscribers": [
+        "solutions-architect",
+        "finops"
+      ],
+      "applicableWhen": {
+        "entryTypesAny": [
+          "initiative"
+        ]
+      },
+      "dependsOnTypes": [],
+      "feedbackFrom": [],
+      "schema": "initiative-brief.schema.json",
+      "rules": [
+        "outcomes-measurable"
+      ],
+      "lane": "govern",
+      "actionsFrom": "/actions"
     },
     {
       "type": "agentops-report",
@@ -1852,6 +1980,121 @@
       "actionsFrom": "/actions"
     },
     {
+      "type": "operating-model-review",
+      "file": "02-assess/OperatingModelReview.json",
+      "multiple": false,
+      "format": "json",
+      "phase": "assess",
+      "signable": true,
+      "producerRole": "coo",
+      "cosigners": [
+        "engineering-manager"
+      ],
+      "fallbackCosigners": [
+        "artifact-reviewer"
+      ],
+      "subscribers": [
+        "agile-coach",
+        "pmo-lead",
+        "sre"
+      ],
+      "applicableWhen": {
+        "optional": true
+      },
+      "dependsOnTypes": [],
+      "feedbackFrom": [],
+      "readsTypes": [
+        "agentops-report",
+        "incident-record"
+      ],
+      "schema": "operating-model-review.schema.json",
+      "rules": [],
+      "lane": "govern",
+      "actionsFrom": "/actions"
+    },
+    {
+      "type": "program-status-report",
+      "file": "02-assess/ProgramStatusReport.json",
+      "multiple": false,
+      "format": "json",
+      "phase": "assess",
+      "signable": false,
+      "producerRole": "pmo-lead",
+      "cosigners": [],
+      "subscribers": [
+        "portfolio-manager",
+        "ceo-sponsor",
+        "coo"
+      ],
+      "applicableWhen": {
+        "optional": true
+      },
+      "dependsOnTypes": [],
+      "feedbackFrom": [],
+      "readsTypes": [
+        "portfolio-prioritization",
+        "team-capacity-plan"
+      ],
+      "schema": "program-status-report.schema.json",
+      "rules": [],
+      "lane": "govern",
+      "actionsFrom": "/actions"
+    },
+    {
+      "type": "flow-health-report",
+      "file": "02-assess/FlowHealthReport.json",
+      "multiple": false,
+      "format": "json",
+      "phase": "assess",
+      "signable": false,
+      "producerRole": "agile-coach",
+      "cosigners": [],
+      "subscribers": [
+        "engineering-manager",
+        "pmo-lead",
+        "coo"
+      ],
+      "applicableWhen": {
+        "optional": true
+      },
+      "dependsOnTypes": [],
+      "feedbackFrom": [],
+      "readsTypes": [
+        "agentops-report"
+      ],
+      "schema": "flow-health-report.schema.json",
+      "rules": [],
+      "lane": "govern",
+      "actionsFrom": "/actions"
+    },
+    {
+      "type": "endpoint-compliance-review",
+      "file": "02-assess/EndpointComplianceReview.json",
+      "multiple": false,
+      "format": "json",
+      "phase": "assess",
+      "signable": false,
+      "producerRole": "endpoint-admin",
+      "cosigners": [],
+      "subscribers": [
+        "security-auditor",
+        "compliance-officer"
+      ],
+      "applicableWhen": {
+        "optional": true
+      },
+      "dependsOnTypes": [],
+      "feedbackFrom": [],
+      "readsTypes": [
+        "control-matrix",
+        "security-finding"
+      ],
+      "schema": "endpoint-compliance-review.schema.json",
+      "rules": [],
+      "lane": "govern",
+      "actionsFrom": "/actions"
+    },
+    {
       "type": "audit-finding",
       "file": "03-decide/AuditFinding.<slug>.json",
       "multiple": true,
@@ -1877,6 +2120,205 @@
       "lane": "govern",
       "actionsFrom": "/actions",
       "minInstances": 1
+    },
+    {
+      "type": "sponsorship-decision",
+      "file": "03-decide/SponsorshipDecision.json",
+      "multiple": false,
+      "format": "json",
+      "phase": "decide",
+      "signable": true,
+      "producerRole": "ceo-sponsor",
+      "cosigners": [
+        "cfo"
+      ],
+      "fallbackCosigners": [
+        "artifact-reviewer"
+      ],
+      "subscribers": [
+        "portfolio-manager",
+        "pmo-lead",
+        "product-manager"
+      ],
+      "applicableWhen": {
+        "optional": true
+      },
+      "dependsOnTypes": [],
+      "feedbackFrom": [],
+      "readsTypes": [
+        "initiative-brief",
+        "cost-estimate"
+      ],
+      "schema": "sponsorship-decision.schema.json",
+      "rules": [],
+      "lane": "govern",
+      "actionsFrom": "/actions"
+    },
+    {
+      "type": "sourcing-decision",
+      "file": "03-decide/SourcingDecision.json",
+      "multiple": false,
+      "format": "json",
+      "phase": "decide",
+      "signable": true,
+      "producerRole": "cio",
+      "cosigners": [
+        "cfo",
+        "enterprise-architect"
+      ],
+      "fallbackCosigners": [
+        "artifact-reviewer"
+      ],
+      "subscribers": [
+        "solutions-architect",
+        "finops",
+        "release-manager"
+      ],
+      "applicableWhen": {
+        "optional": true
+      },
+      "dependsOnTypes": [],
+      "feedbackFrom": [],
+      "readsTypes": [
+        "system-context",
+        "cost-estimate"
+      ],
+      "schema": "sourcing-decision.schema.json",
+      "rules": [],
+      "lane": "govern",
+      "actionsFrom": "/actions"
+    },
+    {
+      "type": "security-risk-decision",
+      "file": "03-decide/SecurityRiskDecision.json",
+      "multiple": false,
+      "format": "json",
+      "phase": "decide",
+      "signable": true,
+      "producerRole": "ciso",
+      "cosigners": [
+        "cio"
+      ],
+      "fallbackCosigners": [
+        "artifact-reviewer"
+      ],
+      "subscribers": [
+        "security-architect",
+        "security-auditor",
+        "compliance-officer",
+        "release-manager"
+      ],
+      "applicableWhen": {
+        "optional": true
+      },
+      "dependsOnTypes": [],
+      "feedbackFrom": [],
+      "readsTypes": [
+        "security-finding",
+        "threat-model"
+      ],
+      "schema": "security-risk-decision.schema.json",
+      "rules": [],
+      "lane": "govern",
+      "actionsFrom": "/actions"
+    },
+    {
+      "type": "budget-decision",
+      "file": "03-decide/BudgetDecision.json",
+      "multiple": false,
+      "format": "json",
+      "phase": "decide",
+      "signable": true,
+      "producerRole": "cfo",
+      "cosigners": [
+        "ceo-sponsor"
+      ],
+      "fallbackCosigners": [
+        "artifact-reviewer"
+      ],
+      "subscribers": [
+        "finops",
+        "portfolio-manager",
+        "pmo-lead"
+      ],
+      "applicableWhen": {
+        "optional": true
+      },
+      "dependsOnTypes": [],
+      "feedbackFrom": [],
+      "readsTypes": [
+        "cost-review",
+        "cost-estimate"
+      ],
+      "schema": "budget-decision.schema.json",
+      "rules": [],
+      "lane": "govern",
+      "actionsFrom": "/actions"
+    },
+    {
+      "type": "portfolio-prioritization",
+      "file": "03-decide/PortfolioPrioritization.json",
+      "multiple": false,
+      "format": "json",
+      "phase": "decide",
+      "signable": true,
+      "producerRole": "portfolio-manager",
+      "cosigners": [
+        "ceo-sponsor"
+      ],
+      "fallbackCosigners": [
+        "artifact-reviewer"
+      ],
+      "subscribers": [
+        "pmo-lead",
+        "product-manager",
+        "engineering-manager"
+      ],
+      "applicableWhen": {
+        "optional": true
+      },
+      "dependsOnTypes": [],
+      "feedbackFrom": [],
+      "readsTypes": [
+        "initiative-brief",
+        "team-capacity-plan"
+      ],
+      "schema": "portfolio-prioritization.schema.json",
+      "rules": [],
+      "lane": "govern",
+      "actionsFrom": "/actions"
+    },
+    {
+      "type": "architecture-roadmap",
+      "file": "03-decide/ArchitectureRoadmap.json",
+      "multiple": false,
+      "format": "json",
+      "phase": "decide",
+      "signable": true,
+      "producerRole": "enterprise-architect",
+      "cosigners": [
+        "cio"
+      ],
+      "fallbackCosigners": [
+        "artifact-reviewer"
+      ],
+      "subscribers": [
+        "solutions-architect",
+        "security-architect"
+      ],
+      "applicableWhen": {
+        "optional": true
+      },
+      "dependsOnTypes": [],
+      "feedbackFrom": [],
+      "readsTypes": [
+        "system-context",
+        "tech-debt-record"
+      ],
+      "schema": "architecture-roadmap.schema.json",
+      "rules": [],
+      "lane": "govern",
+      "actionsFrom": "/actions"
     },
     {
       "type": "runbook",

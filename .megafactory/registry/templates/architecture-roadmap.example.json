@@ -1,0 +1,80 @@
+{
+  "feature": "ejemplo-hoja-ruta",
+  "decisionClass": "change",
+  "reserved": false,
+  "summary": "Consolidar la capacidad de cobro en un servicio, en dos estados de transición; el motor de colas heredado pasa a hold con salida en dos trimestres.",
+  "options": [
+    {
+      "id": "O1",
+      "title": "Consolidar por estrangulamiento en dos estados",
+      "pros": [
+        "Valor en cada paso"
+      ],
+      "cons": [
+        "Convivencia de dos sistemas un trimestre"
+      ]
+    },
+    {
+      "id": "O2",
+      "title": "Reemplazo completo de una vez",
+      "pros": [
+        "Un solo corte"
+      ],
+      "cons": [
+        "Alto riesgo y sin valor intermedio"
+      ]
+    }
+  ],
+  "recommendation": {
+    "option": "O1",
+    "rationale": "Cada estado entrega valor y reduce el riesgo del corte."
+  },
+  "risks": [
+    {
+      "id": "R1",
+      "description": "La convivencia duplica errores de conciliación",
+      "likelihood": "medium",
+      "impact": "medium",
+      "mitigation": "Conciliación diaria automática durante la transición"
+    }
+  ],
+  "capabilities": [
+    {
+      "capability": "Cobrar a clientes",
+      "baseline": "Dos sistemas de cobro por canal",
+      "target": "Un servicio de cobro con contrato",
+      "gap": "Duplicación y conciliación manual"
+    }
+  ],
+  "transitionStates": [
+    "T1: fachada única de cobro delante de los dos sistemas",
+    "T2: canal web migrado al servicio nuevo y sistema viejo en solo lectura"
+  ],
+  "radar": [
+    {
+      "technology": "Motor de colas heredado",
+      "ring": "hold",
+      "rationale": "Sin soporte desde el próximo año y dos incidentes en el trimestre"
+    }
+  ],
+  "principles": [
+    "Contratos antes que implementación",
+    "Una capacidad, un dueño"
+  ],
+  "standards": [
+    "Toda API pública con contrato OpenAPI versionado"
+  ],
+  "approvalPath": {
+    "approver": "agent:cto",
+    "command": "cofirma del CIO; cambio de estándar delegable fuera de producción"
+  },
+  "actions": [
+    {
+      "id": "A1",
+      "title": "Plan de salida del motor de colas heredado",
+      "entryType": "migration-wave",
+      "owner": "solutions-architect",
+      "due": "2027-06-30"
+    }
+  ]
+}

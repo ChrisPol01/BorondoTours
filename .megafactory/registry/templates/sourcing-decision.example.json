@@ -1,0 +1,89 @@
+{
+  "feature": "ejemplo-mesa-ayuda",
+  "decisionClass": "spend",
+  "reserved": true,
+  "summary": "Abastecer la mesa de ayuda interna con un SaaS en lugar de mantener la herramienta propia; ahorro esperado en operación y plan de salida a 60 días.",
+  "options": [
+    {
+      "id": "O1",
+      "title": "SaaS de mesa de ayuda",
+      "pros": [
+        "Menos operación propia"
+      ],
+      "cons": [
+        "Dependencia del proveedor"
+      ]
+    },
+    {
+      "id": "O2",
+      "title": "Conservar la herramienta propia",
+      "pros": [
+        "Sin migración"
+      ],
+      "cons": [
+        "Dos personas de guardia al mes"
+      ]
+    },
+    {
+      "id": "O3",
+      "title": "Tercerizar el soporte completo",
+      "pros": [
+        "Capacidad inmediata"
+      ],
+      "cons": [
+        "Pérdida de conocimiento"
+      ]
+    }
+  ],
+  "recommendation": {
+    "option": "O1",
+    "rationale": "Menor costo total a tres años y salida de datos en formato abierto."
+  },
+  "risks": [
+    {
+      "id": "R1",
+      "description": "El SaaS no cumple la residencia de datos",
+      "likelihood": "low",
+      "impact": "high",
+      "mitigation": "Verificar región antes de firmar"
+    }
+  ],
+  "scope": "Gestión de solicitudes internas de soporte de TI",
+  "sourcingModel": "saas",
+  "tco": [
+    {
+      "option": "O1",
+      "horizon": "3 años",
+      "amountRange": "bajo-medio"
+    },
+    {
+      "option": "O2",
+      "horizon": "3 años",
+      "amountRange": "medio"
+    }
+  ],
+  "serviceLevels": [
+    "Disponibilidad mensual de 99,5 %",
+    "Primera respuesta en 4 horas hábiles"
+  ],
+  "vendorCriteria": [
+    "Certificación de seguridad vigente",
+    "Exportación completa en formato abierto"
+  ],
+  "dataResidency": "Región que fija el perfil del proyecto",
+  "exitPlan": "Exportación mensual automática; cambio de proveedor en 60 días con convivencia de 30.",
+  "approvalPath": {
+    "approver": "user",
+    "command": "node .megafactory/bin/factory.mjs approve --feature ejemplo-mesa-ayuda --what spend:sourcing --by human:<nombre>"
+  },
+  "actions": [
+    {
+      "id": "A1",
+      "title": "Verificar residencia de datos del proveedor",
+      "entryType": "change",
+      "owner": "ciso",
+      "due": "2027-01-15",
+      "changeClassHint": "normal"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "feature": "ejemplo-iniciativa",
+  "decisionClass": "spend",
+  "reserved": true,
+  "summary": "Patrocinar por etapas la iniciativa de reservas en grupo: piloto de un trimestre con el primer tramo del sobre y revisión de beneficios a los 90 días.",
+  "options": [
+    {
+      "id": "O1",
+      "title": "Patrocinio por etapas con piloto",
+      "pros": [
+        "Evidencia temprana",
+        "Gasto acotado"
+      ],
+      "cons": [
+        "Resultado completo más tarde"
+      ]
+    },
+    {
+      "id": "O2",
+      "title": "No patrocinar este año",
+      "pros": [
+        "Libera capacidad"
+      ],
+      "cons": [
+        "Costo de demora estimado alto"
+      ]
+    }
+  ],
+  "recommendation": {
+    "option": "O1",
+    "rationale": "El costo de demora supera el costo del piloto y la métrica se puede medir en una cohorte pequeña."
+  },
+  "risks": [
+    {
+      "id": "R1",
+      "description": "La cohorte piloto no representa a los clientes recurrentes",
+      "likelihood": "medium",
+      "impact": "medium",
+      "mitigation": "Elegir la cohorte con el analista de producto"
+    }
+  ],
+  "problem": "Los grupos abandonan la reserva cuando deben pagar por separado.",
+  "successMetrics": [
+    {
+      "metric": "Conversión de reservas en grupo",
+      "baseline": "18 %",
+      "target": "25 %",
+      "due": "2027-03-31"
+    }
+  ],
+  "investmentRange": "Rango agregado bajo; primer tramo menor al 30 % del sobre",
+  "stageGates": [
+    "Descubrimiento validado con datos de abandono",
+    "Piloto con conversión medida en la cohorte"
+  ],
+  "killCriteria": [
+    "Conversión del piloto por debajo de 20 % en la revisión de 90 días",
+    "Costo unitario fuera de rango sin plan"
+  ],
+  "sponsorCommitments": [
+    "Destrabar la decisión de medios de pago con el área de plataforma"
+  ],
+  "approvalPath": {
+    "approver": "user",
+    "command": "node .megafactory/bin/factory.mjs approve --feature ejemplo-iniciativa --what spend:sponsorship --by human:<nombre>"
+  },
+  "actions": [
+    {
+      "id": "A1",
+      "title": "Revisión de beneficios del piloto",
+      "entryType": "experiment",
+      "owner": "ceo-sponsor",
+      "due": "2027-03-31"
+    }
+  ]
+}
