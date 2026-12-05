@@ -13,7 +13,23 @@ Los agentes `sdlc-*-col` leen este archivo antes de cualquier tarea. Los datos d
 - Domicilio: Cali, Valle del Cauca.
 - Inscripción en el RUT: 2026-06-30.
 - Inicio de actividad: 2026-06-18.
-- Actúa como intermediaria: vende servicios de terceros y su ingreso propio es la comisión o el margen.
+- Actúa como intermediaria: vende servicios de terceros y su ingreso propio es la comisión o el margen. Por tipo de servicio lo decide `legal-col` con `contador-col`.
+- Constitución: documento privado del 2026-06-18, inscrito en la Cámara de Comercio de Cali el 2026-06-22. Matrícula 1290348-16. Establecimiento BORONDOTOURS, matrícula 1291303-2.
+- Tamaño: microempresa. Grupo NIIF III. Pequeña empresa joven según la Ley 1780 de 2016.
+- Capital suscrito y pagado: $200.000.
+- Inscrita en el RIT de Cali (ICA).
+- Representante legal: el gerente. Tiene un suplente.
+
+## Registro Nacional de Turismo (RNT)
+
+| RNT | Categoría | Asignado | Vence |
+|---|---|---|---|
+| 294364 | Agencia de viajes y de turismo | 2026-07-05 | 2027-03-31 |
+| 294365 | Agencia de viajes operadora | 2026-07-05 | 2027-03-31 |
+
+- Los soportes están en la carpeta de Drive `1PBufiEgvAWRIRTHvzMITkx4tCJC0yV5A`: RUT, certificado de Cámara de Comercio y los dos RNT.
+- Es aportante de la contribución parafiscal al turismo (Fontur) desde julio de 2026.
+- Renueva el RNT entre el 1 de enero y el 31 de marzo de cada año.
 
 ## Actividad económica (CIIU)
 
