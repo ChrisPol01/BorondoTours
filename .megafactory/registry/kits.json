@@ -2412,9 +2412,9 @@
           "sdlc-co-renta-ica-exogena",
           "sdlc-co-facturacion-nomina-electronica",
           "sdlc-co-niif-pymes-estados-financieros",
-          "sdlc-co-camara-comercio-libros",
-          "sdlc-co-ugpp-seguridad-social",
-          "sdlc-co-contribucion-parafiscal-turismo"
+          "sdlc-co-contribucion-parafiscal-turismo",
+          "sdlc-co-rut-responsabilidades",
+          "sdlc-co-vigilancia-normativa"
         ],
         "shared": [],
         "overlays": []
@@ -6172,7 +6172,9 @@
           "sdlc-co-revisoria-dictamen",
           "sdlc-co-revisoria-control-riesgo"
         ],
-        "shared": [],
+        "shared": [
+          "sdlc-co-vigilancia-normativa"
+        ],
         "overlays": []
       },
       "mcp": {

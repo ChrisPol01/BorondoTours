@@ -94,7 +94,7 @@
     ".kiro/agents/sdlc-contador-col.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:a883aaccbf939379eb177ce8fef10b70fe8da4c3244c8000aa8c5ca3c4066e97"
+      "hash": "sha256:7e319eaf1aa54180a4bcd440e8ab51c1897d896b2590683ab85446267de2dea0"
     },
     ".kiro/agents/sdlc-content-seo.json": {
       "class": "adapter",
@@ -244,7 +244,7 @@
     ".kiro/agents/sdlc-revisorfiscal-col.json": {
       "class": "adapter",
       "versioned": true,
-      "hash": "sha256:2f352dc37de698c143be4cdf69110c1ab7ea71530ba2a430f76b2c9812f5890c"
+      "hash": "sha256:a9a1615df57b491d67cedadcac6860945be51d98019e023461d0b8639b2c98c6"
     },
     ".kiro/agents/sdlc-security-architect.json": {
       "class": "adapter",
@@ -483,7 +483,7 @@
     ".megafactory/registry/kits.json": {
       "class": "render",
       "versioned": true,
-      "hash": "sha256:9b8d0fc8b590d4ce232bf471eead1062f170a01152e2b0ffd11116263a4379a7"
+      "hash": "sha256:d3fba65cdcac0b8b89a450945cebdef98d6881f46930c5044d458034f6dddfc6"
     },
     ".megafactory/registry/lanes.json": {
       "class": "render",
