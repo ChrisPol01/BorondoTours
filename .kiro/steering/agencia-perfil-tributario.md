@@ -44,10 +44,11 @@ Los agentes `sdlc-*-col` leen este archivo antes de cualquier tarea. Los datos d
 | 05 Renta ordinario | Vigente en el RUT |
 | 07 Retención en la fuente | Vigente en el RUT |
 | 14 Informante de exógena | Vigente en el RUT |
-| 33 INC | Error confirmado: las CIIU 7911, 7912 y 7990 no generan INC. Retiro pendiente; lo radica el representante legal (no se hace en línea). |
+| 33 INC | Retirado por la DIAN de oficio. Ya no aparece en el RUT del 2026-12-15 (documento 141296484321). |
+| 55 Informante de beneficiarios finales | No aparece. Pendiente de agregar para presentar el RUB. |
 | 42 Obligado a llevar contabilidad | Vigente en el RUT |
 | 48 IVA | Vigente en el RUT. En 2026 el IVA es bimestral por ser el primer año de operación (Oficio DIAN 6416 de 2017). |
-| 52 Facturador electrónico | Habilitación hecha en Alegra (el gerente la confirmó el 2026-12-15). Falta comprobar que el RUT ya muestre el 52. |
+| 52 Facturador electrónico | Vigente en el RUT desde la actualización de oficio del 2026-12-15 (habilitación hecha en Alegra). |
 
 ## Contabilidad y facturación (estado al 2026-12-15)
 
