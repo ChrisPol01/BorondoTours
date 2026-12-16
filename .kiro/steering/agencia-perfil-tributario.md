@@ -47,7 +47,14 @@ Los agentes `sdlc-*-col` leen este archivo antes de cualquier tarea. Los datos d
 | 33 INC | Error confirmado: las CIIU 7911, 7912 y 7990 no generan INC. Retiro pendiente; lo radica el representante legal (no se hace en línea). |
 | 42 Obligado a llevar contabilidad | Vigente en el RUT |
 | 48 IVA | Vigente en el RUT. En 2026 el IVA es bimestral por ser el primer año de operación (Oficio DIAN 6416 de 2017). |
-| 52 Facturador electrónico | No aparece todavía. Se asigna cuando la agencia se habilite como facturador electrónico. |
+| 52 Facturador electrónico | Habilitación hecha en Alegra (el gerente la confirmó el 2026-12-15). Falta comprobar que el RUT ya muestre el 52. |
+
+## Contabilidad y facturación (estado al 2026-12-15)
+
+- Software: Alegra, prueba gratuita. Plan Pro pendiente de contratar para la factura de mandato.
+- La conexión MCP de Alegra no arrancó en las sesiones de Kiro Crew. Es solo de lectura. El token de la API se guardó como secreto `ALEGRA_API_TOKEN` y los agentes no lo ven.
+- Hoja de trabajo: pestañas `Libro diario`, `Causacion y IVA` y `Plan 15 dic` en la hoja de caja.
+- IVA 2026 de jul-ago y sep-oct: sin presentar a la fecha. Meta: presentar y pagar el 2026-12-17.
 
 ## Obligaciones tributarias locales y de otros tipos
 
